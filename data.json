@@ -1,68 +1,68 @@
 {
- "paivitetty": "2026-11-28 21:03 UTC",
- "hyokkayksia_24h": 794322,
- "hyokkaajia_24h": 9557,
- "tervakuoppa_h_7pv": 10079.2,
- "jumissa_nyt": 395,
+ "paivitetty": "2026-11-28 22:03 UTC",
+ "hyokkayksia_24h": 827229,
+ "hyokkaajia_24h": 9585,
+ "tervakuoppa_h_7pv": 10377.8,
+ "jumissa_nyt": 394,
  "uutuus_pct": 7.6,
  "abuseipdb_paiva": 1753,
- "tekoaly_komentoja_24h": 5682,
- "docker_7pv": 3751,
- "syotteja_7pv": 1446,
+ "tekoaly_komentoja_24h": 5349,
+ "docker_7pv": 3773,
+ "syotteja_7pv": 1490,
  "maat": [
   [
    "Bulgaria",
-   620189
-  ],
-  [
-   "?",
-   283383
+   616061
   ],
   [
    "Ukraine",
-   262341
+   300313
+  ],
+  [
+   "?",
+   285244
   ],
   [
    "United States",
-   112975
+   113308
   ],
   [
    "Iran",
-   109785
+   110814
   ],
   [
    "Romania",
-   87641
+   87406
   ],
   [
    "China",
-   19655
+   19656
   ],
   [
    "Germany",
-   17558
+   17158
   ],
   [
    "Brazil",
-   13598
+   13820
   ],
   [
    "Indonesia",
-   12799
+   12894
   ]
  ],
  "hyokkaystyypit": [
   [
    "secret-file leak (.env/.git)",
-   4373
+   4466
   ],
   [
    "path traversal",
-   809
+   803
   ],
   [
    "hikvision",
-   495
+   494
   ],
   [
    "command injection",
@@ -82,7 +82,7 @@
   ],
   [
    "boa",
-   91
+   89
   ]
  ],
  "docker_imaget": [
@@ -100,7 +100,7 @@
   ],
   [
    "ubuntu:18.04",
-   15
+   16
   ],
   [
    "busybox:latest",
@@ -109,30 +109,30 @@
  ],
  "haitalliset_tagit": [
   [
-   "Mirai TCP Scanner",
+   "Mirai",
    9
   ],
   [
-   "Mirai",
+   "Mirai TCP Scanner",
    9
   ]
  ],
  "cvet": [
   [
    "CVE_2024_6387",
-   1879
+   1903
   ],
   [
    "CVE_2022_27255",
-   433
+   422
   ],
   [
    "CVE_1999_0517",
-   138
+   142
   ],
   [
    "CVE_2024_14007",
-   39
+   37
   ],
   [
    "CVE_2025_55182",
@@ -140,137 +140,83 @@
   ],
   [
    "CVE_2023_46604",
-   4
+   6
   ]
  ],
  "tunnukset": [
   [
    "anonymous",
-   151582
+   152497
   ],
   [
    "root",
-   108244
+   108965
   ],
   [
    "ubuntu",
-   10729
+   10871
   ],
   [
    "79",
-   8213
+   8258
   ],
   [
    "admin",
-   5190
+   5223
   ],
   [
    "Test",
-   3184
+   3183
   ],
   [
    "user",
-   2507
+   2532
   ],
   [
    "129",
-   2293
+   2310
   ]
  ],
  "varkaat": [
   {
-   "aika": "2026-11-28 19:32",
-   "ip": "142.111.126.68",
-   "verkko": "AS393886 Leaseweb USA, Inc.",
-   "maa": "US",
-   "kutsut": [
-    "GetSMSAttributes"
-   ]
-  },
-  {
-   "aika": "2026-11-28 19:32",
-   "ip": "23.27.203.151",
-   "verkko": "AS40676 Psychz Networks",
-   "maa": "US",
-   "kutsut": [
-    "GetSendQuota"
-   ]
-  },
-  {
-   "aika": "2026-11-28 19:31",
-   "ip": "91.123.11.217",
-   "verkko": "AS262287 Latitude.sh LTDA",
-   "maa": "BR",
-   "kutsut": [
-    "GetSMSAttributes"
-   ]
-  },
-  {
-   "aika": "2026-11-28 19:31",
-   "ip": "82.108.67.213",
-   "verkko": "AS30058 FDCservers.net",
-   "maa": "US",
-   "kutsut": [
-    "GetSMSAttributes"
-   ]
-  },
-  {
-   "aika": "2026-11-28 19:31",
-   "ip": "181.214.32.48",
+   "aika": "2026-11-28 21:20",
+   "ip": "154.29.25.250",
    "verkko": "AS50304 Blix Solutions AS",
-   "maa": "DK",
+   "maa": "FI",
    "kutsut": [
     "GetSMSAttributes"
    ]
   },
   {
-   "aika": "2026-11-28 19:31",
-   "ip": "104.143.244.183",
-   "verkko": "AS202044 Getechbrothers, MB",
-   "maa": "ES",
+   "aika": "2026-11-28 21:20",
+   "ip": "104.239.19.208",
+   "verkko": "AS9009 M247 Europe SRL",
+   "maa": "IT",
    "kutsut": [
-    "GetSendQuota"
+    "GetSMSAttributes"
    ]
   },
   {
-   "aika": "2026-11-28 19:31",
-   "ip": "152.232.196.121",
-   "verkko": "AS55286 B2 Net Solutions Inc.",
+   "aika": "2026-11-28 21:20",
+   "ip": "104.252.193.58",
+   "verkko": "AS201525 HZ Hosting Ltd",
    "maa": "CA",
    "kutsut": [
     "GetSendQuota"
    ]
   },
   {
-   "aika": "2026-11-28 19:31",
-   "ip": "89.37.175.200",
-   "verkko": "AS25369 Hydra Communications Ltd",
-   "maa": "GB",
+   "aika": "2026-11-28 21:20",
+   "ip": "104.249.61.142",
+   "verkko": "AS202496 trafficforce, UAB",
+   "maa": "ES",
    "kutsut": [
     "GetSMSAttributes"
    ]
   },
   {
-   "aika": "2026-11-28 19:31",
-   "ip": "82.40.66.235",
-   "verkko": "AS40403 Rocks Computer Services, LLC",
-   "maa": "US",
-   "kutsut": [
-    "GetSendQuota"
-   ]
-  },
-  {
-   "aika": "2026-11-28 19:31",
-   "ip": "82.40.105.186",
-   "verkko": "AS40403 Rocks Computer Services, LLC",
-   "maa": "US",
-   "kutsut": [
-    "GetSendQuota"
-   ]
-  },
-  {
-   "aika": "2026-11-28 19:31",
-   "ip": "198.37.99.245",
+   "aika": "2026-11-28 21:20",
+   "ip": "31.59.18.173",
    "verkko": "AS397423 Tier.Net Technologies LLC",
    "maa": "US",
    "kutsut": [
@@ -278,43 +224,97 @@
    ]
   },
   {
-   "aika": "2026-11-28 19:31",
-   "ip": "208.70.10.24",
-   "verkko": "AS395954 Leaseweb USA, Inc.",
+   "aika": "2026-11-28 21:20",
+   "ip": "166.88.3.144",
+   "verkko": "AS18779 EGIHosting",
    "maa": "US",
    "kutsut": [
     "GetSMSAttributes"
    ]
   },
   {
-   "aika": "2026-11-28 19:31",
-   "ip": "173.214.177.140",
-   "verkko": "AS21769 Colocation America Corporation",
+   "aika": "2026-11-28 21:20",
+   "ip": "45.61.121.155",
+   "verkko": "AS62874 Web2Objects LLC",
    "maa": "US",
    "kutsut": [
     "GetSendQuota"
    ]
   },
   {
-   "aika": "2026-11-28 19:31",
-   "ip": "168.199.145.7",
-   "verkko": "AS396356 Latitude.sh",
-   "maa": "JP",
+   "aika": "2026-11-28 21:20",
+   "ip": "158.46.197.42",
+   "verkko": "AS213541 WS Telecom Inc",
+   "maa": "US",
    "kutsut": [
     "GetSendQuota"
    ]
   },
   {
-   "aika": "2026-11-28 19:31",
-   "ip": "194.39.34.50",
-   "verkko": "AS50495 web2objects GmbH",
-   "maa": "DE",
+   "aika": "2026-11-28 21:19",
+   "ip": "198.46.148.183",
+   "verkko": "AS36352 HostPapa",
+   "maa": "US",
    "kutsut": [
     "GetSMSAttributes"
+   ]
+  },
+  {
+   "aika": "2026-11-28 21:19",
+   "ip": "104.233.12.174",
+   "verkko": "AS62874 Web2Objects LLC",
+   "maa": "US",
+   "kutsut": [
+    "GetSMSAttributes"
+   ]
+  },
+  {
+   "aika": "2026-11-28 21:19",
+   "ip": "45.56.173.156",
+   "verkko": "AS62874 Web2Objects LLC",
+   "maa": "US",
+   "kutsut": [
+    "GetSendQuota"
+   ]
+  },
+  {
+   "aika": "2026-11-28 21:19",
+   "ip": "134.195.197.77",
+   "verkko": "AS62563 GLOBALTELEHOST Corp.",
+   "maa": "CA",
+   "kutsut": [
+    "GetSendQuota"
+   ]
+  },
+  {
+   "aika": "2026-11-28 21:19",
+   "ip": "202.155.187.77",
+   "verkko": "AS203020 HostRoyale Technologies Pvt Ltd",
+   "maa": "AU",
+   "kutsut": [
+    "GetSMSAttributes"
+   ]
+  },
+  {
+   "aika": "2026-11-28 21:19",
+   "ip": "82.26.216.45",
+   "verkko": "AS62005 BlueVPS OU",
+   "maa": "PL",
+   "kutsut": [
+    "GetSMSAttributes"
+   ]
+  },
+  {
+   "aika": "2026-11-28 21:19",
+   "ip": "104.239.39.50",
+   "verkko": "AS9009 M247 Europe SRL",
+   "maa": "CA",
+   "kutsut": [
+    "GetSendQuota"
    ]
   }
  ],
- "varkaita_yht": 2268,
+ "varkaita_yht": 2294,
  "historia": [
   {
    "pv": "2026-11-20",
