@@ -1,60 +1,60 @@
 {
- "paivitetty": "2026-11-28 20:01 UTC",
- "hyokkayksia_24h": 748569,
- "hyokkaajia_24h": 9532,
- "tervakuoppa_h_7pv": 9242.3,
- "jumissa_nyt": 400,
+ "paivitetty": "2026-11-28 21:03 UTC",
+ "hyokkayksia_24h": 794322,
+ "hyokkaajia_24h": 9557,
+ "tervakuoppa_h_7pv": 10079.2,
+ "jumissa_nyt": 395,
  "uutuus_pct": 7.6,
  "abuseipdb_paiva": 1753,
- "tekoaly_komentoja_24h": 5740,
- "docker_7pv": 3721,
- "syotteja_7pv": 1457,
+ "tekoaly_komentoja_24h": 5682,
+ "docker_7pv": 3751,
+ "syotteja_7pv": 1446,
  "maat": [
   [
    "Bulgaria",
-   608665
+   620189
   ],
   [
    "?",
-   280634
+   283383
   ],
   [
    "Ukraine",
-   223952
+   262341
   ],
   [
    "United States",
-   112478
+   112975
   ],
   [
    "Iran",
-   107361
+   109785
   ],
   [
    "Romania",
-   88220
-  ],
-  [
-   "Germany",
-   21783
+   87641
   ],
   [
    "China",
-   19652
+   19655
+  ],
+  [
+   "Germany",
+   17558
   ],
   [
    "Brazil",
-   13214
+   13598
   ],
   [
    "Indonesia",
-   12623
+   12799
   ]
  ],
  "hyokkaystyypit": [
   [
    "secret-file leak (.env/.git)",
-   4503
+   4373
   ],
   [
    "path traversal",
@@ -62,23 +62,23 @@
   ],
   [
    "hikvision",
-   502
+   495
   ],
   [
    "command injection",
-   259
+   258
   ],
   [
    "cgi",
-   242
-  ],
-  [
-   "Java services (actuator/solr)",
-   175
+   239
   ],
   [
    "Exchange / PHP probes",
-   169
+   167
+  ],
+  [
+   "Java services (actuator/solr)",
+   160
   ],
   [
    "boa",
@@ -96,11 +96,11 @@
   ],
   [
    "postgres:15",
-   23
+   22
   ],
   [
    "ubuntu:18.04",
-   14
+   15
   ],
   [
    "busybox:latest",
@@ -110,21 +110,21 @@
  "haitalliset_tagit": [
   [
    "Mirai TCP Scanner",
-   12
+   9
   ],
   [
    "Mirai",
-   12
+   9
   ]
  ],
  "cvet": [
   [
    "CVE_2024_6387",
-   1859
+   1879
   ],
   [
    "CVE_2022_27255",
-   453
+   433
   ],
   [
    "CVE_1999_0517",
@@ -146,23 +146,23 @@
  "tunnukset": [
   [
    "anonymous",
-   150011
+   151582
   ],
   [
    "root",
-   107746
+   108244
   ],
   [
    "ubuntu",
-   10558
+   10729
   ],
   [
    "79",
-   8149
+   8213
   ],
   [
    "admin",
-   5166
+   5190
   ],
   [
    "Test",
@@ -170,11 +170,11 @@
   ],
   [
    "user",
-   2495
+   2507
   ],
   [
    "129",
-   2256
+   2293
   ]
  ],
  "varkaat": [
