@@ -1,38 +1,38 @@
 {
- "paivitetty": "2026-11-29 03:04 UTC",
- "hyokkayksia_24h": 1051138,
+ "paivitetty": "2026-11-29 04:02 UTC",
+ "hyokkayksia_24h": 1122103,
  "hyokkaajia_24h": 9472,
- "tervakuoppa_h_7pv": 11457.3,
- "jumissa_nyt": 398,
+ "tervakuoppa_h_7pv": 11703.4,
+ "jumissa_nyt": 397,
  "uutuus_pct": 7.7,
  "abuseipdb_paiva": 2700,
- "tekoaly_komentoja_24h": 5418,
- "docker_7pv": 3888,
- "syotteja_7pv": 1465,
+ "tekoaly_komentoja_24h": 5608,
+ "docker_7pv": 3796,
+ "syotteja_7pv": 1466,
  "maat": [
   [
-   "Bulgaria",
-   600573
+   "Ukraine",
+   615074
   ],
   [
-   "Ukraine",
-   545413
+   "Bulgaria",
+   604862
   ],
   [
    "?",
-   287013
+   287324
   ],
   [
    "Iran",
-   120387
+   122080
   ],
   [
    "United States",
-   114758
+   115067
   ],
   [
    "Romania",
-   82200
+   81451
   ],
   [
    "China",
@@ -40,21 +40,21 @@
   ],
   [
    "United Kingdom",
-   16939
+   17089
   ],
   [
    "Brazil",
-   14923
+   15102
   ],
   [
    "Germany",
-   14297
+   14309
   ]
  ],
  "hyokkaystyypit": [
   [
    "secret-file leak (.env/.git)",
-   4441
+   4442
   ],
   [
    "path traversal",
@@ -62,7 +62,7 @@
   ],
   [
    "hikvision",
-   482
+   474
   ],
   [
    "command injection",
@@ -70,11 +70,11 @@
   ],
   [
    "cgi",
-   239
+   238
   ],
   [
    "Exchange / PHP probes",
-   168
+   167
   ],
   [
    "Java services (actuator/solr)",
@@ -110,59 +110,59 @@
  "haitalliset_tagit": [
   [
    "Mirai",
-   7
+   5
   ],
   [
    "Mirai TCP Scanner",
-   7
+   5
   ]
  ],
  "cvet": [
   [
    "CVE_2024_6387",
-   2008
+   2032
   ],
   [
    "CVE_2022_27255",
-   278
+   243
   ],
   [
    "CVE_1999_0517",
-   148
+   145
   ],
   [
    "CVE_2024_14007",
-   31
+   28
   ],
   [
    "CVE_2023_46604",
    8
   ],
   [
-   "CVE_2025_55182",
-   8
+   "CVE_2016_20017",
+   4
   ]
  ],
  "tunnukset": [
   [
    "anonymous",
-   159961
+   161334
   ],
   [
    "root",
-   109045
+   108815
   ],
   [
    "ubuntu",
-   11338
+   11398
   ],
   [
    "79",
-   8451
+   8489
   ],
   [
    "admin",
-   5203
+   5173
   ],
   [
    "Test",
@@ -170,151 +170,151 @@
   ],
   [
    "user",
-   2578
+   2579
   ],
   [
    "129",
-   2403
+   2420
   ]
  ],
  "varkaat": [
   {
-   "aika": "2026-11-29 01:36",
-   "ip": "78.153.140.80",
-   "verkko": "AS202306 HOSTGLOBAL.PLUS LTD",
-   "maa": "GB",
+   "aika": "2026-11-29 03:44",
+   "ip": "147.90.241.27",
+   "verkko": "AS212238 Datacamp Limited",
+   "maa": "US",
    "kutsut": [
-    "ListVerifiedEmailAddresses"
+    "GetSendQuota"
    ]
   },
   {
-   "aika": "2026-11-29 01:25",
-   "ip": "103.219.21.49",
+   "aika": "2026-11-29 03:44",
+   "ip": "92.113.3.33",
+   "verkko": "AS30633 Leaseweb USA, Inc.",
+   "maa": "US",
+   "kutsut": [
+    "GetSMSAttributes"
+   ]
+  },
+  {
+   "aika": "2026-11-29 03:44",
+   "ip": "172.84.191.20",
+   "verkko": "AS7979 Servers.com, Inc.",
+   "maa": "NL",
+   "kutsut": [
+    "GetSMSAttributes"
+   ]
+  },
+  {
+   "aika": "2026-11-29 03:44",
+   "ip": "134.199.222.40",
+   "verkko": "AS14061 DigitalOcean, LLC",
+   "maa": "US",
+   "kutsut": [
+    "GetSMSAttributes"
+   ]
+  },
+  {
+   "aika": "2026-11-29 03:44",
+   "ip": "31.57.85.150",
+   "verkko": "AS397423 Tier.Net Technologies LLC",
+   "maa": "US",
+   "kutsut": [
+    "GetSendQuota"
+   ]
+  },
+  {
+   "aika": "2026-11-29 03:44",
+   "ip": "154.6.83.65",
+   "verkko": "AS64286 LogicWeb Inc.",
+   "maa": "US",
+   "kutsut": [
+    "GetSendQuota"
+   ]
+  },
+  {
+   "aika": "2026-11-29 03:44",
+   "ip": "103.103.98.30",
    "verkko": "AS62240 Clouvider Limited",
+   "maa": "US",
+   "kutsut": [
+    "GetSMSAttributes"
+   ]
+  },
+  {
+   "aika": "2026-11-29 03:44",
+   "ip": "2.57.30.96",
+   "verkko": "AS9009 M247 Europe SRL",
+   "maa": "CA",
+   "kutsut": [
+    "GetSMSAttributes"
+   ]
+  },
+  {
+   "aika": "2026-11-29 03:44",
+   "ip": "82.25.245.137",
+   "verkko": "AS37153 Xneelo (Pty) Ltd",
+   "maa": "ZA",
+   "kutsut": [
+    "GetSMSAttributes"
+   ]
+  },
+  {
+   "aika": "2026-11-29 03:44",
+   "ip": "216.173.99.81",
+   "verkko": "AS205659 UAB code200",
+   "maa": "DE",
+   "kutsut": [
+    "GetSendQuota"
+   ]
+  },
+  {
+   "aika": "2026-11-29 03:43",
+   "ip": "45.43.95.136",
+   "verkko": "AS64080 SYN LTD",
    "maa": "GB",
    "kutsut": [
-    "GetSMSAttributes"
+    "GetSendQuota"
    ]
   },
   {
-   "aika": "2026-11-29 01:25",
-   "ip": "184.174.44.63",
-   "verkko": "AS21769 Colocation America Corporation",
-   "maa": "US",
-   "kutsut": [
-    "GetSMSAttributes"
-   ]
-  },
-  {
-   "aika": "2026-11-29 01:25",
-   "ip": "198.20.175.213",
-   "verkko": "AS55286 B2 Net Solutions Inc.",
-   "maa": "US",
-   "kutsut": [
-    "GetSMSAttributes"
-   ]
-  },
-  {
-   "aika": "2026-11-29 01:25",
-   "ip": "179.61.245.189",
-   "verkko": "AS7203 Leaseweb USA, Inc.",
-   "maa": "US",
+   "aika": "2026-11-29 03:43",
+   "ip": "64.137.75.60",
+   "verkko": "AS150445 Getechbrothers",
+   "maa": "JP",
    "kutsut": [
     "GetSendQuota"
    ]
   },
   {
-   "aika": "2026-11-29 01:25",
-   "ip": "23.236.231.66",
-   "verkko": "AS55286 B2 Net Solutions Inc.",
-   "maa": "US",
+   "aika": "2026-11-29 03:43",
+   "ip": "47.239.200.233",
+   "verkko": "AS45102 Alibaba (US) Technology Co., Ltd.",
+   "maa": "HK",
    "kutsut": [
     "GetSendQuota"
    ]
   },
   {
-   "aika": "2026-11-29 01:25",
-   "ip": "31.57.76.121",
-   "verkko": "AS28753 Leaseweb Deutschland GmbH",
+   "aika": "2026-11-29 03:43",
+   "ip": "82.22.105.60",
+   "verkko": "AS3320 Deutsche Telekom AG",
    "maa": "DE",
    "kutsut": [
     "GetSMSAttributes"
    ]
   },
   {
-   "aika": "2026-11-29 01:25",
-   "ip": "82.40.117.159",
-   "verkko": "AS40403 Rocks Computer Services, LLC",
+   "aika": "2026-11-29 03:43",
+   "ip": "206.206.119.40",
+   "verkko": "AS13332 Hype Enterprises",
    "maa": "US",
-   "kutsut": [
-    "GetSMSAttributes"
-   ]
-  },
-  {
-   "aika": "2026-11-29 01:25",
-   "ip": "64.137.94.23",
-   "verkko": "AS212238 Datacamp Limited",
-   "maa": "DE",
-   "kutsut": [
-    "GetSMSAttributes"
-   ]
-  },
-  {
-   "aika": "2026-11-29 01:25",
-   "ip": "82.40.124.187",
-   "verkko": "AS40403 Rocks Computer Services, LLC",
-   "maa": "US",
-   "kutsut": [
-    "GetSendQuota"
-   ]
-  },
-  {
-   "aika": "2026-11-29 01:25",
-   "ip": "46.203.198.238",
-   "verkko": "AS29802 HIVELOCITY, Inc.",
-   "maa": "ES",
-   "kutsut": [
-    "GetSendQuota"
-   ]
-  },
-  {
-   "aika": "2026-11-29 01:25",
-   "ip": "37.44.219.169",
-   "verkko": "AS205544 Leaseweb UK Limited",
-   "maa": "GB",
-   "kutsut": [
-    "GetSMSAttributes"
-   ]
-  },
-  {
-   "aika": "2026-11-29 01:25",
-   "ip": "104.252.115.188",
-   "verkko": "AS135636 PT. RACKH LINTAS ASIA",
-   "maa": "ID",
-   "kutsut": [
-    "GetSendQuota"
-   ]
-  },
-  {
-   "aika": "2026-11-29 01:25",
-   "ip": "38.154.185.116",
-   "verkko": "AS55286 B2 Net Solutions Inc.",
-   "maa": "US",
-   "kutsut": [
-    "GetSendQuota"
-   ]
-  },
-  {
-   "aika": "2026-11-29 01:25",
-   "ip": "64.137.77.61",
-   "verkko": "AS212238 Datacamp Limited",
-   "maa": "ES",
    "kutsut": [
     "GetSMSAttributes"
    ]
   }
  ],
- "varkaita_yht": 2349,
+ "varkaita_yht": 2369,
  "historia": [
   {
    "pv": "2026-11-20",
