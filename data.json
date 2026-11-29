@@ -1,46 +1,46 @@
 {
- "paivitetty": "2026-11-29 14:03 UTC",
- "hyokkayksia_24h": 1731744,
- "hyokkaajia_24h": 9639,
- "tervakuoppa_h_7pv": 14935.1,
- "jumissa_nyt": 408,
+ "paivitetty": "2026-11-29 15:03 UTC",
+ "hyokkayksia_24h": 1705909,
+ "hyokkaajia_24h": 9690,
+ "tervakuoppa_h_7pv": 15350.6,
+ "jumissa_nyt": 407,
  "uutuus_pct": 7.7,
  "abuseipdb_paiva": 2700,
- "tekoaly_komentoja_24h": 5342,
- "docker_7pv": 3393,
- "syotteja_7pv": 1417,
+ "tekoaly_komentoja_24h": 5757,
+ "docker_7pv": 3382,
+ "syotteja_7pv": 1411,
  "maat": [
   [
    "Ukraine",
-   1178696
+   1141417
   ],
   [
    "Bulgaria",
-   633977
+   648099
   ],
   [
    "?",
-   289218
+   288077
   ],
   [
    "Iran",
-   148826
+   152347
   ],
   [
    "United States",
-   130691
+   131426
   ],
   [
    "Romania",
-   91964
+   94223
   ],
   [
    "China",
-   19741
+   19719
   ],
   [
    "Brazil",
-   17657
+   18009
   ],
   [
    "Indonesia",
@@ -48,7 +48,7 @@
   ],
   [
    "Germany",
-   13115
+   12848
   ]
  ],
  "hyokkaystyypit": [
@@ -58,7 +58,7 @@
   ],
   [
    "path traversal",
-   791
+   790
   ],
   [
    "hikvision",
@@ -70,11 +70,11 @@
   ],
   [
    "cgi",
-   204
+   201
   ],
   [
    "Exchange / PHP probes",
-   160
+   161
   ],
   [
    "Java services (actuator/solr)",
@@ -82,7 +82,7 @@
   ],
   [
    "boa",
-   87
+   85
   ]
  ],
  "docker_imaget": [
@@ -120,15 +120,15 @@
  "cvet": [
   [
    "CVE_2024_6387",
-   2270
+   2301
   ],
   [
    "CVE_1999_0517",
-   187
+   195
   ],
   [
    "CVE_2022_27255",
-   84
+   46
   ],
   [
    "CVE_2001_0540",
@@ -136,7 +136,7 @@
   ],
   [
    "CVE_2024_14007",
-   13
+   11
   ],
   [
    "CVE_2023_46604",
@@ -146,23 +146,23 @@
  "tunnukset": [
   [
    "anonymous",
-   178322
+   180731
   ],
   [
    "root",
-   109359
+   110401
   ],
   [
    "ubuntu",
-   12423
+   12633
   ],
   [
    "79",
-   8888
+   8931
   ],
   [
    "admin",
-   5044
+   5156
   ],
   [
    "Test",
@@ -170,14 +170,42 @@
   ],
   [
    "user",
-   2670
+   2719
   ],
   [
    "129",
-   2635
+   2659
   ]
  ],
  "varkaat": [
+  {
+   "aika": "2026-11-29 14:27",
+   "ip": "94.124.15.118",
+   "verkko": "AS42927 S-NET Sp. z o.o.",
+   "maa": "PL",
+   "kutsut": [
+    "GetAccount"
+   ]
+  },
+  {
+   "aika": "2026-11-29 14:22",
+   "ip": "94.124.15.118",
+   "verkko": "AS42927 S-NET Sp. z o.o.",
+   "maa": "PL",
+   "kutsut": [
+    "GetAccount"
+   ]
+  },
+  {
+   "aika": "2026-11-29 14:07",
+   "ip": "20.201.77.247",
+   "verkko": "AS8075 Microsoft Corporation",
+   "maa": "BR",
+   "kutsut": [
+    "GetCallerIdentity",
+    "GetSendQuota"
+   ]
+  },
   {
    "aika": "2026-11-29 13:13",
    "ip": "138.2.232.202",
@@ -285,36 +313,9 @@
    "kutsut": [
     "GetSMSAttributes"
    ]
-  },
-  {
-   "aika": "2026-11-29 13:13",
-   "ip": "89.32.200.250",
-   "verkko": "AS212238 Datacamp Limited",
-   "maa": "US",
-   "kutsut": [
-    "GetSMSAttributes"
-   ]
-  },
-  {
-   "aika": "2026-11-29 13:13",
-   "ip": "45.115.195.5",
-   "verkko": "AS13332 Hype Enterprises",
-   "maa": "US",
-   "kutsut": [
-    "GetSendQuota"
-   ]
-  },
-  {
-   "aika": "2026-11-29 13:13",
-   "ip": "45.200.166.88",
-   "verkko": "AS202656 Ivanov Vitaliy Sergeevich",
-   "maa": "DE",
-   "kutsut": [
-    "GetSendQuota"
-   ]
   }
  ],
- "varkaita_yht": 2501,
+ "varkaita_yht": 2503,
  "historia": [
   {
    "pv": "2026-11-20",
