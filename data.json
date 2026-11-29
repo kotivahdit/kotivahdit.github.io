@@ -1,60 +1,60 @@
 {
- "paivitetty": "2026-11-29 00:04 UTC",
- "hyokkayksia_24h": 858373,
- "hyokkaajia_24h": 9493,
- "tervakuoppa_h_7pv": 10593.4,
- "jumissa_nyt": 270,
+ "paivitetty": "2026-11-29 01:04 UTC",
+ "hyokkayksia_24h": 917340,
+ "hyokkaajia_24h": 9473,
+ "tervakuoppa_h_7pv": 10865.5,
+ "jumissa_nyt": 401,
  "uutuus_pct": 7.7,
  "abuseipdb_paiva": 2700,
- "tekoaly_komentoja_24h": 5604,
- "docker_7pv": 3905,
- "syotteja_7pv": 1465,
+ "tekoaly_komentoja_24h": 56,
+ "docker_7pv": 3916,
+ "syotteja_7pv": 1466,
  "maat": [
   [
    "Bulgaria",
-   605047
+   602615
   ],
   [
    "Ukraine",
-   349195
+   407147
   ],
   [
    "?",
-   286226
-  ],
-  [
-   "United States",
-   114767
+   286300
   ],
   [
    "Iran",
-   114447
+   116455
+  ],
+  [
+   "United States",
+   114952
   ],
   [
    "Romania",
-   86496
+   85801
   ],
   [
    "China",
-   19645
-  ],
-  [
-   "Germany",
-   16454
+   19646
   ],
   [
    "United Kingdom",
-   16407
+   16560
+  ],
+  [
+   "Germany",
+   15675
   ],
   [
    "Brazil",
-   14268
+   14492
   ]
  ],
  "hyokkaystyypit": [
   [
    "secret-file leak (.env/.git)",
-   4433
+   4434
   ],
   [
    "path traversal",
@@ -62,7 +62,7 @@
   ],
   [
    "hikvision",
-   486
+   482
   ],
   [
    "command injection",
@@ -120,19 +120,19 @@
  "cvet": [
   [
    "CVE_2024_6387",
-   1951
+   1971
   ],
   [
    "CVE_2022_27255",
-   374
+   346
   ],
   [
    "CVE_1999_0517",
-   140
+   139
   ],
   [
    "CVE_2024_14007",
-   35
+   34
   ],
   [
    "CVE_2025_55182",
@@ -140,44 +140,64 @@
   ],
   [
    "CVE_2023_46604",
-   6
+   8
   ]
  ],
  "tunnukset": [
   [
    "anonymous",
-   155285
+   156836
   ],
   [
    "root",
-   109391
+   108916
   ],
   [
    "ubuntu",
-   11104
+   11173
   ],
   [
    "79",
-   8333
+   8370
   ],
   [
    "admin",
-   5244
+   5207
   ],
   [
    "Test",
-   3183
+   3184
   ],
   [
    "user",
-   2566
+   2551
   ],
   [
    "129",
-   2344
+   2366
   ]
  ],
  "varkaat": [
+  {
+   "aika": "2026-11-29 00:33",
+   "ip": "78.153.140.80",
+   "verkko": "AS202306 HOSTGLOBAL.PLUS LTD",
+   "maa": "GB",
+   "kutsut": [
+    "CreateUser",
+    "ListVerifiedEmailAddresses"
+   ]
+  },
+  {
+   "aika": "2026-11-29 00:32",
+   "ip": "78.153.140.80",
+   "verkko": "AS202306 HOSTGLOBAL.PLUS LTD",
+   "maa": "GB",
+   "kutsut": [
+    "CreateUser",
+    "ListVerifiedEmailAddresses"
+   ]
+  },
   {
    "aika": "2026-11-28 23:18",
    "ip": "45.41.177.79",
@@ -293,24 +313,6 @@
    "maa": "KR",
    "kutsut": [
     "GetSMSAttributes"
-   ]
-  },
-  {
-   "aika": "2026-11-28 23:18",
-   "ip": "31.77.233.133",
-   "verkko": "AS152179 GLOBAL COMMUNICATION NETWORK LIMITED",
-   "maa": "IN",
-   "kutsut": [
-    "GetSendQuota"
-   ]
-  },
-  {
-   "aika": "2026-11-28 23:18",
-   "ip": "108.165.161.175",
-   "verkko": "AS197450 Sunucun Bilgi Iletisim Teknolojileri ve Ticaret Ltd. Sti.",
-   "maa": "TR",
-   "kutsut": [
-    "GetSendQuota"
    ]
   }
  ],
