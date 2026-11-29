@@ -1,38 +1,38 @@
 {
- "paivitetty": "2026-11-29 02:00 UTC",
- "hyokkayksia_24h": 976488,
- "hyokkaajia_24h": 9453,
- "tervakuoppa_h_7pv": 11194.6,
- "jumissa_nyt": 399,
+ "paivitetty": "2026-11-29 03:04 UTC",
+ "hyokkayksia_24h": 1051138,
+ "hyokkaajia_24h": 9472,
+ "tervakuoppa_h_7pv": 11457.3,
+ "jumissa_nyt": 398,
  "uutuus_pct": 7.7,
  "abuseipdb_paiva": 2700,
- "tekoaly_komentoja_24h": 5659,
- "docker_7pv": 3903,
- "syotteja_7pv": 1469,
+ "tekoaly_komentoja_24h": 5418,
+ "docker_7pv": 3888,
+ "syotteja_7pv": 1465,
  "maat": [
   [
    "Bulgaria",
-   596566
+   600573
   ],
   [
    "Ukraine",
-   475101
+   545413
   ],
   [
    "?",
-   286565
+   287013
   ],
   [
    "Iran",
-   118449
+   120387
   ],
   [
    "United States",
-   114281
+   114758
   ],
   [
    "Romania",
-   84660
+   82200
   ],
   [
    "China",
@@ -40,25 +40,25 @@
   ],
   [
    "United Kingdom",
-   16647
-  ],
-  [
-   "Germany",
-   14850
+   16939
   ],
   [
    "Brazil",
-   14710
+   14923
+  ],
+  [
+   "Germany",
+   14297
   ]
  ],
  "hyokkaystyypit": [
   [
    "secret-file leak (.env/.git)",
-   4444
+   4441
   ],
   [
    "path traversal",
-   799
+   797
   ],
   [
    "hikvision",
@@ -82,13 +82,13 @@
   ],
   [
    "boa",
-   85
+   84
   ]
  ],
  "docker_imaget": [
   [
    "alpine:latest",
-   71
+   70
   ],
   [
    "alpine",
@@ -110,59 +110,59 @@
  "haitalliset_tagit": [
   [
    "Mirai",
-   8
+   7
   ],
   [
    "Mirai TCP Scanner",
-   8
+   7
   ]
  ],
  "cvet": [
   [
    "CVE_2024_6387",
-   1987
+   2008
   ],
   [
    "CVE_2022_27255",
-   311
+   278
   ],
   [
    "CVE_1999_0517",
-   142
+   148
   ],
   [
    "CVE_2024_14007",
-   32
-  ],
-  [
-   "CVE_2025_55182",
-   13
+   31
   ],
   [
    "CVE_2023_46604",
+   8
+  ],
+  [
+   "CVE_2025_55182",
    8
   ]
  ],
  "tunnukset": [
   [
    "anonymous",
-   158435
+   159961
   ],
   [
    "root",
-   109000
+   109045
   ],
   [
    "ubuntu",
-   11279
+   11338
   ],
   [
    "79",
-   8421
+   8451
   ],
   [
    "admin",
-   5181
+   5203
   ],
   [
    "Test",
@@ -170,11 +170,11 @@
   ],
   [
    "user",
-   2556
+   2578
   ],
   [
    "129",
-   2387
+   2403
   ]
  ],
  "varkaat": [
