@@ -1,22 +1,22 @@
 {
- "paivitetty": "2026-11-29 19:02 UTC",
- "hyokkayksia_24h": 1577121,
- "hyokkaajia_24h": 9785,
+ "paivitetty": "2026-11-29 20:01 UTC",
+ "hyokkayksia_24h": 1539942,
+ "hyokkaajia_24h": 9787,
  "tervakuoppa_h_7pv": 16697.2,
  "jumissa_nyt": 405,
  "uutuus_pct": 7.7,
  "abuseipdb_paiva": 2700,
- "tekoaly_komentoja_24h": 5423,
+ "tekoaly_komentoja_24h": 5685,
  "docker_7pv": 3378,
  "syotteja_7pv": 1266,
  "maat": [
   [
    "Ukraine",
-   987857
+   950044
   ],
   [
    "Bulgaria",
-   663903
+   660960
   ],
   [
    "?",
@@ -24,15 +24,15 @@
   ],
   [
    "Iran",
-   161674
+   161676
   ],
   [
    "United States",
-   143209
+   144014
   ],
   [
    "Romania",
-   89344
+   89016
   ],
   [
    "China",
@@ -48,7 +48,7 @@
   ],
   [
    "Germany",
-   12882
+   12866
   ]
  ],
  "hyokkaystyypit": [
@@ -110,25 +110,25 @@
  "haitalliset_tagit": [
   [
    "Mirai",
-   3
+   4
   ],
   [
    "Mirai TCP Scanner",
-   3
+   4
   ]
  ],
  "cvet": [
   [
    "CVE_2024_6387",
-   2385
+   2384
   ],
   [
    "CVE_1999_0517",
-   180
+   178
   ],
   [
    "CVE_2022_27255",
-   40
+   56
   ],
   [
    "CVE_2001_0540",
@@ -136,7 +136,7 @@
   ],
   [
    "CVE_2024_14007",
-   5
+   8
   ],
   [
    "CVE_2016_20017",
