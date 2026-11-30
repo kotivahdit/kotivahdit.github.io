@@ -1,84 +1,84 @@
 {
- "paivitetty": "2026-11-30 19:00 UTC",
- "hyokkayksia_24h": 892881,
- "hyokkaajia_24h": 10193,
- "tervakuoppa_h_7pv": 24229.5,
+ "paivitetty": "2026-11-30 20:02 UTC",
+ "hyokkayksia_24h": 932891,
+ "hyokkaajia_24h": 10329,
+ "tervakuoppa_h_7pv": 24697.7,
  "jumissa_nyt": 413,
  "uutuus_pct": 8.0,
  "abuseipdb_paiva": 2700,
- "tekoaly_komentoja_24h": 4591,
- "docker_7pv": 3257,
- "syotteja_7pv": 1253,
+ "tekoaly_komentoja_24h": 4501,
+ "docker_7pv": 3370,
+ "syotteja_7pv": 1261,
  "maat": [
   [
    "Bulgaria",
-   596993
+   580640
   ],
   [
    "?",
-   289693
+   275085
   ],
   [
    "Ukraine",
-   222790
-  ],
-  [
-   "Iran",
-   192171
+   223166
   ],
   [
    "The Netherlands",
-   145255
+   206449
+  ],
+  [
+   "Iran",
+   192170
   ],
   [
    "United States",
-   144919
+   145004
   ],
   [
    "Germany",
-   102875
+   103065
   ],
   [
    "Romania",
-   83675
+   85330
   ],
   [
    "Brazil",
-   19631
+   19645
   ],
   [
    "United Kingdom",
-   15454
+   15655
   ]
  ],
  "hyokkaystyypit": [
   [
    "secret-file leak (.env/.git)",
-   2937
+   2943
   ],
   [
    "hikvision",
-   355
+   347
   ],
   [
    "path traversal",
-   335
+   336
   ],
   [
    "cgi",
-   206
+   207
   ],
   [
    "command injection",
-   197
+   196
   ],
   [
    "Exchange / PHP probes",
-   168
+   171
   ],
   [
    "Java services (actuator/solr)",
-   136
+   138
   ],
   [
    "wordpress",
@@ -120,19 +120,19 @@
  "cvet": [
   [
    "CVE_2024_6387",
-   2368
+   2365
   ],
   [
    "CVE_2022_27255",
-   586
+   569
   ],
   [
    "CVE_1999_0517",
-   124
+   122
   ],
   [
    "CVE_2024_14007",
-   22
+   19
   ],
   [
    "CVE_2020_11547",
@@ -140,41 +140,41 @@
   ],
   [
    "CVE_2021_35394",
-   6
+   7
   ]
  ],
  "tunnukset": [
   [
    "anonymous",
-   203157
+   202680
   ],
   [
    "root",
-   112679
+   107878
   ],
   [
    "ubuntu",
-   13209
+   13127
   ],
   [
    "79",
-   9777
+   9813
   ],
   [
    "admin",
-   5144
+   5075
   ],
   [
    "129",
-   3153
+   3185
   ],
   [
    "Test",
-   3136
+   3086
   ],
   [
    "user",
-   2799
+   2760
   ]
  ],
  "varkaat": [
