@@ -1,50 +1,50 @@
 {
- "paivitetty": "2026-11-30 03:04 UTC",
- "hyokkayksia_24h": 1436067,
- "hyokkaajia_24h": 10078,
- "tervakuoppa_h_7pv": 19224.2,
- "jumissa_nyt": 406,
+ "paivitetty": "2026-11-30 04:00 UTC",
+ "hyokkayksia_24h": 1440175,
+ "hyokkaajia_24h": 10061,
+ "tervakuoppa_h_7pv": 19453.2,
+ "jumissa_nyt": 412,
  "uutuus_pct": 8.0,
  "abuseipdb_paiva": 2700,
- "tekoaly_komentoja_24h": 5693,
+ "tekoaly_komentoja_24h": 5308,
  "docker_7pv": 3301,
- "syotteja_7pv": 1203,
+ "syotteja_7pv": 1205,
  "maat": [
   [
    "Ukraine",
-   768272
+   768668
   ],
   [
    "Bulgaria",
-   654177
+   653182
   ],
   [
    "?",
-   291256
+   291396
   ],
   [
    "Iran",
-   176230
+   178178
   ],
   [
    "United States",
-   148631
+   148899
   ],
   [
    "Germany",
-   99774
+   99813
   ],
   [
    "Romania",
-   87661
+   88339
   ],
   [
    "China",
-   19692
+   19646
   ],
   [
    "Brazil",
-   19501
+   19502
   ],
   [
    "Indonesia",
@@ -54,7 +54,7 @@
  "hyokkaystyypit": [
   [
    "secret-file leak (.env/.git)",
-   3363
+   3373
   ],
   [
    "path traversal",
@@ -62,23 +62,23 @@
   ],
   [
    "hikvision",
-   402
+   399
   ],
   [
    "command injection",
-   232
+   228
   ],
   [
    "cgi",
-   192
+   193
   ],
   [
    "Exchange / PHP probes",
-   161
+   162
   ],
   [
    "Java services (actuator/solr)",
-   113
+   114
   ],
   [
    "boa",
@@ -110,29 +110,29 @@
  "haitalliset_tagit": [
   [
    "Mirai",
-   4
+   3
   ],
   [
    "Mirai TCP Scanner",
-   4
+   3
   ]
  ],
  "cvet": [
   [
    "CVE_2024_6387",
-   2383
+   2384
   ],
   [
    "CVE_2022_27255",
-   286
+   309
   ],
   [
    "CVE_1999_0517",
-   192
+   198
   ],
   [
    "CVE_2024_14007",
-   22
+   27
   ],
   [
    "CVE_2001_0540",
@@ -146,11 +146,11 @@
  "tunnukset": [
   [
    "anonymous",
-   198557
+   199424
   ],
   [
    "root",
-   112611
+   112657
   ],
   [
    "ubuntu",
@@ -158,11 +158,11 @@
   ],
   [
    "79",
-   9307
+   9318
   ],
   [
    "admin",
-   5157
+   5154
   ],
   [
    "Test",
@@ -170,7 +170,7 @@
   ],
   [
    "129",
-   2884
+   2896
   ],
   [
    "user",
@@ -178,6 +178,45 @@
   ]
  ],
  "varkaat": [
+  {
+   "aika": "2026-11-30 03:42",
+   "ip": "72.167.41.202",
+   "verkko": "AS398101 GoDaddy.com, LLC",
+   "maa": "US",
+   "kutsut": [
+    "CreateUser",
+    "GetSendQuota"
+   ]
+  },
+  {
+   "aika": "2026-11-30 03:46",
+   "ip": "72.167.41.202",
+   "verkko": "AS398101 GoDaddy.com, LLC",
+   "maa": "US",
+   "kutsut": [
+    "CreateUser",
+    "GetSendQuota"
+   ]
+  },
+  {
+   "aika": "2026-11-30 03:04",
+   "ip": "78.153.140.80",
+   "verkko": "AS202306 HOSTGLOBAL.PLUS LTD",
+   "maa": "GB",
+   "kutsut": [
+    "ListVerifiedEmailAddresses"
+   ]
+  },
+  {
+   "aika": "2026-11-30 03:03",
+   "ip": "78.153.140.80",
+   "verkko": "AS202306 HOSTGLOBAL.PLUS LTD",
+   "maa": "GB",
+   "kutsut": [
+    "CreateUser",
+    "ListVerifiedEmailAddresses"
+   ]
+  },
   {
    "aika": "2026-11-30 02:04",
    "ip": "78.153.140.80",
@@ -282,45 +321,9 @@
     "GetCallerIdentity",
     "GetSendQuota"
    ]
-  },
-  {
-   "aika": "2026-11-29 13:13",
-   "ip": "138.2.232.202",
-   "verkko": "AS31898 Oracle Corporation",
-   "maa": "US",
-   "kutsut": [
-    "GetSMSAttributes"
-   ]
-  },
-  {
-   "aika": "2026-11-29 13:13",
-   "ip": "82.40.122.185",
-   "verkko": "AS40403 Rocks Computer Services, LLC",
-   "maa": "US",
-   "kutsut": [
-    "GetSMSAttributes"
-   ]
-  },
-  {
-   "aika": "2026-11-29 13:13",
-   "ip": "217.181.88.16",
-   "verkko": "AS200373 3xK Tech GmbH",
-   "maa": "DE",
-   "kutsut": [
-    "GetSendQuota"
-   ]
-  },
-  {
-   "aika": "2026-11-29 13:13",
-   "ip": "198.12.119.97",
-   "verkko": "AS36352 HostPapa",
-   "maa": "US",
-   "kutsut": [
-    "GetSendQuota"
-   ]
   }
  ],
- "varkaita_yht": 2503,
+ "varkaita_yht": 2504,
  "historia": [
   {
    "pv": "2026-11-20",
