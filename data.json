@@ -1,50 +1,50 @@
 {
- "paivitetty": "2026-11-30 04:00 UTC",
- "hyokkayksia_24h": 1440175,
- "hyokkaajia_24h": 10061,
- "tervakuoppa_h_7pv": 19453.2,
- "jumissa_nyt": 412,
+ "paivitetty": "2026-11-30 05:04 UTC",
+ "hyokkayksia_24h": 1384146,
+ "hyokkaajia_24h": 10052,
+ "tervakuoppa_h_7pv": 19918.9,
+ "jumissa_nyt": 408,
  "uutuus_pct": 8.0,
  "abuseipdb_paiva": 2700,
- "tekoaly_komentoja_24h": 5308,
- "docker_7pv": 3301,
- "syotteja_7pv": 1205,
+ "tekoaly_komentoja_24h": 5454,
+ "docker_7pv": 3299,
+ "syotteja_7pv": 1218,
  "maat": [
   [
    "Ukraine",
-   768668
+   716312
   ],
   [
    "Bulgaria",
-   653182
+   647554
   ],
   [
    "?",
-   291396
+   291963
   ],
   [
    "Iran",
-   178178
+   182333
   ],
   [
    "United States",
-   148899
+   149699
   ],
   [
    "Germany",
-   99813
+   99909
   ],
   [
    "Romania",
-   88339
-  ],
-  [
-   "China",
-   19646
+   90438
   ],
   [
    "Brazil",
-   19502
+   19520
+  ],
+  [
+   "China",
+   17522
   ],
   [
    "Indonesia",
@@ -54,7 +54,7 @@
  "hyokkaystyypit": [
   [
    "secret-file leak (.env/.git)",
-   3373
+   3395
   ],
   [
    "path traversal",
@@ -62,27 +62,27 @@
   ],
   [
    "hikvision",
-   399
+   394
   ],
   [
    "command injection",
-   228
+   225
   ],
   [
    "cgi",
-   193
+   196
   ],
   [
    "Exchange / PHP probes",
-   162
+   164
   ],
   [
    "Java services (actuator/solr)",
-   114
+   117
   ],
   [
    "boa",
-   74
+   73
   ]
  ],
  "docker_imaget": [
@@ -92,7 +92,7 @@
   ],
   [
    "alpine",
-   34
+   33
   ],
   [
    "ubuntu:18.04",
@@ -109,26 +109,26 @@
  ],
  "haitalliset_tagit": [
   [
-   "Mirai",
+   "Mirai TCP Scanner",
    3
   ],
   [
-   "Mirai TCP Scanner",
+   "Mirai",
    3
   ]
  ],
  "cvet": [
   [
    "CVE_2024_6387",
-   2384
+   2385
   ],
   [
    "CVE_2022_27255",
-   309
+   354
   ],
   [
    "CVE_1999_0517",
-   198
+   194
   ],
   [
    "CVE_2024_14007",
@@ -139,30 +139,30 @@
    20
   ],
   [
-   "CVE_2020_11547",
-   6
+   "CVE_2021_35394",
+   7
   ]
  ],
  "tunnukset": [
   [
    "anonymous",
-   199424
+   201265
   ],
   [
    "root",
-   112657
+   112797
   ],
   [
    "ubuntu",
-   13286
+   13280
   ],
   [
    "79",
-   9318
+   9367
   ],
   [
    "admin",
-   5154
+   5163
   ],
   [
    "Test",
@@ -170,14 +170,70 @@
   ],
   [
    "129",
-   2896
+   2922
   ],
   [
    "user",
-   2797
+   2793
   ]
  ],
  "varkaat": [
+  {
+   "aika": "2026-11-30 04:06",
+   "ip": "72.167.41.202",
+   "verkko": "AS398101 GoDaddy.com, LLC",
+   "maa": "US",
+   "kutsut": [
+    "GetSendQuota"
+   ]
+  },
+  {
+   "aika": "2026-11-30 04:05",
+   "ip": "72.167.41.202",
+   "verkko": "AS398101 GoDaddy.com, LLC",
+   "maa": "US",
+   "kutsut": [
+    "CreateUser",
+    "GetSendQuota"
+   ]
+  },
+  {
+   "aika": "2026-11-30 04:05",
+   "ip": "78.153.140.80",
+   "verkko": "AS202306 HOSTGLOBAL.PLUS LTD",
+   "maa": "GB",
+   "kutsut": [
+    "ListVerifiedEmailAddresses"
+   ]
+  },
+  {
+   "aika": "2026-11-30 04:05",
+   "ip": "72.167.41.202",
+   "verkko": "AS398101 GoDaddy.com, LLC",
+   "maa": "US",
+   "kutsut": [
+    "CreateUser",
+    "GetSendQuota"
+   ]
+  },
+  {
+   "aika": "2026-11-30 04:05",
+   "ip": "72.167.41.202",
+   "verkko": "AS398101 GoDaddy.com, LLC",
+   "maa": "US",
+   "kutsut": [
+    "GetSendQuota"
+   ]
+  },
+  {
+   "aika": "2026-11-30 04:04",
+   "ip": "78.153.140.80",
+   "verkko": "AS202306 HOSTGLOBAL.PLUS LTD",
+   "maa": "GB",
+   "kutsut": [
+    "CreateUser"
+   ]
+  },
   {
    "aika": "2026-11-30 03:42",
    "ip": "72.167.41.202",
@@ -264,62 +320,6 @@
    "maa": "GB",
    "kutsut": [
     "ListVerifiedEmailAddresses"
-   ]
-  },
-  {
-   "aika": "2026-11-30 01:04",
-   "ip": "78.153.140.80",
-   "verkko": "AS202306 HOSTGLOBAL.PLUS LTD",
-   "maa": "GB",
-   "kutsut": [
-    "ListVerifiedEmailAddresses"
-   ]
-  },
-  {
-   "aika": "2026-11-30 01:02",
-   "ip": "78.153.140.80",
-   "verkko": "AS202306 HOSTGLOBAL.PLUS LTD",
-   "maa": "GB",
-   "kutsut": [
-    "CreateUser"
-   ]
-  },
-  {
-   "aika": "2026-11-30 00:33",
-   "ip": "78.153.140.80",
-   "verkko": "AS202306 HOSTGLOBAL.PLUS LTD",
-   "maa": "GB",
-   "kutsut": [
-    "CreateUser",
-    "ListVerifiedEmailAddresses"
-   ]
-  },
-  {
-   "aika": "2026-11-29 14:27",
-   "ip": "94.124.15.118",
-   "verkko": "AS42927 S-NET Sp. z o.o.",
-   "maa": "PL",
-   "kutsut": [
-    "GetAccount"
-   ]
-  },
-  {
-   "aika": "2026-11-29 14:22",
-   "ip": "94.124.15.118",
-   "verkko": "AS42927 S-NET Sp. z o.o.",
-   "maa": "PL",
-   "kutsut": [
-    "GetAccount"
-   ]
-  },
-  {
-   "aika": "2026-11-29 14:07",
-   "ip": "20.201.77.247",
-   "verkko": "AS8075 Microsoft Corporation",
-   "maa": "BR",
-   "kutsut": [
-    "GetCallerIdentity",
-    "GetSendQuota"
    ]
   }
  ],
