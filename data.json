@@ -1,26 +1,26 @@
 {
- "paivitetty": "2026-11-30 12:04 UTC",
- "hyokkayksia_24h": 847641,
- "hyokkaajia_24h": 9998,
- "tervakuoppa_h_7pv": 22008.5,
- "jumissa_nyt": 408,
+ "paivitetty": "2026-11-30 13:01 UTC",
+ "hyokkayksia_24h": 831159,
+ "hyokkaajia_24h": 9954,
+ "tervakuoppa_h_7pv": 22295.5,
+ "jumissa_nyt": 407,
  "uutuus_pct": 8.0,
  "abuseipdb_paiva": 2700,
- "tekoaly_komentoja_24h": 5621,
- "docker_7pv": 3368,
- "syotteja_7pv": 1254,
+ "tekoaly_komentoja_24h": 5385,
+ "docker_7pv": 3361,
+ "syotteja_7pv": 1246,
  "maat": [
   [
    "Bulgaria",
-   623619
+   617580
   ],
   [
    "?",
-   290888
+   289628
   ],
   [
    "Ukraine",
-   227003
+   222766
   ],
   [
    "Iran",
@@ -28,23 +28,23 @@
   ],
   [
    "United States",
-   151252
+   151220
   ],
   [
    "Germany",
-   102262
+   102330
   ],
   [
    "Romania",
-   81885
+   79754
   ],
   [
    "China",
-   20855
+   20868
   ],
   [
    "Brazil",
-   19583
+   19589
   ],
   [
    "Indonesia",
@@ -54,27 +54,27 @@
  "hyokkaystyypit": [
   [
    "secret-file leak (.env/.git)",
-   3323
+   3039
   ],
   [
    "path traversal",
-   663
+   476
   ],
   [
    "hikvision",
-   374
-  ],
-  [
-   "cgi",
-   213
+   369
   ],
   [
    "command injection",
    212
   ],
   [
+   "cgi",
+   206
+  ],
+  [
    "Exchange / PHP probes",
-   169
+   163
   ],
   [
    "Java services (actuator/solr)",
@@ -100,7 +100,7 @@
   ],
   [
    "postgres:15",
-   20
+   19
   ],
   [
    "busybox:latest",
@@ -110,17 +110,17 @@
  "haitalliset_tagit": [
   [
    "Mirai",
-   5
+   3
   ],
   [
    "Mirai TCP Scanner",
-   5
+   3
   ]
  ],
  "cvet": [
   [
    "CVE_2024_6387",
-   2382
+   2381
   ],
   [
    "CVE_2022_27255",
@@ -136,7 +136,7 @@
   ],
   [
    "CVE_2021_35394",
-   8
+   7
   ],
   [
    "CVE_2016_20017",
@@ -146,23 +146,23 @@
  "tunnukset": [
   [
    "anonymous",
-   204992
+   204790
   ],
   [
    "root",
-   111752
+   111664
   ],
   [
    "ubuntu",
-   13161
+   13154
   ],
   [
    "79",
-   9605
+   9626
   ],
   [
    "admin",
-   5045
+   5034
   ],
   [
    "Test",
@@ -170,11 +170,11 @@
   ],
   [
    "129",
-   3050
+   3063
   ],
   [
    "user",
-   2731
+   2728
   ]
  ],
  "varkaat": [
