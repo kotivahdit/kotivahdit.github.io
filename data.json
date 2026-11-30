@@ -1,54 +1,54 @@
 {
- "paivitetty": "2026-11-30 18:02 UTC",
- "hyokkayksia_24h": 838049,
- "hyokkaajia_24h": 10158,
- "tervakuoppa_h_7pv": 23966.7,
- "jumissa_nyt": 410,
+ "paivitetty": "2026-11-30 19:00 UTC",
+ "hyokkayksia_24h": 892881,
+ "hyokkaajia_24h": 10193,
+ "tervakuoppa_h_7pv": 24229.5,
+ "jumissa_nyt": 413,
  "uutuus_pct": 8.0,
  "abuseipdb_paiva": 2700,
- "tekoaly_komentoja_24h": 4782,
+ "tekoaly_komentoja_24h": 4591,
  "docker_7pv": 3257,
  "syotteja_7pv": 1253,
  "maat": [
   [
    "Bulgaria",
-   596472
+   596993
   ],
   [
    "?",
-   290347
+   289693
   ],
   [
    "Ukraine",
-   222787
+   222790
   ],
   [
    "Iran",
    192171
   ],
   [
+   "The Netherlands",
+   145255
+  ],
+  [
    "United States",
-   145200
+   144919
   ],
   [
    "Germany",
-   102741
-  ],
-  [
-   "The Netherlands",
-   86564
+   102875
   ],
   [
    "Romania",
-   82277
+   83675
   ],
   [
    "Brazil",
-   19613
+   19631
   ],
   [
    "United Kingdom",
-   15377
+   15454
   ]
  ],
  "hyokkaystyypit": [
@@ -66,11 +66,11 @@
   ],
   [
    "cgi",
-   204
+   206
   ],
   [
    "command injection",
-   203
+   197
   ],
   [
    "Exchange / PHP probes",
@@ -110,25 +110,25 @@
  "haitalliset_tagit": [
   [
    "Mirai",
-   6
+   8
   ],
   [
    "Mirai TCP Scanner",
-   6
+   8
   ]
  ],
  "cvet": [
   [
    "CVE_2024_6387",
-   2367
+   2368
   ],
   [
    "CVE_2022_27255",
-   608
+   586
   ],
   [
    "CVE_1999_0517",
-   122
+   124
   ],
   [
    "CVE_2024_14007",
@@ -140,41 +140,41 @@
   ],
   [
    "CVE_2021_35394",
-   5
+   6
   ]
  ],
  "tunnukset": [
   [
    "anonymous",
-   203409
+   203157
   ],
   [
    "root",
-   112607
+   112679
   ],
   [
    "ubuntu",
-   13227
+   13209
   ],
   [
    "79",
-   9755
+   9777
   ],
   [
    "admin",
-   5148
-  ],
-  [
-   "Test",
-   3165
+   5144
   ],
   [
    "129",
+   3153
+  ],
+  [
+   "Test",
    3136
   ],
   [
    "user",
-   2791
+   2799
   ]
  ],
  "varkaat": [
