@@ -1,26 +1,26 @@
 {
- "paivitetty": "2026-11-30 11:02 UTC",
- "hyokkayksia_24h": 942292,
- "hyokkaajia_24h": 10010,
- "tervakuoppa_h_7pv": 21584.6,
- "jumissa_nyt": 405,
+ "paivitetty": "2026-11-30 12:04 UTC",
+ "hyokkayksia_24h": 847641,
+ "hyokkaajia_24h": 9998,
+ "tervakuoppa_h_7pv": 22008.5,
+ "jumissa_nyt": 408,
  "uutuus_pct": 8.0,
  "abuseipdb_paiva": 2700,
- "tekoaly_komentoja_24h": 5858,
- "docker_7pv": 3402,
- "syotteja_7pv": 1253,
+ "tekoaly_komentoja_24h": 5621,
+ "docker_7pv": 3368,
+ "syotteja_7pv": 1254,
  "maat": [
   [
    "Bulgaria",
-   628043
-  ],
-  [
-   "Ukraine",
-   308408
+   623619
   ],
   [
    "?",
-   293046
+   290888
+  ],
+  [
+   "Ukraine",
+   227003
   ],
   [
    "Iran",
@@ -28,23 +28,23 @@
   ],
   [
    "United States",
-   150306
+   151252
   ],
   [
    "Germany",
-   101974
+   102262
   ],
   [
    "Romania",
-   84058
+   81885
   ],
   [
    "China",
-   20825
+   20855
   ],
   [
    "Brazil",
-   19569
+   19583
   ],
   [
    "Indonesia",
@@ -54,7 +54,7 @@
  "hyokkaystyypit": [
   [
    "secret-file leak (.env/.git)",
-   3320
+   3323
   ],
   [
    "path traversal",
@@ -62,27 +62,27 @@
   ],
   [
    "hikvision",
-   375
-  ],
-  [
-   "command injection",
-   216
+   374
   ],
   [
    "cgi",
-   211
+   213
+  ],
+  [
+   "command injection",
+   212
   ],
   [
    "Exchange / PHP probes",
-   170
+   169
   ],
   [
    "Java services (actuator/solr)",
    134
   ],
   [
-   "boa",
-   72
+   "wordpress",
+   70
   ]
  ],
  "docker_imaget": [
@@ -92,7 +92,7 @@
   ],
   [
    "alpine",
-   33
+   31
   ],
   [
    "ubuntu:18.04",
@@ -110,25 +110,25 @@
  "haitalliset_tagit": [
   [
    "Mirai",
-   10
+   5
   ],
   [
    "Mirai TCP Scanner",
-   10
+   5
   ]
  ],
  "cvet": [
   [
    "CVE_2024_6387",
-   2381
+   2382
   ],
   [
    "CVE_2022_27255",
-   570
+   612
   ],
   [
    "CVE_1999_0517",
-   201
+   203
   ],
   [
    "CVE_2024_14007",
@@ -139,45 +139,58 @@
    8
   ],
   [
-   "CVE_2023_46604",
+   "CVE_2016_20017",
    4
   ]
  ],
  "tunnukset": [
   [
    "anonymous",
-   205272
+   204992
   ],
   [
    "root",
-   112320
+   111752
   ],
   [
    "ubuntu",
-   13211
+   13161
   ],
   [
    "79",
-   9551
+   9605
   ],
   [
    "admin",
-   5130
+   5045
   ],
   [
    "Test",
-   3188
+   3186
   ],
   [
    "129",
-   3029
+   3050
   ],
   [
    "user",
-   2766
+   2731
   ]
  ],
  "varkaat": [
+  {
+   "aika": "2026-11-30 11:14",
+   "ip": "134.19.179.211",
+   "verkko": "AS49453 Global Layer B.V.",
+   "maa": "NL",
+   "kutsut": [
+    "DescribeInstances",
+    "DescribeLaunchTemplates",
+    "DescribeNatGateways",
+    "DescribeNetworkInterfaces",
+    "DescribeRouteTables"
+   ]
+  },
   {
    "aika": "2026-11-30 09:17",
    "ip": "3.150.112.204",
@@ -300,15 +313,6 @@
    "ip": "92.112.40.83",
    "verkko": "AS219329 FLASH EDGE INFORMATION TECHNOLOGY LLC",
    "maa": "US",
-   "kutsut": [
-    "ListFoundationModels"
-   ]
-  },
-  {
-   "aika": "2026-11-30 09:16",
-   "ip": "14.96.158.178",
-   "verkko": "AS45820 Tata Teleservices ISP AS",
-   "maa": "IN",
    "kutsut": [
     "ListFoundationModels"
    ]
