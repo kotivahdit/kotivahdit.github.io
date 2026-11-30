@@ -1,50 +1,50 @@
 {
- "paivitetty": "2026-11-29 23:03 UTC",
- "hyokkayksia_24h": 1547135,
- "hyokkaajia_24h": 9991,
- "tervakuoppa_h_7pv": 17778.1,
- "jumissa_nyt": 403,
- "uutuus_pct": 7.7,
+ "paivitetty": "2026-11-30 00:01 UTC",
+ "hyokkayksia_24h": 1500232,
+ "hyokkaajia_24h": 9994,
+ "tervakuoppa_h_7pv": 18004.2,
+ "jumissa_nyt": 406,
+ "uutuus_pct": 8.0,
  "abuseipdb_paiva": 2700,
- "tekoaly_komentoja_24h": 5206,
- "docker_7pv": 3320,
- "syotteja_7pv": 1205,
+ "tekoaly_komentoja_24h": 5088,
+ "docker_7pv": 3314,
+ "syotteja_7pv": 1183,
  "maat": [
   [
    "Ukraine",
-   873191
+   831111
   ],
   [
    "Bulgaria",
-   665839
+   657034
   ],
   [
    "?",
-   290170
+   290414
   ],
   [
    "Iran",
-   165305
+   167243
   ],
   [
    "United States",
-   147444
+   147952
   ],
   [
    "Germany",
-   93834
+   99586
   ],
   [
    "Romania",
-   85579
+   83260
   ],
   [
    "China",
-   19827
+   19815
   ],
   [
    "Brazil",
-   19483
+   19508
   ],
   [
    "Indonesia",
@@ -54,7 +54,7 @@
  "hyokkaystyypit": [
   [
    "secret-file leak (.env/.git)",
-   3348
+   3333
   ],
   [
    "path traversal",
@@ -62,27 +62,27 @@
   ],
   [
    "hikvision",
-   414
+   413
   ],
   [
    "command injection",
-   240
+   236
   ],
   [
    "cgi",
-   192
+   189
   ],
   [
    "Exchange / PHP probes",
-   154
+   160
   ],
   [
    "Java services (actuator/solr)",
-   103
+   112
   ],
   [
    "boa",
-   77
+   76
   ]
  ],
  "docker_imaget": [
@@ -110,25 +110,25 @@
  "haitalliset_tagit": [
   [
    "Mirai",
-   7
+   5
   ],
   [
    "Mirai TCP Scanner",
-   7
+   5
   ]
  ],
  "cvet": [
   [
    "CVE_2024_6387",
-   2380
+   2379
   ],
   [
    "CVE_1999_0517",
-   187
+   184
   ],
   [
    "CVE_2022_27255",
-   129
+   177
   ],
   [
    "CVE_2001_0540",
@@ -146,23 +146,23 @@
  "tunnukset": [
   [
    "anonymous",
-   193026
+   194312
   ],
   [
    "root",
-   112023
+   112172
   ],
   [
    "ubuntu",
-   13249
+   13264
   ],
   [
    "79",
-   9200
+   9230
   ],
   [
    "admin",
-   5243
+   5227
   ],
   [
    "Test",
@@ -170,11 +170,11 @@
   ],
   [
    "129",
-   2805
+   2819
   ],
   [
    "user",
-   2790
+   2789
   ]
  ],
  "varkaat": [
@@ -361,6 +361,11 @@
    "pv": "2026-11-28",
    "hyokkayksia": 825098,
    "uutuus": 7.7
+  },
+  {
+   "pv": "2026-11-29",
+   "hyokkayksia": 1489389,
+   "uutuus": 8.0
   }
  ]
 }
