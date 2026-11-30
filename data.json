@@ -1,26 +1,26 @@
 {
- "paivitetty": "2026-11-30 09:01 UTC",
- "hyokkayksia_24h": 1099873,
- "hyokkaajia_24h": 10128,
- "tervakuoppa_h_7pv": 21075.5,
- "jumissa_nyt": 406,
+ "paivitetty": "2026-11-30 10:01 UTC",
+ "hyokkayksia_24h": 1022486,
+ "hyokkaajia_24h": 10077,
+ "tervakuoppa_h_7pv": 21355.7,
+ "jumissa_nyt": 408,
  "uutuus_pct": 8.0,
  "abuseipdb_paiva": 2700,
- "tekoaly_komentoja_24h": 5284,
- "docker_7pv": 3436,
- "syotteja_7pv": 1248,
+ "tekoaly_komentoja_24h": 5845,
+ "docker_7pv": 3408,
+ "syotteja_7pv": 1251,
  "maat": [
   [
    "Bulgaria",
-   631902
+   629668
   ],
   [
    "Ukraine",
-   447379
+   377846
   ],
   [
    "?",
-   292729
+   292945
   ],
   [
    "Iran",
@@ -28,23 +28,23 @@
   ],
   [
    "United States",
-   146730
+   150401
   ],
   [
    "Germany",
-   102080
+   102028
   ],
   [
    "Romania",
-   86247
+   85177
   ],
   [
    "China",
-   20852
+   20812
   ],
   [
    "Brazil",
-   19557
+   19565
   ],
   [
    "Indonesia",
@@ -54,7 +54,7 @@
  "hyokkaystyypit": [
   [
    "secret-file leak (.env/.git)",
-   3314
+   3318
   ],
   [
    "path traversal",
@@ -62,7 +62,7 @@
   ],
   [
    "hikvision",
-   383
+   381
   ],
   [
    "command injection",
@@ -70,19 +70,19 @@
   ],
   [
    "cgi",
-   206
+   208
   ],
   [
    "Exchange / PHP probes",
-   170
+   169
   ],
   [
    "Java services (actuator/solr)",
-   132
+   133
   ],
   [
    "boa",
-   73
+   72
   ]
  ],
  "docker_imaget": [
@@ -109,22 +109,22 @@
  ],
  "haitalliset_tagit": [
   [
-   "Mirai TCP Scanner",
-   3
+   "Mirai",
+   4
   ],
   [
-   "Mirai",
-   3
+   "Mirai TCP Scanner",
+   4
   ]
  ],
  "cvet": [
   [
    "CVE_2024_6387",
-   2382
+   2381
   ],
   [
    "CVE_2022_27255",
-   490
+   538
   ],
   [
    "CVE_1999_0517",
@@ -135,34 +135,34 @@
    27
   ],
   [
-   "CVE_2001_0540",
-   20
-  ],
-  [
    "CVE_2021_35394",
    8
+  ],
+  [
+   "CVE_2016_20017",
+   4
   ]
  ],
  "tunnukset": [
   [
    "anonymous",
-   205636
+   205488
   ],
   [
    "root",
-   112192
+   112374
   ],
   [
    "ubuntu",
-   13227
+   13226
   ],
   [
    "79",
-   9496
+   9528
   ],
   [
    "admin",
-   5128
+   5137
   ],
   [
    "Test",
@@ -170,160 +170,151 @@
   ],
   [
    "129",
-   2994
+   3013
   ],
   [
    "user",
-   2765
+   2768
   ]
  ],
  "varkaat": [
   {
-   "aika": "2026-11-30 05:05",
-   "ip": "78.153.140.80",
-   "verkko": "AS202306 HOSTGLOBAL.PLUS LTD",
-   "maa": "GB",
-   "kutsut": [
-    "ListVerifiedEmailAddresses"
-   ]
-  },
-  {
-   "aika": "2026-11-30 05:02",
-   "ip": "78.153.140.80",
-   "verkko": "AS202306 HOSTGLOBAL.PLUS LTD",
-   "maa": "GB",
-   "kutsut": [
-    "CreateUser",
-    "ListVerifiedEmailAddresses"
-   ]
-  },
-  {
-   "aika": "2026-11-30 04:06",
-   "ip": "72.167.41.202",
-   "verkko": "AS398101 GoDaddy.com, LLC",
+   "aika": "2026-11-30 09:17",
+   "ip": "3.150.112.204",
+   "verkko": "AS16509 Amazon.com, Inc.",
    "maa": "US",
    "kutsut": [
-    "GetSendQuota"
+    "ListFoundationModels"
    ]
   },
   {
-   "aika": "2026-11-30 04:05",
-   "ip": "72.167.41.202",
-   "verkko": "AS398101 GoDaddy.com, LLC",
+   "aika": "2026-11-30 09:16",
+   "ip": "92.113.208.124",
+   "verkko": "AS219329 FLASH EDGE INFORMATION TECHNOLOGY LLC",
    "maa": "US",
    "kutsut": [
-    "CreateUser",
-    "GetSendQuota"
+    "ListFoundationModels"
    ]
   },
   {
-   "aika": "2026-11-30 04:05",
-   "ip": "78.153.140.80",
-   "verkko": "AS202306 HOSTGLOBAL.PLUS LTD",
-   "maa": "GB",
-   "kutsut": [
-    "ListVerifiedEmailAddresses"
-   ]
-  },
-  {
-   "aika": "2026-11-30 04:05",
-   "ip": "72.167.41.202",
-   "verkko": "AS398101 GoDaddy.com, LLC",
+   "aika": "2026-11-30 09:16",
+   "ip": "142.173.165.23",
+   "verkko": "AS6079 RCN",
    "maa": "US",
    "kutsut": [
-    "CreateUser",
-    "GetSendQuota"
+    "ListFoundationModels"
    ]
   },
   {
-   "aika": "2026-11-30 04:05",
-   "ip": "72.167.41.202",
-   "verkko": "AS398101 GoDaddy.com, LLC",
+   "aika": "2026-11-30 09:16",
+   "ip": "3.14.82.155",
+   "verkko": "AS16509 Amazon.com, Inc.",
    "maa": "US",
    "kutsut": [
-    "GetSendQuota"
+    "ListFoundationModels"
    ]
   },
   {
-   "aika": "2026-11-30 04:04",
-   "ip": "78.153.140.80",
-   "verkko": "AS202306 HOSTGLOBAL.PLUS LTD",
-   "maa": "GB",
+   "aika": "2026-11-30 09:16",
+   "ip": "178.173.102.164",
+   "verkko": "AS47759 POIG Ltd.",
+   "maa": "RU",
    "kutsut": [
-    "CreateUser"
+    "ListFoundationModels"
    ]
   },
   {
-   "aika": "2026-11-30 03:42",
-   "ip": "72.167.41.202",
-   "verkko": "AS398101 GoDaddy.com, LLC",
+   "aika": "2026-11-30 09:16",
+   "ip": "195.63.30.187",
+   "verkko": "AS200373 3xK Tech GmbH",
+   "maa": "DE",
+   "kutsut": [
+    "ListFoundationModels"
+   ]
+  },
+  {
+   "aika": "2026-11-30 09:16",
+   "ip": "185.124.230.0",
+   "verkko": "AS12737 KrasPromStroy, LLC",
+   "maa": "RU",
+   "kutsut": [
+    "ListFoundationModels"
+   ]
+  },
+  {
+   "aika": "2026-11-30 09:16",
+   "ip": "142.173.160.106",
+   "verkko": "AS6079 RCN",
    "maa": "US",
    "kutsut": [
-    "CreateUser",
-    "GetSendQuota"
+    "ListFoundationModels"
    ]
   },
   {
-   "aika": "2026-11-30 03:46",
-   "ip": "72.167.41.202",
-   "verkko": "AS398101 GoDaddy.com, LLC",
+   "aika": "2026-11-30 09:16",
+   "ip": "41.90.172.4",
+   "verkko": "AS33771 Safaricom Limited",
+   "maa": "KE",
+   "kutsut": [
+    "ListFoundationModels"
+   ]
+  },
+  {
+   "aika": "2026-11-30 09:16",
+   "ip": "209.200.239.218",
+   "verkko": "AS212238 Datacamp Limited",
+   "maa": "CA",
+   "kutsut": [
+    "ListFoundationModels"
+   ]
+  },
+  {
+   "aika": "2026-11-30 09:16",
+   "ip": "34.145.205.88",
+   "verkko": "AS396982 Google LLC",
    "maa": "US",
    "kutsut": [
-    "CreateUser",
-    "GetSendQuota"
+    "ListFoundationModels"
    ]
   },
   {
-   "aika": "2026-11-30 03:04",
-   "ip": "78.153.140.80",
-   "verkko": "AS202306 HOSTGLOBAL.PLUS LTD",
-   "maa": "GB",
+   "aika": "2026-11-30 09:16",
+   "ip": "195.64.239.172",
+   "verkko": "AS211250 TELECOM TRADE LLC",
+   "maa": "UA",
    "kutsut": [
-    "ListVerifiedEmailAddresses"
+    "ListFoundationModels"
    ]
   },
   {
-   "aika": "2026-11-30 03:03",
-   "ip": "78.153.140.80",
-   "verkko": "AS202306 HOSTGLOBAL.PLUS LTD",
-   "maa": "GB",
+   "aika": "2026-11-30 09:16",
+   "ip": "138.84.149.243",
+   "verkko": "AS4775 Globe Telecoms",
+   "maa": "PH",
    "kutsut": [
-    "CreateUser",
-    "ListVerifiedEmailAddresses"
+    "ListFoundationModels"
    ]
   },
   {
-   "aika": "2026-11-30 02:04",
-   "ip": "78.153.140.80",
-   "verkko": "AS202306 HOSTGLOBAL.PLUS LTD",
-   "maa": "GB",
+   "aika": "2026-11-30 09:16",
+   "ip": "92.112.40.83",
+   "verkko": "AS219329 FLASH EDGE INFORMATION TECHNOLOGY LLC",
+   "maa": "US",
    "kutsut": [
-    "CreateUser",
-    "ListVerifiedEmailAddresses"
+    "ListFoundationModels"
    ]
   },
   {
-   "aika": "2026-11-30 02:04",
-   "ip": "78.153.140.80",
-   "verkko": "AS202306 HOSTGLOBAL.PLUS LTD",
-   "maa": "GB",
+   "aika": "2026-11-30 09:16",
+   "ip": "14.96.158.178",
+   "verkko": "AS45820 Tata Teleservices ISP AS",
+   "maa": "IN",
    "kutsut": [
-    "CreateUser",
-    "ListVerifiedEmailAddresses"
-   ]
-  },
-  {
-   "aika": "2026-11-30 01:33",
-   "ip": "78.153.140.80",
-   "verkko": "AS202306 HOSTGLOBAL.PLUS LTD",
-   "maa": "GB",
-   "kutsut": [
-    "CreateUser",
-    "ListVerifiedEmailAddresses"
+    "ListFoundationModels"
    ]
   }
  ],
- "varkaita_yht": 2504,
+ "varkaita_yht": 2576,
  "historia": [
   {
    "pv": "2026-11-20",
