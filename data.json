@@ -1,64 +1,64 @@
 {
- "paivitetty": "2026-12-01 03:01 UTC",
- "hyokkayksia_24h": 1121341,
- "hyokkaajia_24h": 10554,
- "tervakuoppa_h_7pv": 27100.2,
- "jumissa_nyt": 406,
+ "paivitetty": "2026-12-01 04:02 UTC",
+ "hyokkayksia_24h": 1115423,
+ "hyokkaajia_24h": 10598,
+ "tervakuoppa_h_7pv": 27349.5,
+ "jumissa_nyt": 403,
  "uutuus_pct": 6.8,
  "abuseipdb_paiva": 2700,
- "tekoaly_komentoja_24h": 4729,
- "docker_7pv": 3439,
- "syotteja_7pv": 1279,
+ "tekoaly_komentoja_24h": 5648,
+ "docker_7pv": 3487,
+ "syotteja_7pv": 1293,
  "maat": [
   [
    "Bulgaria",
-   546465
+   541672
   ],
   [
    "The Netherlands",
-   485425
+   485553
   ],
   [
    "Ukraine",
-   237339
+   242430
   ],
   [
    "?",
-   215521
+   208977
   ],
   [
    "Iran",
-   191329
+   191324
   ],
   [
    "United States",
-   166475
+   166330
   ],
   [
    "Romania",
-   92550
-  ],
-  [
-   "Brazil",
-   19675
-  ],
-  [
-   "China",
-   18476
+   93097
   ],
   [
    "Germany",
-   16220
+   22373
+  ],
+  [
+   "Brazil",
+   19677
+  ],
+  [
+   "United Kingdom",
+   16075
   ]
  ],
  "hyokkaystyypit": [
   [
    "secret-file leak (.env/.git)",
-   2692
+   2782
   ],
   [
    "hikvision",
-   318
+   316
   ],
   [
    "cgi",
@@ -69,16 +69,16 @@
    182
   ],
   [
-   "Exchange / PHP probes",
-   167
-  ],
-  [
    "path traversal",
    166
   ],
   [
+   "Exchange / PHP probes",
+   163
+  ],
+  [
    "Java services (actuator/solr)",
-   141
+   142
   ],
   [
    "wordpress",
@@ -92,7 +92,7 @@
   ],
   [
    "alpine",
-   32
+   35
   ],
   [
    "postgres:15",
@@ -110,29 +110,29 @@
  "haitalliset_tagit": [
   [
    "Mirai TCP Scanner",
-   7
+   6
   ],
   [
    "Mirai",
-   7
+   6
   ]
  ],
  "cvet": [
   [
    "CVE_2024_6387",
-   2369
+   2367
   ],
   [
    "CVE_2022_27255",
-   385
+   361
   ],
   [
    "CVE_1999_0517",
-   141
+   136
   ],
   [
    "CVE_2024_14007",
-   24
+   23
   ],
   [
    "CVE_2001_0540",
@@ -146,23 +146,23 @@
  "tunnukset": [
   [
    "anonymous",
-   200475
+   200226
   ],
   [
    "root",
-   86699
+   84281
   ],
   [
    "ubuntu",
-   12942
+   12919
   ],
   [
    "79",
-   9890
+   9896
   ],
   [
    "admin",
-   5156
+   5164
   ],
   [
    "129",
@@ -170,14 +170,24 @@
   ],
   [
    "Test",
-   2888
+   2868
   ],
   [
    "user",
-   2719
+   2711
   ]
  ],
  "varkaat": [
+  {
+   "aika": "2026-12-01 03:02",
+   "ip": "78.153.140.80",
+   "verkko": "AS202306 HOSTGLOBAL.PLUS LTD",
+   "maa": "GB",
+   "kutsut": [
+    "CreateUser",
+    "ListVerifiedEmailAddresses"
+   ]
+  },
   {
    "aika": "2026-12-01 02:25",
    "ip": "52.91.30.68",
@@ -312,15 +322,6 @@
    "ip": "104.222.161.129",
    "verkko": "AS20853 eTOP sp. z o.o.",
    "maa": "PL",
-   "kutsut": [
-    "GetSMSAttributes"
-   ]
-  },
-  {
-   "aika": "2026-12-01 00:10",
-   "ip": "160.124.23.251",
-   "verkko": "AS132839 POWER LINE DATACENTER",
-   "maa": "HK",
    "kutsut": [
     "GetSMSAttributes"
    ]
