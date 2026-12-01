@@ -1,64 +1,64 @@
 {
- "paivitetty": "2026-12-01 14:00 UTC",
- "hyokkayksia_24h": 1718590,
- "hyokkaajia_24h": 10852,
- "tervakuoppa_h_7pv": 30702.5,
- "jumissa_nyt": 408,
+ "paivitetty": "2026-12-01 15:03 UTC",
+ "hyokkayksia_24h": 1711881,
+ "hyokkaajia_24h": 10633,
+ "tervakuoppa_h_7pv": 30972.3,
+ "jumissa_nyt": 407,
  "uutuus_pct": 6.8,
  "abuseipdb_paiva": 2700,
- "tekoaly_komentoja_24h": 4401,
- "docker_7pv": 4422,
- "syotteja_7pv": 1383,
+ "tekoaly_komentoja_24h": 4380,
+ "docker_7pv": 4420,
+ "syotteja_7pv": 1391,
  "maat": [
   [
    "Ukraine",
-   925478
+   925468
   ],
   [
    "The Netherlands",
-   486450
+   486200
   ],
   [
    "Bulgaria",
-   463712
+   459663
   ],
   [
    "Iran",
-   191174
+   191159
   ],
   [
    "United States",
-   170826
+   172112
   ],
   [
    "?",
-   125881
+   120753
   ],
   [
    "Romania",
-   93488
+   92419
   ],
   [
    "Germany",
-   20027
+   19764
   ],
   [
    "Brazil",
-   19747
+   19749
   ],
   [
    "Indonesia",
-   12667
+   12547
   ]
  ],
  "hyokkaystyypit": [
   [
    "secret-file leak (.env/.git)",
-   3172
+   3204
   ],
   [
    "hikvision",
-   281
+   275
   ],
   [
    "cgi",
@@ -110,21 +110,21 @@
  "haitalliset_tagit": [
   [
    "Mirai TCP Scanner",
-   10
+   13
   ],
   [
    "Mirai",
-   10
+   13
   ]
  ],
  "cvet": [
   [
    "CVE_2024_6387",
-   2316
+   2218
   ],
   [
    "CVE_1999_0517",
-   129
+   127
   ],
   [
    "CVE_2022_27255",
@@ -146,179 +146,175 @@
  "tunnukset": [
   [
    "anonymous",
-   197735
+   197558
   ],
   [
    "root",
-   55467
+   54096
   ],
   [
    "ubuntu",
-   12659
+   12646
   ],
   [
    "79",
-   9856
+   9842
   ],
   [
    "admin",
-   5085
+   5104
   ],
   [
    "129",
-   3256
+   3251
   ],
   [
    "user",
-   2622
+   2616
   ],
   [
    "Test",
-   2538
+   2500
   ]
  ],
  "varkaat": [
   {
-   "aika": "2026-12-01 12:25",
-   "ip": "134.19.179.211",
-   "verkko": "AS49453 Global Layer B.V.",
-   "maa": "NL",
-   "kutsut": [
-    "DescribeImages",
-    "DescribeSubnets",
-    "DescribeVpcs",
-    "GetCallerIdentity",
-    "RunInstances"
-   ]
-  },
-  {
-   "aika": "2026-12-01 10:21",
-   "ip": "81.199.26.64",
-   "verkko": "AS62240 Clouvider Limited",
-   "maa": "DE",
+   "aika": "2026-12-01 14:46",
+   "ip": "18.227.218.150",
+   "verkko": "AS16509 Amazon.com, Inc.",
+   "maa": "US",
    "kutsut": [
     "ListFoundationModels"
    ]
   },
   {
-   "aika": "2026-12-01 10:21",
-   "ip": "81.199.26.65",
-   "verkko": "AS62240 Clouvider Limited",
-   "maa": "DE",
+   "aika": "2026-12-01 14:46",
+   "ip": "142.173.175.212",
+   "verkko": "AS6079 RCN",
+   "maa": "US",
    "kutsut": [
     "ListFoundationModels"
    ]
   },
   {
-   "aika": "2026-12-01 10:21",
-   "ip": "85.203.15.224",
-   "verkko": "AS62240 Clouvider Limited",
-   "maa": "DE",
+   "aika": "2026-12-01 14:45",
+   "ip": "103.157.48.104",
+   "verkko": "AS63859 PT. Eka Mas Republik",
+   "maa": "ID",
    "kutsut": [
     "ListFoundationModels"
    ]
   },
   {
-   "aika": "2026-12-01 10:21",
-   "ip": "85.203.15.156",
-   "verkko": "AS62240 Clouvider Limited",
-   "maa": "DE",
+   "aika": "2026-12-01 14:45",
+   "ip": "82.40.80.56",
+   "verkko": "AS40403 Rocks Computer Services, LLC",
+   "maa": "US",
    "kutsut": [
     "ListFoundationModels"
    ]
   },
   {
-   "aika": "2026-12-01 10:21",
-   "ip": "85.203.15.150",
-   "verkko": "AS62240 Clouvider Limited",
-   "maa": "DE",
+   "aika": "2026-12-01 14:45",
+   "ip": "18.222.248.4",
+   "verkko": "AS16509 Amazon.com, Inc.",
+   "maa": "US",
    "kutsut": [
     "ListFoundationModels"
    ]
   },
   {
-   "aika": "2026-12-01 10:21",
-   "ip": "85.203.15.164",
-   "verkko": "AS62240 Clouvider Limited",
-   "maa": "DE",
+   "aika": "2026-12-01 14:45",
+   "ip": "18.117.114.11",
+   "verkko": "AS16509 Amazon.com, Inc.",
+   "maa": "US",
    "kutsut": [
     "ListFoundationModels"
    ]
   },
   {
-   "aika": "2026-12-01 10:21",
-   "ip": "81.199.26.63",
-   "verkko": "AS62240 Clouvider Limited",
-   "maa": "DE",
+   "aika": "2026-12-01 14:45",
+   "ip": "92.113.169.176",
+   "verkko": "AS6079 RCN",
+   "maa": "US",
    "kutsut": [
     "ListFoundationModels"
    ]
   },
   {
-   "aika": "2026-12-01 10:21",
-   "ip": "85.203.15.168",
-   "verkko": "AS62240 Clouvider Limited",
-   "maa": "DE",
+   "aika": "2026-12-01 14:45",
+   "ip": "169.0.157.233",
+   "verkko": "AS37611 AFRIHOST SP (PTY) LTD",
+   "maa": "ZA",
    "kutsut": [
     "ListFoundationModels"
    ]
   },
   {
-   "aika": "2026-12-01 10:21",
-   "ip": "85.203.15.166",
-   "verkko": "AS62240 Clouvider Limited",
-   "maa": "DE",
+   "aika": "2026-12-01 14:45",
+   "ip": "107.167.43.154",
+   "verkko": "AS36352 HostPapa",
+   "maa": "US",
    "kutsut": [
     "ListFoundationModels"
    ]
   },
   {
-   "aika": "2026-12-01 10:21",
-   "ip": "85.203.15.171",
-   "verkko": "AS62240 Clouvider Limited",
-   "maa": "DE",
+   "aika": "2026-12-01 14:45",
+   "ip": "18.191.132.189",
+   "verkko": "AS16509 Amazon.com, Inc.",
+   "maa": "US",
    "kutsut": [
     "ListFoundationModels"
    ]
   },
   {
-   "aika": "2026-12-01 10:21",
-   "ip": "81.199.26.57",
-   "verkko": "AS62240 Clouvider Limited",
-   "maa": "DE",
+   "aika": "2026-12-01 14:44",
+   "ip": "46.203.212.238",
+   "verkko": "AS20853 eTOP sp. z o.o.",
+   "maa": "PL",
    "kutsut": [
     "ListFoundationModels"
    ]
   },
   {
-   "aika": "2026-12-01 10:21",
-   "ip": "85.203.15.160",
-   "verkko": "AS62240 Clouvider Limited",
-   "maa": "DE",
+   "aika": "2026-12-01 14:44",
+   "ip": "104.207.37.200",
+   "verkko": "AS200373 3xK Tech GmbH",
+   "maa": "US",
    "kutsut": [
     "ListFoundationModels"
    ]
   },
   {
-   "aika": "2026-12-01 10:21",
-   "ip": "85.203.15.158",
-   "verkko": "AS62240 Clouvider Limited",
-   "maa": "DE",
+   "aika": "2026-12-01 14:44",
+   "ip": "130.12.19.255",
+   "verkko": "AS398340 IDC Cube",
+   "maa": "US",
    "kutsut": [
     "ListFoundationModels"
    ]
   },
   {
-   "aika": "2026-12-01 10:21",
-   "ip": "81.199.26.59",
-   "verkko": "AS62240 Clouvider Limited",
-   "maa": "DE",
+   "aika": "2026-12-01 14:44",
+   "ip": "64.204.234.218",
+   "verkko": "AS21743 Atlas Networks Corporation",
+   "maa": "US",
+   "kutsut": [
+    "GetCallerIdentity"
+   ]
+  },
+  {
+   "aika": "2026-12-01 14:44",
+   "ip": "64.137.79.223",
+   "verkko": "AS50304 Blix Solutions AS",
+   "maa": "NO",
    "kutsut": [
     "ListFoundationModels"
    ]
   }
  ],
- "varkaita_yht": 2669,
+ "varkaita_yht": 2740,
  "historia": [
   {
    "pv": "2026-11-20",
