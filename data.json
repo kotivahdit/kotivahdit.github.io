@@ -1,60 +1,60 @@
 {
- "paivitetty": "2026-11-30 23:04 UTC",
- "hyokkayksia_24h": 1011175,
- "hyokkaajia_24h": 10357,
- "tervakuoppa_h_7pv": 25944.6,
- "jumissa_nyt": 406,
- "uutuus_pct": 8.0,
+ "paivitetty": "2026-12-01 00:03 UTC",
+ "hyokkayksia_24h": 1069235,
+ "hyokkaajia_24h": 10440,
+ "tervakuoppa_h_7pv": 26290.2,
+ "jumissa_nyt": 403,
+ "uutuus_pct": 6.8,
  "abuseipdb_paiva": 2700,
- "tekoaly_komentoja_24h": 5838,
- "docker_7pv": 3269,
- "syotteja_7pv": 1280,
+ "tekoaly_komentoja_24h": 5381,
+ "docker_7pv": 3544,
+ "syotteja_7pv": 1270,
  "maat": [
   [
    "Bulgaria",
-   569295
+   574825
   ],
   [
    "The Netherlands",
-   387459
+   441158
   ],
   [
    "?",
-   251543
+   243625
   ],
   [
    "Ukraine",
-   223704
+   223706
   ],
   [
    "Iran",
-   191376
+   191368
   ],
   [
    "United States",
-   144660
+   145653
   ],
   [
    "Romania",
-   85243
+   85203
   ],
   [
-   "Germany",
-   23060
+   "China",
+   20653
   ],
   [
    "Brazil",
-   19645
+   19653
   ],
   [
-   "United Kingdom",
-   16120
+   "Germany",
+   16266
   ]
  ],
  "hyokkaystyypit": [
   [
    "secret-file leak (.env/.git)",
-   2737
+   2643
   ],
   [
    "hikvision",
@@ -62,23 +62,23 @@
   ],
   [
    "cgi",
-   204
+   208
   ],
   [
    "command injection",
-   188
-  ],
-  [
-   "path traversal",
-   177
+   189
   ],
   [
    "Exchange / PHP probes",
-   170
+   169
+  ],
+  [
+   "path traversal",
+   166
   ],
   [
    "Java services (actuator/solr)",
-   143
+   138
   ],
   [
    "wordpress",
@@ -104,17 +104,17 @@
   ],
   [
    "busybox:latest",
-   9
+   11
   ]
  ],
  "haitalliset_tagit": [
   [
-   "Mirai TCP Scanner",
-   18
+   "Mirai",
+   19
   ],
   [
-   "Mirai",
-   18
+   "Mirai TCP Scanner",
+   19
   ]
  ],
  "cvet": [
@@ -124,18 +124,18 @@
   ],
   [
    "CVE_2022_27255",
-   536
+   494
   ],
   [
    "CVE_1999_0517",
-   124
-  ],
-  [
-   "CVE_2001_0540",
-   22
+   123
   ],
   [
    "CVE_2024_14007",
+   25
+  ],
+  [
+   "CVE_2001_0540",
    22
   ],
   [
@@ -146,35 +146,35 @@
  "tunnukset": [
   [
    "anonymous",
-   201943
+   201620
   ],
   [
    "root",
-   99128
+   96486
   ],
   [
    "ubuntu",
-   13056
+   13029
   ],
   [
    "79",
-   9878
+   9901
   ],
   [
    "admin",
-   4989
+   5110
   ],
   [
    "129",
-   3246
+   3261
   ],
   [
    "Test",
-   2990
+   2966
   ],
   [
    "user",
-   2729
+   2730
   ]
  ],
  "varkaat": [
@@ -365,6 +365,11 @@
    "pv": "2026-11-29",
    "hyokkayksia": 1489389,
    "uutuus": 8.0
+  },
+  {
+   "pv": "2026-11-30",
+   "hyokkayksia": 1029232,
+   "uutuus": 6.8
   }
  ]
 }
