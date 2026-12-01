@@ -1,60 +1,60 @@
 {
- "paivitetty": "2026-12-01 12:01 UTC",
- "hyokkayksia_24h": 1632944,
- "hyokkaajia_24h": 10885,
- "tervakuoppa_h_7pv": 30081.6,
- "jumissa_nyt": 407,
+ "paivitetty": "2026-12-01 13:02 UTC",
+ "hyokkayksia_24h": 1705909,
+ "hyokkaajia_24h": 10922,
+ "tervakuoppa_h_7pv": 30341.2,
+ "jumissa_nyt": 406,
  "uutuus_pct": 6.8,
  "abuseipdb_paiva": 2700,
- "tekoaly_komentoja_24h": 4336,
- "docker_7pv": 4415,
- "syotteja_7pv": 1366,
+ "tekoaly_komentoja_24h": 4337,
+ "docker_7pv": 4422,
+ "syotteja_7pv": 1379,
  "maat": [
   [
    "Ukraine",
-   823720
+   898558
   ],
   [
    "The Netherlands",
-   486565
+   486533
   ],
   [
    "Bulgaria",
-   479236
+   476699
   ],
   [
    "Iran",
-   191195
+   191179
   ],
   [
    "United States",
-   168229
+   168737
   ],
   [
    "?",
-   140908
+   133538
   ],
   [
    "Romania",
-   95027
+   93893
   ],
   [
    "Germany",
-   20939
+   20281
   ],
   [
    "Brazil",
-   19741
+   19745
   ],
   [
    "Indonesia",
-   12867
+   12763
   ]
  ],
  "hyokkaystyypit": [
   [
    "secret-file leak (.env/.git)",
-   3108
+   3151
   ],
   [
    "hikvision",
@@ -66,11 +66,11 @@
   ],
   [
    "Exchange / PHP probes",
-   164
+   165
   ],
   [
    "command injection",
-   159
+   156
   ],
   [
    "Java services (actuator/solr)",
@@ -96,7 +96,7 @@
   ],
   [
    "postgres:15",
-   28
+   30
   ],
   [
    "ubuntu:18.04",
@@ -110,21 +110,21 @@
  "haitalliset_tagit": [
   [
    "Mirai",
-   14
+   10
   ],
   [
    "Mirai TCP Scanner",
-   14
+   10
   ]
  ],
  "cvet": [
   [
    "CVE_2024_6387",
-   2373
+   2372
   ],
   [
    "CVE_1999_0517",
-   125
+   128
   ],
   [
    "CVE_2022_27255",
@@ -146,38 +146,51 @@
  "tunnukset": [
   [
    "anonymous",
-   198069
+   197896
   ],
   [
    "root",
-   59957
+   57578
   ],
   [
    "ubuntu",
-   12678
+   12662
   ],
   [
    "79",
-   9876
+   9860
   ],
   [
    "admin",
-   5069
+   5074
   ],
   [
    "129",
-   3264
+   3258
   ],
   [
    "user",
-   2640
+   2620
   ],
   [
    "Test",
-   2591
+   2559
   ]
  ],
  "varkaat": [
+  {
+   "aika": "2026-12-01 12:25",
+   "ip": "134.19.179.211",
+   "verkko": "AS49453 Global Layer B.V.",
+   "maa": "NL",
+   "kutsut": [
+    "DescribeImages",
+    "DescribeSubnets",
+    "DescribeVpcs",
+    "GetCallerIdentity",
+    "RunInstances"
+   ]
+  },
   {
    "aika": "2026-12-01 10:21",
    "ip": "81.199.26.64",
@@ -302,15 +315,6 @@
    "maa": "DE",
    "kutsut": [
     "ListFoundationModels"
-   ]
-  },
-  {
-   "aika": "2026-12-01 10:20",
-   "ip": "85.203.15.99",
-   "verkko": "AS62240 Clouvider Limited",
-   "maa": "DE",
-   "kutsut": [
-    "GetCallerIdentity"
    ]
   }
  ],
