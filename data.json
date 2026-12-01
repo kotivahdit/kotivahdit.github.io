@@ -1,76 +1,76 @@
 {
- "paivitetty": "2026-12-01 09:00 UTC",
- "hyokkayksia_24h": 1434424,
- "hyokkaajia_24h": 10699,
- "tervakuoppa_h_7pv": 29093.8,
- "jumissa_nyt": 408,
+ "paivitetty": "2026-12-01 10:01 UTC",
+ "hyokkayksia_24h": 1493440,
+ "hyokkaajia_24h": 10755,
+ "tervakuoppa_h_7pv": 29529.2,
+ "jumissa_nyt": 402,
  "uutuus_pct": 6.8,
  "abuseipdb_paiva": 2700,
- "tekoaly_komentoja_24h": 4433,
- "docker_7pv": 3826,
- "syotteja_7pv": 1338,
+ "tekoaly_komentoja_24h": 4299,
+ "docker_7pv": 4052,
+ "syotteja_7pv": 1354,
  "maat": [
   [
    "Ukraine",
-   598311
+   673082
   ],
   [
    "Bulgaria",
-   512452
+   494860
   ],
   [
    "The Netherlands",
-   485630
+   486522
   ],
   [
    "Iran",
-   191248
+   191225
   ],
   [
    "United States",
-   170310
+   168103
   ],
   [
    "?",
-   165085
+   156385
   ],
   [
    "Romania",
-   95352
+   95426
   ],
   [
    "Germany",
-   23371
+   22754
   ],
   [
    "Brazil",
-   19717
+   19735
   ],
   [
    "United Kingdom",
-   15647
+   15502
   ]
  ],
  "hyokkaystyypit": [
   [
    "secret-file leak (.env/.git)",
-   3057
+   3154
   ],
   [
    "hikvision",
-   299
+   295
   ],
   [
    "cgi",
    210
   ],
   [
-   "command injection",
-   170
-  ],
-  [
    "path traversal",
    166
+  ],
+  [
+   "command injection",
+   165
   ],
   [
    "Exchange / PHP probes",
@@ -78,7 +78,7 @@
   ],
   [
    "Java services (actuator/solr)",
-   142
+   146
   ],
   [
    "wordpress",
@@ -109,26 +109,26 @@
  ],
  "haitalliset_tagit": [
   [
-   "Mirai",
-   15
+   "Mirai TCP Scanner",
+   16
   ],
   [
-   "Mirai TCP Scanner",
-   15
+   "Mirai",
+   16
   ]
  ],
  "cvet": [
   [
    "CVE_2024_6387",
-   2369
+   2368
   ],
   [
    "CVE_2022_27255",
-   180
+   131
   ],
   [
    "CVE_1999_0517",
-   122
+   121
   ],
   [
    "CVE_2024_14007",
@@ -146,50 +146,41 @@
  "tunnukset": [
   [
    "anonymous",
-   198697
+   198441
   ],
   [
    "root",
-   68811
+   65022
   ],
   [
    "ubuntu",
-   12782
+   12697
   ],
   [
    "79",
-   9894
+   9886
   ],
   [
    "admin",
-   5116
+   5066
   ],
   [
    "129",
-   3260
+   3265
   ],
   [
    "Test",
-   2712
+   2671
   ],
   [
    "user",
-   2691
+   2635
   ]
  ],
  "varkaat": [
   {
-   "aika": "2026-12-01 08:20",
-   "ip": "85.203.15.225",
-   "verkko": "AS62240 Clouvider Limited",
-   "maa": "DE",
-   "kutsut": [
-    "GetSendQuota"
-   ]
-  },
-  {
-   "aika": "2026-12-01 08:19",
-   "ip": "81.199.26.57",
+   "aika": "2026-12-01 09:49",
+   "ip": "85.203.15.151",
    "verkko": "AS62240 Clouvider Limited",
    "maa": "DE",
    "kutsut": [
@@ -197,17 +188,8 @@
    ]
   },
   {
-   "aika": "2026-12-01 08:19",
-   "ip": "85.203.15.153",
-   "verkko": "AS62240 Clouvider Limited",
-   "maa": "DE",
-   "kutsut": [
-    "Converse"
-   ]
-  },
-  {
-   "aika": "2026-12-01 08:19",
-   "ip": "85.203.15.172",
+   "aika": "2026-12-01 09:49",
+   "ip": "85.203.15.164",
    "verkko": "AS62240 Clouvider Limited",
    "maa": "DE",
    "kutsut": [
@@ -215,17 +197,8 @@
    ]
   },
   {
-   "aika": "2026-12-01 08:19",
-   "ip": "85.203.15.167",
-   "verkko": "AS62240 Clouvider Limited",
-   "maa": "DE",
-   "kutsut": [
-    "GetSendQuota"
-   ]
-  },
-  {
-   "aika": "2026-12-01 08:19",
-   "ip": "85.203.15.159",
+   "aika": "2026-12-01 09:49",
+   "ip": "81.199.26.58",
    "verkko": "AS62240 Clouvider Limited",
    "maa": "DE",
    "kutsut": [
@@ -233,8 +206,8 @@
    ]
   },
   {
-   "aika": "2026-12-01 08:19",
-   "ip": "81.199.26.53",
+   "aika": "2026-12-01 09:49",
+   "ip": "85.203.15.221",
    "verkko": "AS62240 Clouvider Limited",
    "maa": "DE",
    "kutsut": [
@@ -242,17 +215,8 @@
    ]
   },
   {
-   "aika": "2026-12-01 08:19",
-   "ip": "81.199.26.68",
-   "verkko": "AS62240 Clouvider Limited",
-   "maa": "DE",
-   "kutsut": [
-    "Converse"
-   ]
-  },
-  {
-   "aika": "2026-12-01 08:19",
-   "ip": "85.203.15.162",
+   "aika": "2026-12-01 09:49",
+   "ip": "85.203.15.168",
    "verkko": "AS62240 Clouvider Limited",
    "maa": "DE",
    "kutsut": [
@@ -261,8 +225,17 @@
    ]
   },
   {
-   "aika": "2026-12-01 08:19",
-   "ip": "85.203.15.228",
+   "aika": "2026-12-01 09:49",
+   "ip": "81.199.26.63",
+   "verkko": "AS62240 Clouvider Limited",
+   "maa": "DE",
+   "kutsut": [
+    "GetSendQuota"
+   ]
+  },
+  {
+   "aika": "2026-12-01 09:49",
+   "ip": "81.199.26.70",
    "verkko": "AS62240 Clouvider Limited",
    "maa": "DE",
    "kutsut": [
@@ -270,55 +243,79 @@
    ]
   },
   {
-   "aika": "2026-12-01 05:33",
-   "ip": "78.153.140.80",
-   "verkko": "AS202306 HOSTGLOBAL.PLUS LTD",
-   "maa": "GB",
+   "aika": "2026-12-01 09:49",
+   "ip": "81.199.26.69",
+   "verkko": "AS62240 Clouvider Limited",
+   "maa": "DE",
    "kutsut": [
-    "CreateUser",
-    "ListVerifiedEmailAddresses"
+    "Converse"
    ]
   },
   {
-   "aika": "2026-12-01 05:34",
-   "ip": "78.153.140.80",
-   "verkko": "AS202306 HOSTGLOBAL.PLUS LTD",
-   "maa": "GB",
+   "aika": "2026-12-01 09:49",
+   "ip": "81.199.26.59",
+   "verkko": "AS62240 Clouvider Limited",
+   "maa": "DE",
    "kutsut": [
-    "CreateUser",
-    "ListVerifiedEmailAddresses"
+    "GetSendQuota"
    ]
   },
   {
-   "aika": "2026-12-01 04:18",
-   "ip": "78.153.140.80",
-   "verkko": "AS202306 HOSTGLOBAL.PLUS LTD",
-   "maa": "GB",
+   "aika": "2026-12-01 09:49",
+   "ip": "81.199.26.64",
+   "verkko": "AS62240 Clouvider Limited",
+   "maa": "DE",
    "kutsut": [
-    "ListVerifiedEmailAddresses"
+    "Converse"
    ]
   },
   {
-   "aika": "2026-12-01 04:08",
-   "ip": "78.153.140.80",
-   "verkko": "AS202306 HOSTGLOBAL.PLUS LTD",
-   "maa": "GB",
+   "aika": "2026-12-01 09:49",
+   "ip": "85.203.15.157",
+   "verkko": "AS62240 Clouvider Limited",
+   "maa": "DE",
    "kutsut": [
-    "ListVerifiedEmailAddresses"
+    "GetSendQuota"
    ]
   },
   {
-   "aika": "2026-12-01 03:02",
-   "ip": "78.153.140.80",
-   "verkko": "AS202306 HOSTGLOBAL.PLUS LTD",
-   "maa": "GB",
+   "aika": "2026-12-01 09:12",
+   "ip": "95.134.101.109",
+   "verkko": "AS219329 FLASH EDGE INFORMATION TECHNOLOGY LLC",
+   "maa": "US",
    "kutsut": [
-    "CreateUser",
-    "ListVerifiedEmailAddresses"
+    "GetCallerIdentity"
+   ]
+  },
+  {
+   "aika": "2026-12-01 09:11",
+   "ip": "123.253.50.172",
+   "verkko": "AS136515 Dasca Cable Services, Inc.",
+   "maa": "PH",
+   "kutsut": [
+    "ListFoundationModels"
+   ]
+  },
+  {
+   "aika": "2026-12-01 09:11",
+   "ip": "78.105.126.183",
+   "verkko": "AS6079 RCN",
+   "maa": "US",
+   "kutsut": [
+    "GetCallerIdentity"
+   ]
+  },
+  {
+   "aika": "2026-12-01 08:20",
+   "ip": "85.203.15.225",
+   "verkko": "AS62240 Clouvider Limited",
+   "maa": "DE",
+   "kutsut": [
+    "GetSendQuota"
    ]
   }
  ],
- "varkaita_yht": 2645,
+ "varkaita_yht": 2659,
  "historia": [
   {
    "pv": "2026-11-20",
