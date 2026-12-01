@@ -1,60 +1,60 @@
 {
- "paivitetty": "2026-12-01 15:03 UTC",
- "hyokkayksia_24h": 1711881,
- "hyokkaajia_24h": 10633,
- "tervakuoppa_h_7pv": 30972.3,
- "jumissa_nyt": 407,
+ "paivitetty": "2026-12-01 16:00 UTC",
+ "hyokkayksia_24h": 1710393,
+ "hyokkaajia_24h": 10462,
+ "tervakuoppa_h_7pv": 31157.9,
+ "jumissa_nyt": 413,
  "uutuus_pct": 6.8,
  "abuseipdb_paiva": 2700,
- "tekoaly_komentoja_24h": 4380,
- "docker_7pv": 4420,
- "syotteja_7pv": 1391,
+ "tekoaly_komentoja_24h": 4401,
+ "docker_7pv": 4432,
+ "syotteja_7pv": 1403,
  "maat": [
   [
    "Ukraine",
-   925468
+   925467
   ],
   [
    "The Netherlands",
-   486200
+   485889
   ],
   [
    "Bulgaria",
-   459663
+   457435
   ],
   [
    "Iran",
-   191159
+   191144
   ],
   [
    "United States",
-   172112
+   172749
   ],
   [
    "?",
-   120753
+   117984
   ],
   [
    "Romania",
-   92419
-  ],
-  [
-   "Germany",
-   19764
+   91845
   ],
   [
    "Brazil",
-   19749
+   19889
+  ],
+  [
+   "Germany",
+   19684
   ],
   [
    "Indonesia",
-   12547
+   12451
   ]
  ],
  "hyokkaystyypit": [
   [
    "secret-file leak (.env/.git)",
-   3204
+   3246
   ],
   [
    "hikvision",
@@ -62,7 +62,7 @@
   ],
   [
    "cgi",
-   209
+   208
   ],
   [
    "Exchange / PHP probes",
@@ -74,7 +74,7 @@
   ],
   [
    "Java services (actuator/solr)",
-   141
+   140
   ],
   [
    "wordpress",
@@ -109,22 +109,22 @@
  ],
  "haitalliset_tagit": [
   [
-   "Mirai TCP Scanner",
-   13
+   "Mirai",
+   14
   ],
   [
-   "Mirai",
-   13
+   "Mirai TCP Scanner",
+   14
   ]
  ],
  "cvet": [
   [
    "CVE_2024_6387",
-   2218
+   2132
   ],
   [
    "CVE_1999_0517",
-   127
+   125
   ],
   [
    "CVE_2022_27255",
@@ -146,35 +146,35 @@
  "tunnukset": [
   [
    "anonymous",
-   197558
+   197389
   ],
   [
    "root",
-   54096
+   53217
   ],
   [
    "ubuntu",
-   12646
+   12630
   ],
   [
    "79",
-   9842
+   9845
   ],
   [
    "admin",
-   5104
+   5075
   ],
   [
    "129",
-   3251
+   3248
   ],
   [
    "user",
-   2616
+   2610
   ],
   [
    "Test",
-   2500
+   2462
   ]
  ],
  "varkaat": [
