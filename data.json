@@ -1,68 +1,68 @@
 {
- "paivitetty": "2026-12-01 13:02 UTC",
- "hyokkayksia_24h": 1705909,
- "hyokkaajia_24h": 10922,
- "tervakuoppa_h_7pv": 30341.2,
- "jumissa_nyt": 406,
+ "paivitetty": "2026-12-01 14:00 UTC",
+ "hyokkayksia_24h": 1718590,
+ "hyokkaajia_24h": 10852,
+ "tervakuoppa_h_7pv": 30702.5,
+ "jumissa_nyt": 408,
  "uutuus_pct": 6.8,
  "abuseipdb_paiva": 2700,
- "tekoaly_komentoja_24h": 4337,
+ "tekoaly_komentoja_24h": 4401,
  "docker_7pv": 4422,
- "syotteja_7pv": 1379,
+ "syotteja_7pv": 1383,
  "maat": [
   [
    "Ukraine",
-   898558
+   925478
   ],
   [
    "The Netherlands",
-   486533
+   486450
   ],
   [
    "Bulgaria",
-   476699
+   463712
   ],
   [
    "Iran",
-   191179
+   191174
   ],
   [
    "United States",
-   168737
+   170826
   ],
   [
    "?",
-   133538
+   125881
   ],
   [
    "Romania",
-   93893
+   93488
   ],
   [
    "Germany",
-   20281
+   20027
   ],
   [
    "Brazil",
-   19745
+   19747
   ],
   [
    "Indonesia",
-   12763
+   12667
   ]
  ],
  "hyokkaystyypit": [
   [
    "secret-file leak (.env/.git)",
-   3151
+   3172
   ],
   [
    "hikvision",
-   287
+   281
   ],
   [
    "cgi",
-   206
+   209
   ],
   [
    "Exchange / PHP probes",
@@ -70,11 +70,11 @@
   ],
   [
    "command injection",
-   156
+   151
   ],
   [
    "Java services (actuator/solr)",
-   145
+   141
   ],
   [
    "wordpress",
@@ -109,22 +109,22 @@
  ],
  "haitalliset_tagit": [
   [
-   "Mirai",
+   "Mirai TCP Scanner",
    10
   ],
   [
-   "Mirai TCP Scanner",
+   "Mirai",
    10
   ]
  ],
  "cvet": [
   [
    "CVE_2024_6387",
-   2372
+   2316
   ],
   [
    "CVE_1999_0517",
-   128
+   129
   ],
   [
    "CVE_2022_27255",
@@ -139,42 +139,42 @@
    20
   ],
   [
-   "CVE_2020_11547",
-   12
+   "CVE_2018_2893",
+   10
   ]
  ],
  "tunnukset": [
   [
    "anonymous",
-   197896
+   197735
   ],
   [
    "root",
-   57578
+   55467
   ],
   [
    "ubuntu",
-   12662
+   12659
   ],
   [
    "79",
-   9860
+   9856
   ],
   [
    "admin",
-   5074
+   5085
   ],
   [
    "129",
-   3258
+   3256
   ],
   [
    "user",
-   2620
+   2622
   ],
   [
    "Test",
-   2559
+   2538
   ]
  ],
  "varkaat": [
