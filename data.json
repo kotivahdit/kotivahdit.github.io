@@ -1,64 +1,64 @@
 {
- "paivitetty": "2026-12-01 19:03 UTC",
- "hyokkayksia_24h": 1554599,
- "hyokkaajia_24h": 9882,
- "tervakuoppa_h_7pv": 32872.6,
- "jumissa_nyt": 398,
+ "paivitetty": "2026-12-01 20:03 UTC",
+ "hyokkayksia_24h": 1489163,
+ "hyokkaajia_24h": 9632,
+ "tervakuoppa_h_7pv": 33312.8,
+ "jumissa_nyt": 405,
  "uutuus_pct": 6.8,
  "abuseipdb_paiva": 2700,
- "tekoaly_komentoja_24h": 5236,
- "docker_7pv": 4400,
- "syotteja_7pv": 1431,
+ "tekoaly_komentoja_24h": 5082,
+ "docker_7pv": 4423,
+ "syotteja_7pv": 1445,
  "maat": [
   [
    "Ukraine",
-   925458
+   925127
   ],
   [
    "Bulgaria",
-   451957
+   451290
   ],
   [
    "The Netherlands",
-   347857
+   286192
   ],
   [
    "Iran",
-   191194
+   191218
   ],
   [
    "United States",
-   171108
+   169962
   ],
   [
    "?",
-   116162
+   116472
   ],
   [
    "Romania",
-   91117
+   90148
   ],
   [
    "Brazil",
-   20362
+   20368
   ],
   [
    "Germany",
-   19280
+   19106
   ],
   [
    "Vietnam",
-   12236
+   12239
   ]
  ],
  "hyokkaystyypit": [
   [
    "secret-file leak (.env/.git)",
-   3380
+   3468
   ],
   [
    "hikvision",
-   266
+   261
   ],
   [
    "cgi",
@@ -66,11 +66,11 @@
   ],
   [
    "Exchange / PHP probes",
-   172
+   176
   ],
   [
    "command injection",
-   143
+   140
   ],
   [
    "Java services (actuator/solr)",
@@ -95,12 +95,12 @@
    34
   ],
   [
-   "ubuntu:18.04",
-   24
+   "postgres:15",
+   25
   ],
   [
-   "postgres:15",
-   21
+   "ubuntu:18.04",
+   24
   ],
   [
    "busybox:latest",
@@ -110,21 +110,21 @@
  "haitalliset_tagit": [
   [
    "Mirai",
-   7
+   5
   ],
   [
    "Mirai TCP Scanner",
-   7
+   5
   ]
  ],
  "cvet": [
   [
    "CVE_2024_6387",
-   1828
+   1728
   ],
   [
    "CVE_1999_0517",
-   115
+   110
   ],
   [
    "CVE_2022_27255",
@@ -146,38 +146,64 @@
  "tunnukset": [
   [
    "anonymous",
-   197910
+   197659
   ],
   [
    "root",
-   52585
+   52503
   ],
   [
    "ubuntu",
-   12589
+   12559
   ],
   [
    "79",
-   9802
+   9787
   ],
   [
    "admin",
-   5097
+   5108
   ],
   [
    "129",
-   3230
+   3228
   ],
   [
    "user",
-   2638
+   2645
   ],
   [
    "Test",
-   2320
+   2284
   ]
  ],
  "varkaat": [
+  {
+   "aika": "2026-12-01 19:12",
+   "ip": "3.94.3.242",
+   "verkko": "AS14618 Amazon.com, Inc.",
+   "maa": "US",
+   "kutsut": [
+    "DescribeInstances",
+    "GetCallerIdentity",
+    "GetCostAndUsage",
+    "GetSMSAttributes",
+    "GetSendQuota"
+   ]
+  },
+  {
+   "aika": "2026-12-01 19:12",
+   "ip": "174.129.133.207",
+   "verkko": "AS14618 Amazon.com, Inc.",
+   "maa": "US",
+   "kutsut": [
+    "DescribeInstances",
+    "GetCallerIdentity",
+    "GetCostAndUsage",
+    "GetSMSAttributes",
+    "GetSendQuota"
+   ]
+  },
   {
    "aika": "2026-12-01 18:42",
    "ip": "116.202.115.181",
@@ -322,34 +348,9 @@
     "DescribeVpcs",
     "RunInstances"
    ]
-  },
-  {
-   "aika": "2026-12-01 17:12",
-   "ip": "54.196.98.213",
-   "verkko": "AS14618 Amazon.com, Inc.",
-   "maa": "US",
-   "kutsut": [
-    "DescribeInstances",
-    "GetCallerIdentity",
-    "GetCostAndUsage",
-    "GetSMSAttributes",
-    "GetSendQuota"
-   ]
-  },
-  {
-   "aika": "2026-12-01 17:12",
-   "ip": "100.30.234.131",
-   "verkko": "AS14618 Amazon.com, Inc.",
-   "maa": "US",
-   "kutsut": [
-    "DescribeInstances",
-    "GetCallerIdentity",
-    "GetSMSAttributes",
-    "GetSendQuota"
-   ]
   }
  ],
- "varkaita_yht": 2754,
+ "varkaita_yht": 2756,
  "historia": [
   {
    "pv": "2026-11-20",
