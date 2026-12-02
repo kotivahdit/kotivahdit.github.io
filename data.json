@@ -1,64 +1,64 @@
 {
- "paivitetty": "2026-12-02 13:01 UTC",
- "hyokkayksia_24h": 770035,
- "hyokkaajia_24h": 8714,
- "tervakuoppa_h_7pv": 37520.1,
- "jumissa_nyt": 400,
+ "paivitetty": "2026-12-02 14:03 UTC",
+ "hyokkayksia_24h": 744846,
+ "hyokkaajia_24h": 8828,
+ "tervakuoppa_h_7pv": 38064.7,
+ "jumissa_nyt": 404,
  "uutuus_pct": 7.9,
  "abuseipdb_paiva": 2700,
- "tekoaly_komentoja_24h": 6045,
- "docker_7pv": 4682,
- "syotteja_7pv": 1585,
+ "tekoaly_komentoja_24h": 5972,
+ "docker_7pv": 4668,
+ "syotteja_7pv": 1593,
  "maat": [
   [
    "Ukraine",
-   497850
+   468257
   ],
   [
    "Bulgaria",
-   357912
+   357792
   ],
   [
    "United States",
-   195113
+   197679
   ],
   [
    "Iran",
-   192221
+   191807
   ],
   [
    "?",
-   120961
+   120911
   ],
   [
    "Romania",
-   94258
+   94992
   ],
   [
    "Vietnam",
-   26320
+   28533
   ],
   [
    "Brazil",
-   22647
+   22979
   ],
   [
    "Germany",
-   13711
+   13745
   ],
   [
    "Spain",
-   11867
+   11996
   ]
  ],
  "hyokkaystyypit": [
   [
    "secret-file leak (.env/.git)",
-   4053
+   4150
   ],
   [
    "hikvision",
-   208
+   204
   ],
   [
    "cgi",
@@ -66,23 +66,23 @@
   ],
   [
    "Exchange / PHP probes",
-   185
+   184
   ],
   [
    "Java services (actuator/solr)",
-   132
+   129
   ],
   [
    "command injection",
    111
   ],
   [
-   "wordpress",
-   78
+   "path traversal",
+   106
   ],
   [
-   "boa",
-   62
+   "wordpress",
+   77
   ]
  ],
  "docker_imaget": [
@@ -120,15 +120,15 @@
  "cvet": [
   [
    "CVE_2024_6387",
-   2419
+   2368
   ],
   [
    "CVE_1999_0517",
-   132
+   129
   ],
   [
    "CVE_2022_27255",
-   86
+   102
   ],
   [
    "CVE_2002_1149",
@@ -136,7 +136,7 @@
   ],
   [
    "CVE_2025_55182",
-   17
+   13
   ],
   [
    "CVE_2023_46604",
@@ -146,38 +146,65 @@
  "tunnukset": [
   [
    "anonymous",
-   204517
+   205299
   ],
   [
    "root",
-   48630
+   48535
   ],
   [
    "ubuntu",
-   12029
+   12018
   ],
   [
    "79",
-   9564
+   9544
   ],
   [
    "admin",
-   5064
+   5048
   ],
   [
    "129",
-   3168
+   3167
   ],
   [
    "hello",
-   2822
+   2990
   ],
   [
    "user",
-   2474
+   2500
   ]
  ],
  "varkaat": [
+  {
+   "aika": "2026-12-02 13:21",
+   "ip": "139.84.197.65",
+   "verkko": "AS20473 The Constant Company, LLC",
+   "maa": "AU",
+   "kutsut": [
+    "GetCallerIdentity"
+   ]
+  },
+  {
+   "aika": "2026-12-02 13:20",
+   "ip": "85.208.50.16",
+   "verkko": "AS216253 Interhive OU",
+   "maa": "DE",
+   "kutsut": [
+    "ListFoundationModels"
+   ]
+  },
+  {
+   "aika": "2026-12-02 13:20",
+   "ip": "142.173.171.82",
+   "verkko": "AS6079 RCN",
+   "maa": "US",
+   "kutsut": [
+    "GetCallerIdentity"
+   ]
+  },
   {
    "aika": "2026-12-02 12:04",
    "ip": "134.19.179.211",
@@ -289,36 +316,9 @@
    "kutsut": [
     "ListRoles"
    ]
-  },
-  {
-   "aika": "2026-12-02 11:06",
-   "ip": "176.105.222.43",
-   "verkko": "AS24812 RPC HomeNet Ltd.",
-   "maa": "UA",
-   "kutsut": [
-    "ListUsers"
-   ]
-  },
-  {
-   "aika": "2026-12-02 11:06",
-   "ip": "187.61.112.202",
-   "verkko": "AS263047 CORP BR TELECOMUNICACOES LTDA - LINK FULL",
-   "maa": "BR",
-   "kutsut": [
-    "ListRoles"
-   ]
-  },
-  {
-   "aika": "2026-12-02 11:05",
-   "ip": "188.52.62.90",
-   "verkko": "AS25019 Saudi Telecom Company JSC",
-   "maa": "SA",
-   "kutsut": [
-    "ListSecrets"
-   ]
   }
  ],
- "varkaita_yht": 3158,
+ "varkaita_yht": 3161,
  "historia": [
   {
    "pv": "2026-11-20",
