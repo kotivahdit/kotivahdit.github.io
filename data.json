@@ -1,64 +1,64 @@
 {
- "paivitetty": "2026-12-02 09:04 UTC",
- "hyokkayksia_24h": 1063812,
- "hyokkaajia_24h": 8709,
- "tervakuoppa_h_7pv": 36872.0,
- "jumissa_nyt": 407,
+ "paivitetty": "2026-12-02 10:03 UTC",
+ "hyokkayksia_24h": 992917,
+ "hyokkaajia_24h": 8743,
+ "tervakuoppa_h_7pv": 37341.5,
+ "jumissa_nyt": 402,
  "uutuus_pct": 7.9,
  "abuseipdb_paiva": 2700,
- "tekoaly_komentoja_24h": 5974,
- "docker_7pv": 4587,
- "syotteja_7pv": 1567,
+ "tekoaly_komentoja_24h": 6003,
+ "docker_7pv": 4590,
+ "syotteja_7pv": 1572,
  "maat": [
   [
    "Ukraine",
-   797480
+   722363
   ],
   [
    "Bulgaria",
-   373945
+   371262
   ],
   [
    "Iran",
-   192091
+   192132
   ],
   [
    "United States",
-   191556
+   191407
   ],
   [
    "?",
-   120321
+   120407
   ],
   [
    "Romania",
-   89781
-  ],
-  [
-   "Brazil",
-   21913
+   91091
   ],
   [
    "Vietnam",
-   21218
+   22229
+  ],
+  [
+   "Brazil",
+   22059
   ],
   [
    "Germany",
-   13583
+   13584
   ],
   [
    "Spain",
-   11555
+   11619
   ]
  ],
  "hyokkaystyypit": [
   [
    "secret-file leak (.env/.git)",
-   3761
+   3795
   ],
   [
    "hikvision",
-   218
+   216
   ],
   [
    "cgi",
@@ -109,22 +109,22 @@
  ],
  "haitalliset_tagit": [
   [
-   "Mirai TCP Scanner",
-   11
+   "Mirai",
+   17
   ],
   [
-   "Mirai",
-   11
+   "Mirai TCP Scanner",
+   17
   ]
  ],
  "cvet": [
   [
    "CVE_2024_6387",
-   2812
+   2715
   ],
   [
    "CVE_1999_0517",
-   159
+   150
   ],
   [
    "CVE_2022_27255",
@@ -132,7 +132,7 @@
   ],
   [
    "CVE_2002_1149",
-   19
+   17
   ],
   [
    "CVE_2025_55182",
@@ -146,35 +146,35 @@
  "tunnukset": [
   [
    "anonymous",
-   202033
+   202543
   ],
   [
    "root",
-   50565
+   49973
   ],
   [
    "ubuntu",
-   12226
+   12169
   ],
   [
    "79",
-   9587
+   9572
   ],
   [
    "admin",
-   5108
+   5088
   ],
   [
    "129",
-   3191
+   3183
   ],
   [
    "user",
-   2572
+   2539
   ],
   [
    "hello",
-   2466
+   2539
   ]
  ],
  "varkaat": [
