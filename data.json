@@ -1,14 +1,14 @@
 {
- "paivitetty": "2026-12-02 15:03 UTC",
- "hyokkayksia_24h": 757313,
- "hyokkaajia_24h": 9036,
- "tervakuoppa_h_7pv": 38294.6,
- "jumissa_nyt": 403,
+ "paivitetty": "2026-12-02 16:04 UTC",
+ "hyokkayksia_24h": 763458,
+ "hyokkaajia_24h": 9281,
+ "tervakuoppa_h_7pv": 38494.6,
+ "jumissa_nyt": 402,
  "uutuus_pct": 7.9,
  "abuseipdb_paiva": 2700,
- "tekoaly_komentoja_24h": 5879,
- "docker_7pv": 4657,
- "syotteja_7pv": 1598,
+ "tekoaly_komentoja_24h": 5860,
+ "docker_7pv": 4676,
+ "syotteja_7pv": 1600,
  "maat": [
   [
    "Ukraine",
@@ -16,53 +16,53 @@
   ],
   [
    "Bulgaria",
-   356550
+   355693
   ],
   [
    "United States",
-   205184
+   207022
   ],
   [
    "Iran",
-   191577
+   191373
   ],
   [
    "?",
-   121653
+   121537
   ],
   [
    "Romania",
-   94182
+   94256
   ],
   [
    "Vietnam",
-   29876
+   31028
   ],
   [
    "Brazil",
-   23187
+   23355
   ],
   [
    "Germany",
-   13774
+   13793
   ],
   [
    "Spain",
-   12075
+   12140
   ]
  ],
  "hyokkaystyypit": [
   [
    "secret-file leak (.env/.git)",
-   4169
+   4201
   ],
   [
    "hikvision",
-   198
+   196
   ],
   [
    "cgi",
-   192
+   194
   ],
   [
    "Exchange / PHP probes",
@@ -70,15 +70,15 @@
   ],
   [
    "Java services (actuator/solr)",
-   131
-  ],
-  [
-   "command injection",
-   110
+   132
   ],
   [
    "path traversal",
    107
+  ],
+  [
+   "command injection",
+   105
   ],
   [
    "wordpress",
@@ -92,7 +92,7 @@
   ],
   [
    "alpine",
-   38
+   39
   ],
   [
    "postgres:15",
@@ -109,22 +109,22 @@
  ],
  "haitalliset_tagit": [
   [
-   "Mirai",
-   4
+   "Mirai TCP Scanner",
+   14
   ],
   [
-   "Mirai TCP Scanner",
-   4
+   "Mirai",
+   14
   ]
  ],
  "cvet": [
   [
    "CVE_2024_6387",
-   2369
+   2363
   ],
   [
    "CVE_1999_0517",
-   146
+   155
   ],
   [
    "CVE_2022_27255",
@@ -132,7 +132,7 @@
   ],
   [
    "CVE_2002_1149",
-   17
+   14
   ],
   [
    "CVE_2016_20017",
@@ -146,38 +146,50 @@
  "tunnukset": [
   [
    "anonymous",
-   205542
+   205702
   ],
   [
    "root",
-   48466
+   48266
   ],
   [
    "ubuntu",
-   12002
+   11993
   ],
   [
    "79",
-   9531
+   9521
   ],
   [
    "admin",
-   5029
-  ],
-  [
-   "129",
-   3168
+   5035
   ],
   [
    "hello",
-   3085
+   3168
+  ],
+  [
+   "129",
+   3161
   ],
   [
    "user",
-   2518
+   2513
   ]
  ],
  "varkaat": [
+  {
+   "aika": "2026-12-02 15:25",
+   "ip": "83.175.108.9",
+   "verkko": "AS31510 Innsbrucker Kommunalbetriebe AG",
+   "maa": "AT",
+   "kutsut": [
+    "GetAccountSendingEnabled",
+    "GetCallerIdentity",
+    "GetSendQuota",
+    "ListIdentities"
+   ]
+  },
   {
    "aika": "2026-12-02 14:38",
    "ip": "102.220.163.214",
@@ -310,18 +322,9 @@
    "kutsut": [
     "ListRoles"
    ]
-  },
-  {
-   "aika": "2026-12-02 11:06",
-   "ip": "188.70.0.106",
-   "verkko": "AS29357 NATIONAL MOBILE TELECOMMUNICATIONS COMPANY K.S.C.P.",
-   "maa": "KW",
-   "kutsut": [
-    "ListRoles"
-   ]
   }
  ],
- "varkaita_yht": 3162,
+ "varkaita_yht": 3163,
  "historia": [
   {
    "pv": "2026-11-20",
