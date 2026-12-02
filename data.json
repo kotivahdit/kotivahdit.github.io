@@ -1,64 +1,64 @@
 {
- "paivitetty": "2026-12-02 01:04 UTC",
- "hyokkayksia_24h": 1147117,
- "hyokkaajia_24h": 8451,
- "tervakuoppa_h_7pv": 34866.7,
- "jumissa_nyt": 398,
+ "paivitetty": "2026-12-02 02:00 UTC",
+ "hyokkayksia_24h": 1070956,
+ "hyokkaajia_24h": 8211,
+ "tervakuoppa_h_7pv": 35093.9,
+ "jumissa_nyt": 402,
  "uutuus_pct": 7.9,
  "abuseipdb_paiva": 2700,
- "tekoaly_komentoja_24h": 70,
- "docker_7pv": 4583,
- "syotteja_7pv": 1471,
+ "tekoaly_komentoja_24h": 988,
+ "docker_7pv": 4600,
+ "syotteja_7pv": 1478,
  "maat": [
   [
    "Ukraine",
-   920905
+   858417
   ],
   [
    "Bulgaria",
-   416730
+   411966
   ],
   [
    "Iran",
-   191700
+   191759
   ],
   [
    "United States",
-   153733
+   148344
   ],
   [
    "?",
-   118333
+   118608
   ],
   [
    "Romania",
-   90807
+   90571
   ],
   [
    "Brazil",
-   20406
+   20416
   ],
   [
    "Germany",
-   18260
+   18131
   ],
   [
    "Vietnam",
-   12228
+   12230
   ],
   [
    "Indonesia",
-   11655
+   11599
   ]
  ],
  "hyokkaystyypit": [
   [
    "secret-file leak (.env/.git)",
-   3499
+   3533
   ],
   [
    "hikvision",
-   245
+   242
   ],
   [
    "cgi",
@@ -82,7 +82,7 @@
   ],
   [
    "boa",
-   62
+   61
   ]
  ],
  "docker_imaget": [
@@ -92,7 +92,7 @@
   ],
   [
    "alpine",
-   39
+   40
   ],
   [
    "postgres:15",
@@ -120,15 +120,15 @@
  "cvet": [
   [
    "CVE_2024_6387",
-   1241
+   1153
   ],
   [
    "CVE_1999_0517",
-   84
+   71
   ],
   [
    "CVE_2024_14007",
-   6
+   4
   ],
   [
    "CVE_2020_11547",
@@ -146,23 +146,23 @@
  "tunnukset": [
   [
    "anonymous",
-   197921
+   197887
   ],
   [
    "root",
-   52100
+   52410
   ],
   [
    "ubuntu",
-   12501
+   12513
   ],
   [
    "79",
-   9704
+   9691
   ],
   [
    "admin",
-   5146
+   5172
   ],
   [
    "129",
@@ -170,14 +170,54 @@
   ],
   [
    "user",
-   2677
+   2685
   ],
   [
    "Test",
-   2140
+   2111
   ]
  ],
  "varkaat": [
+  {
+   "aika": "2026-12-02 01:33",
+   "ip": "78.153.140.80",
+   "verkko": "AS202306 HOSTGLOBAL.PLUS LTD",
+   "maa": "GB",
+   "kutsut": [
+    "CreateUser",
+    "ListVerifiedEmailAddresses"
+   ]
+  },
+  {
+   "aika": "2026-12-02 01:31",
+   "ip": "78.153.140.80",
+   "verkko": "AS202306 HOSTGLOBAL.PLUS LTD",
+   "maa": "GB",
+   "kutsut": [
+    "CreateUser",
+    "ListVerifiedEmailAddresses"
+   ]
+  },
+  {
+   "aika": "2026-12-02 01:03",
+   "ip": "78.153.140.80",
+   "verkko": "AS202306 HOSTGLOBAL.PLUS LTD",
+   "maa": "GB",
+   "kutsut": [
+    "CreateUser",
+    "ListVerifiedEmailAddresses"
+   ]
+  },
+  {
+   "aika": "2026-12-02 01:02",
+   "ip": "78.153.140.80",
+   "verkko": "AS202306 HOSTGLOBAL.PLUS LTD",
+   "maa": "GB",
+   "kutsut": [
+    "CreateUser",
+    "ListVerifiedEmailAddresses"
+   ]
+  },
   {
    "aika": "2026-12-02 00:43",
    "ip": "23.165.8.141",
@@ -298,49 +338,6 @@
     "DescribeInstances",
     "GetSMSAttributes",
     "GetSendQuota"
-   ]
-  },
-  {
-   "aika": "2026-12-01 18:36",
-   "ip": "116.202.115.181",
-   "verkko": "AS24940 Hetzner Online GmbH",
-   "maa": "DE",
-   "kutsut": [
-    "GetCallerIdentity",
-    "ListFoundationModels"
-   ]
-  },
-  {
-   "aika": "2026-12-01 17:57",
-   "ip": "13.223.76.70",
-   "verkko": "AS14618 Amazon.com, Inc.",
-   "maa": "US",
-   "kutsut": [
-    "DescribeInstances",
-    "GetSMSAttributes",
-    "GetSendQuota"
-   ]
-  },
-  {
-   "aika": "2026-12-01 17:57",
-   "ip": "100.31.49.195",
-   "verkko": "AS14618 Amazon.com, Inc.",
-   "maa": "US",
-   "kutsut": [
-    "DescribeInstances",
-    "GetSMSAttributes",
-    "GetSendQuota"
-   ]
-  },
-  {
-   "aika": "2026-12-01 17:50",
-   "ip": "82.229.86.234",
-   "verkko": "AS12322 Free SAS",
-   "maa": "FR",
-   "kutsut": [
-    "GetCallerIdentity",
-    "GetSendQuota",
-    "ListFoundationModels"
    ]
   }
  ],
