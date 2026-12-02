@@ -1,60 +1,60 @@
 {
- "paivitetty": "2026-12-02 12:02 UTC",
- "hyokkayksia_24h": 843478,
- "hyokkaajia_24h": 8788,
- "tervakuoppa_h_7pv": 37929.3,
- "jumissa_nyt": 397,
+ "paivitetty": "2026-12-02 13:01 UTC",
+ "hyokkayksia_24h": 770035,
+ "hyokkaajia_24h": 8714,
+ "tervakuoppa_h_7pv": 37520.1,
+ "jumissa_nyt": 400,
  "uutuus_pct": 7.9,
  "abuseipdb_paiva": 2700,
- "tekoaly_komentoja_24h": 6123,
- "docker_7pv": 4680,
- "syotteja_7pv": 1586,
+ "tekoaly_komentoja_24h": 6045,
+ "docker_7pv": 4682,
+ "syotteja_7pv": 1585,
  "maat": [
   [
    "Ukraine",
-   572422
+   497850
   ],
   [
    "Bulgaria",
-   359217
+   357912
   ],
   [
    "United States",
-   194034
+   195113
   ],
   [
    "Iran",
-   192251
+   192221
   ],
   [
    "?",
-   120867
+   120961
   ],
   [
    "Romania",
-   93482
+   94258
   ],
   [
    "Vietnam",
-   25619
+   26320
   ],
   [
    "Brazil",
-   22499
+   22647
   ],
   [
    "Germany",
-   13663
+   13711
   ],
   [
    "Spain",
-   11804
+   11867
   ]
  ],
  "hyokkaystyypit": [
   [
    "secret-file leak (.env/.git)",
-   4042
+   4053
   ],
   [
    "hikvision",
@@ -62,11 +62,11 @@
   ],
   [
    "cgi",
-   192
+   191
   ],
   [
    "Exchange / PHP probes",
-   186
+   185
   ],
   [
    "Java services (actuator/solr)",
@@ -74,7 +74,7 @@
   ],
   [
    "command injection",
-   112
+   111
   ],
   [
    "wordpress",
@@ -82,7 +82,7 @@
   ],
   [
    "boa",
-   61
+   62
   ]
  ],
  "docker_imaget": [
@@ -110,25 +110,25 @@
  "haitalliset_tagit": [
   [
    "Mirai",
-   12
+   11
   ],
   [
    "Mirai TCP Scanner",
-   12
+   11
   ]
  ],
  "cvet": [
   [
    "CVE_2024_6387",
-   2513
+   2419
   ],
   [
    "CVE_1999_0517",
-   139
+   132
   ],
   [
    "CVE_2022_27255",
-   66
+   86
   ],
   [
    "CVE_2002_1149",
@@ -146,38 +146,51 @@
  "tunnukset": [
   [
    "anonymous",
-   204053
+   204517
   ],
   [
    "root",
-   48778
+   48630
   ],
   [
    "ubuntu",
-   12046
+   12029
   ],
   [
    "79",
-   9561
+   9564
   ],
   [
    "admin",
-   5105
+   5064
   ],
   [
    "129",
-   3177
+   3168
   ],
   [
    "hello",
-   2753
+   2822
   ],
   [
    "user",
-   2487
+   2474
   ]
  ],
  "varkaat": [
+  {
+   "aika": "2026-12-02 12:04",
+   "ip": "134.19.179.211",
+   "verkko": "AS49453 Global Layer B.V.",
+   "maa": "NL",
+   "kutsut": [
+    "DescribeAutoScalingGroups",
+    "DescribeInstances",
+    "GetCallerIdentity",
+    "GetInstances",
+    "ListClusters"
+   ]
+  },
   {
    "aika": "2026-12-02 12:01",
    "ip": "134.19.179.211",
@@ -302,15 +315,6 @@
    "maa": "SA",
    "kutsut": [
     "ListSecrets"
-   ]
-  },
-  {
-   "aika": "2026-12-02 11:05",
-   "ip": "105.102.67.169",
-   "verkko": "AS36947 Telecom Algeria",
-   "maa": "DZ",
-   "kutsut": [
-    "GetCallerIdentity"
    ]
   }
  ],
