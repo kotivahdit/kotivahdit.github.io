@@ -1,64 +1,64 @@
 {
- "paivitetty": "2026-12-02 11:04 UTC",
- "hyokkayksia_24h": 919310,
- "hyokkaajia_24h": 8769,
- "tervakuoppa_h_7pv": 37752.5,
- "jumissa_nyt": 399,
+ "paivitetty": "2026-12-02 12:02 UTC",
+ "hyokkayksia_24h": 843478,
+ "hyokkaajia_24h": 8788,
+ "tervakuoppa_h_7pv": 37929.3,
+ "jumissa_nyt": 397,
  "uutuus_pct": 7.9,
  "abuseipdb_paiva": 2700,
- "tekoaly_komentoja_24h": 6065,
- "docker_7pv": 4606,
- "syotteja_7pv": 1579,
+ "tekoaly_komentoja_24h": 6123,
+ "docker_7pv": 4680,
+ "syotteja_7pv": 1586,
  "maat": [
   [
    "Ukraine",
-   647813
+   572422
   ],
   [
    "Bulgaria",
-   362700
+   359217
   ],
   [
    "United States",
-   192916
+   194034
   ],
   [
    "Iran",
-   192205
+   192251
   ],
   [
    "?",
-   120724
+   120867
   ],
   [
    "Romania",
-   92221
+   93482
   ],
   [
    "Vietnam",
-   24219
+   25619
   ],
   [
    "Brazil",
-   22345
+   22499
   ],
   [
    "Germany",
-   13636
+   13663
   ],
   [
    "Spain",
-   11743
+   11804
   ]
  ],
  "hyokkaystyypit": [
   [
    "secret-file leak (.env/.git)",
-   4011
+   4042
   ],
   [
    "hikvision",
-   211
+   208
   ],
   [
    "cgi",
@@ -74,7 +74,7 @@
   ],
   [
    "command injection",
-   115
+   112
   ],
   [
    "wordpress",
@@ -109,26 +109,26 @@
  ],
  "haitalliset_tagit": [
   [
-   "Mirai TCP Scanner",
-   17
+   "Mirai",
+   12
   ],
   [
-   "Mirai",
-   17
+   "Mirai TCP Scanner",
+   12
   ]
  ],
  "cvet": [
   [
    "CVE_2024_6387",
-   2615
+   2513
   ],
   [
    "CVE_1999_0517",
-   142
+   139
   ],
   [
    "CVE_2022_27255",
-   44
+   66
   ],
   [
    "CVE_2002_1149",
@@ -146,175 +146,175 @@
  "tunnukset": [
   [
    "anonymous",
-   203525
+   204053
   ],
   [
    "root",
-   49113
+   48778
   ],
   [
    "ubuntu",
-   12093
+   12046
   ],
   [
    "79",
-   9556
+   9561
   ],
   [
    "admin",
-   5070
+   5105
   ],
   [
    "129",
-   3181
+   3177
   ],
   [
    "hello",
-   2679
+   2753
   ],
   [
    "user",
-   2503
+   2487
   ]
  ],
  "varkaat": [
   {
-   "aika": "2026-12-02 10:49",
-   "ip": "136.158.39.146",
-   "verkko": "AS17639 Converge ICT Solutions Inc.",
-   "maa": "PH",
+   "aika": "2026-12-02 12:01",
+   "ip": "134.19.179.211",
+   "verkko": "AS49453 Global Layer B.V.",
+   "maa": "NL",
+   "kutsut": [
+    "GetCallerIdentity"
+   ]
+  },
+  {
+   "aika": "2026-12-02 11:07",
+   "ip": "109.52.5.123",
+   "verkko": "AS16232 Telecom Italia S.p.A.",
+   "maa": "IT",
    "kutsut": [
     "CreateStack"
    ]
   },
   {
-   "aika": "2026-12-02 10:49",
-   "ip": "107.211.224.33",
-   "verkko": "AS7018 AT&T Enterprises, LLC",
-   "maa": "US",
-   "kutsut": [
-    "GetCallerIdentity"
-   ]
-  },
-  {
-   "aika": "2026-12-02 10:49",
-   "ip": "208.85.11.165",
-   "verkko": "AS19577 CASTRO TELECOM LLC",
-   "maa": "US",
-   "kutsut": [
-    "GetCallerIdentity"
-   ]
-  },
-  {
-   "aika": "2026-12-02 10:49",
-   "ip": "73.81.196.190",
-   "verkko": "AS7922 Comcast Cable Communications, LLC",
-   "maa": "US",
+   "aika": "2026-12-02 11:07",
+   "ip": "94.167.40.18",
+   "verkko": "AS1267 WIND TRE S.P.A.",
+   "maa": "IT",
    "kutsut": [
     "DescribeParameters"
    ]
   },
   {
-   "aika": "2026-12-02 10:49",
-   "ip": "14.191.145.27",
-   "verkko": "AS45899 VNPT Corp",
-   "maa": "VN",
+   "aika": "2026-12-02 11:07",
+   "ip": "80.121.5.133",
+   "verkko": "AS8447 A1 Telekom Austria AG",
+   "maa": "AT",
    "kutsut": [
     "GetCallerIdentity"
    ]
   },
   {
-   "aika": "2026-12-02 10:49",
-   "ip": "93.48.55.79",
-   "verkko": "AS12874 Fastweb SpA",
-   "maa": "IT",
+   "aika": "2026-12-02 11:07",
+   "ip": "218.148.72.31",
+   "verkko": "AS4766 Korea Telecom",
+   "maa": "KR",
    "kutsut": [
     "GetCallerIdentity"
    ]
   },
   {
-   "aika": "2026-12-02 10:49",
-   "ip": "74.244.195.242",
-   "verkko": "AS14593 Space Exploration Technologies Corporation",
-   "maa": "ZW",
+   "aika": "2026-12-02 11:07",
+   "ip": "85.103.93.23",
+   "verkko": "AS9121 Turk Telekomunikasyon Anonim Sirketi",
+   "maa": "TR",
    "kutsut": [
     "GetCallerIdentity"
    ]
   },
   {
-   "aika": "2026-12-02 10:48",
-   "ip": "103.186.219.11",
-   "verkko": "AS139325 IQ-TEL",
-   "maa": "BD",
+   "aika": "2026-12-02 11:06",
+   "ip": "99.253.242.200",
+   "verkko": "AS812 Rogers Communications Canada Inc.",
+   "maa": "CA",
    "kutsut": [
-    "ListRoles"
+    "GetCallerIdentity"
    ]
   },
   {
-   "aika": "2026-12-02 10:48",
-   "ip": "35.145.50.159",
-   "verkko": "AS33363 Charter Communications, Inc",
-   "maa": "US",
-   "kutsut": [
-    "ListPolicies"
-   ]
-  },
-  {
-   "aika": "2026-12-02 10:48",
-   "ip": "109.133.244.96",
-   "verkko": "AS5432 Proximus NV",
-   "maa": "BE",
+   "aika": "2026-12-02 11:06",
+   "ip": "176.195.71.103",
+   "verkko": "AS12714 PJSC MegaFon",
+   "maa": "RU",
    "kutsut": [
     "CreateRole"
    ]
   },
   {
-   "aika": "2026-12-02 10:48",
-   "ip": "183.98.7.79",
-   "verkko": "AS4766 Korea Telecom",
-   "maa": "KR",
+   "aika": "2026-12-02 11:06",
+   "ip": "169.224.82.161",
+   "verkko": "AS199739 Earthlink Telecommunications Equipment Trading & Services DMCC",
+   "maa": "IQ",
    "kutsut": [
     "ListRoles"
    ]
   },
   {
-   "aika": "2026-12-02 10:48",
-   "ip": "119.73.103.17",
-   "verkko": "AS138655 Trans World Enterprise Services (Private) Limited",
-   "maa": "PK",
+   "aika": "2026-12-02 11:06",
+   "ip": "188.70.0.106",
+   "verkko": "AS29357 NATIONAL MOBILE TELECOMMUNICATIONS COMPANY K.S.C.P.",
+   "maa": "KW",
    "kutsut": [
     "ListRoles"
    ]
   },
   {
-   "aika": "2026-12-02 10:47",
-   "ip": "212.47.128.122",
-   "verkko": "AS8814 Aztelekom LLC",
-   "maa": "AZ",
+   "aika": "2026-12-02 11:06",
+   "ip": "119.172.27.246",
+   "verkko": "AS9824 JCOM Co., Ltd.",
+   "maa": "JP",
    "kutsut": [
-    "ListPolicies"
+    "ListRoles"
    ]
   },
   {
-   "aika": "2026-12-02 10:47",
-   "ip": "103.198.132.185",
-   "verkko": "AS134734 Velocity Networks Limited",
-   "maa": "BD",
+   "aika": "2026-12-02 11:06",
+   "ip": "176.105.222.43",
+   "verkko": "AS24812 RPC HomeNet Ltd.",
+   "maa": "UA",
+   "kutsut": [
+    "ListUsers"
+   ]
+  },
+  {
+   "aika": "2026-12-02 11:06",
+   "ip": "187.61.112.202",
+   "verkko": "AS263047 CORP BR TELECOMUNICACOES LTDA - LINK FULL",
+   "maa": "BR",
+   "kutsut": [
+    "ListRoles"
+   ]
+  },
+  {
+   "aika": "2026-12-02 11:05",
+   "ip": "188.52.62.90",
+   "verkko": "AS25019 Saudi Telecom Company JSC",
+   "maa": "SA",
    "kutsut": [
     "ListSecrets"
    ]
   },
   {
-   "aika": "2026-12-02 10:47",
-   "ip": "186.121.219.155",
-   "verkko": "AS26210 AXS Bolivia S. A.",
-   "maa": "BO",
+   "aika": "2026-12-02 11:05",
+   "ip": "105.102.67.169",
+   "verkko": "AS36947 Telecom Algeria",
+   "maa": "DZ",
    "kutsut": [
     "GetCallerIdentity"
    ]
   }
  ],
- "varkaita_yht": 3096,
+ "varkaita_yht": 3158,
  "historia": [
   {
    "pv": "2026-11-20",
