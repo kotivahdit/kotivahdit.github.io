@@ -1,80 +1,80 @@
 {
- "paivitetty": "2026-12-02 17:04 UTC",
- "hyokkayksia_24h": 765930,
- "hyokkaajia_24h": 9409,
- "tervakuoppa_h_7pv": 38910.1,
- "jumissa_nyt": 412,
+ "paivitetty": "2026-12-02 18:01 UTC",
+ "hyokkayksia_24h": 770653,
+ "hyokkaajia_24h": 9606,
+ "tervakuoppa_h_7pv": 39108.4,
+ "jumissa_nyt": 406,
  "uutuus_pct": 7.9,
  "abuseipdb_paiva": 2700,
- "tekoaly_komentoja_24h": 5868,
- "docker_7pv": 4758,
+ "tekoaly_komentoja_24h": 5847,
+ "docker_7pv": 4762,
  "syotteja_7pv": 1606,
  "maat": [
   [
    "Ukraine",
-   468285
+   468288
   ],
   [
    "Bulgaria",
-   352967
+   349791
   ],
   [
    "United States",
-   209011
+   210721
   ],
   [
    "Iran",
-   191013
+   190836
   ],
   [
    "?",
-   121359
+   121457
   ],
   [
    "Romania",
-   95219
+   95783
   ],
   [
    "Vietnam",
-   33274
+   34458
   ],
   [
    "Brazil",
-   23684
+   23855
   ],
   [
    "Germany",
-   13822
+   13842
   ],
   [
    "Spain",
-   12267
+   12332
   ]
  ],
  "hyokkaystyypit": [
   [
    "secret-file leak (.env/.git)",
-   4238
-  ],
-  [
-   "cgi",
-   193
-  ],
-  [
-   "hikvision",
-   190
-  ],
-  [
-   "Exchange / PHP probes",
-   183
-  ],
-  [
-   "Java services (actuator/solr)",
-   132
+   4449
   ],
   [
    "path traversal",
-   107
+   262
+  ],
+  [
+   "cgi",
+   191
+  ],
+  [
+   "hikvision",
+   188
+  ],
+  [
+   "Exchange / PHP probes",
+   182
+  ],
+  [
+   "Java services (actuator/solr)",
+   131
   ],
   [
    "command injection",
@@ -82,7 +82,7 @@
   ],
   [
    "wordpress",
-   75
+   80
   ]
  ],
  "docker_imaget": [
@@ -109,22 +109,22 @@
  ],
  "haitalliset_tagit": [
   [
-   "Mirai TCP Scanner",
-   14
+   "Mirai",
+   10
   ],
   [
-   "Mirai",
-   14
+   "Mirai TCP Scanner",
+   10
   ]
  ],
  "cvet": [
   [
    "CVE_2024_6387",
-   2366
+   2367
   ],
   [
    "CVE_1999_0517",
-   162
+   158
   ],
   [
    "CVE_2022_27255",
@@ -132,41 +132,41 @@
   ],
   [
    "CVE_2002_1149",
-   14
-  ],
-  [
-   "CVE_2023_46604",
-   10
+   12
   ],
   [
    "CVE_2016_20017",
-   9
+   10
+  ],
+  [
+   "CVE_2021_35395",
+   10
   ]
  ],
  "tunnukset": [
   [
    "anonymous",
-   206095
+   206289
   ],
   [
    "root",
-   48150
+   47898
   ],
   [
    "ubuntu",
-   11961
+   11922
   ],
   [
    "79",
-   9503
+   9490
   ],
   [
    "admin",
-   5022
+   4994
   ],
   [
    "hello",
-   3330
+   3408
   ],
   [
    "129",
@@ -174,58 +174,56 @@
   ],
   [
    "user",
-   2538
+   2534
   ]
  ],
  "varkaat": [
   {
-   "aika": "2026-12-02 16:39",
-   "ip": "107.182.130.122",
-   "verkko": "AS14315 1GSERVERS, LLC",
-   "maa": "US",
+   "aika": "2026-12-02 17:36",
+   "ip": "102.220.163.214",
+   "verkko": "AS197769 VPS Dedicated LLC",
+   "maa": "DE",
    "kutsut": [
+    "GetAccount",
     "GetCallerIdentity",
-    "ListAccountAliases"
+    "GetSMSAttributes",
+    "GetServiceQuota"
    ]
   },
   {
-   "aika": "2026-12-02 16:39",
-   "ip": "107.182.130.122",
-   "verkko": "AS14315 1GSERVERS, LLC",
-   "maa": "US",
+   "aika": "2026-12-02 17:27",
+   "ip": "185.177.72.3",
+   "verkko": "AS211590 Bucklog SARL",
+   "maa": "FR",
    "kutsut": [
-    "GetCallerIdentity",
-    "ListAccountAliases"
+    "GetCallerIdentity"
    ]
   },
   {
-   "aika": "2026-12-02 16:39",
-   "ip": "107.182.130.122",
-   "verkko": "AS14315 1GSERVERS, LLC",
-   "maa": "US",
+   "aika": "2026-12-02 17:20",
+   "ip": "102.220.163.214",
+   "verkko": "AS197769 VPS Dedicated LLC",
+   "maa": "DE",
    "kutsut": [
-    "GetCallerIdentity",
-    "ListAccountAliases"
+    "GetCallerIdentity"
    ]
   },
   {
-   "aika": "2026-12-02 16:39",
-   "ip": "107.182.130.122",
-   "verkko": "AS14315 1GSERVERS, LLC",
-   "maa": "US",
+   "aika": "2026-12-02 17:17",
+   "ip": "185.177.72.3",
+   "verkko": "AS211590 Bucklog SARL",
+   "maa": "FR",
    "kutsut": [
-    "GetCallerIdentity",
-    "ListAccountAliases"
+    "GetCallerIdentity"
    ]
   },
   {
-   "aika": "2026-12-02 16:39",
-   "ip": "107.182.130.122",
-   "verkko": "AS14315 1GSERVERS, LLC",
-   "maa": "US",
+   "aika": "2026-12-02 17:01",
+   "ip": "185.177.72.3",
+   "verkko": "AS211590 Bucklog SARL",
+   "maa": "FR",
    "kutsut": [
-    "GetCallerIdentity",
-    "ListAccountAliases"
+    "GetCallerIdentity"
    ]
   },
   {
