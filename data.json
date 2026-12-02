@@ -1,68 +1,68 @@
 {
- "paivitetty": "2026-12-02 16:04 UTC",
- "hyokkayksia_24h": 763458,
- "hyokkaajia_24h": 9281,
- "tervakuoppa_h_7pv": 38494.6,
- "jumissa_nyt": 402,
+ "paivitetty": "2026-12-02 17:04 UTC",
+ "hyokkayksia_24h": 765930,
+ "hyokkaajia_24h": 9409,
+ "tervakuoppa_h_7pv": 38910.1,
+ "jumissa_nyt": 412,
  "uutuus_pct": 7.9,
  "abuseipdb_paiva": 2700,
- "tekoaly_komentoja_24h": 5860,
- "docker_7pv": 4676,
- "syotteja_7pv": 1600,
+ "tekoaly_komentoja_24h": 5868,
+ "docker_7pv": 4758,
+ "syotteja_7pv": 1606,
  "maat": [
   [
    "Ukraine",
-   468283
+   468285
   ],
   [
    "Bulgaria",
-   355693
+   352967
   ],
   [
    "United States",
-   207022
+   209011
   ],
   [
    "Iran",
-   191373
+   191013
   ],
   [
    "?",
-   121537
+   121359
   ],
   [
    "Romania",
-   94256
+   95219
   ],
   [
    "Vietnam",
-   31028
+   33274
   ],
   [
    "Brazil",
-   23355
+   23684
   ],
   [
    "Germany",
-   13793
+   13822
   ],
   [
    "Spain",
-   12140
+   12267
   ]
  ],
  "hyokkaystyypit": [
   [
    "secret-file leak (.env/.git)",
-   4201
-  ],
-  [
-   "hikvision",
-   196
+   4238
   ],
   [
    "cgi",
-   194
+   193
+  ],
+  [
+   "hikvision",
+   190
   ],
   [
    "Exchange / PHP probes",
@@ -96,7 +96,7 @@
   ],
   [
    "postgres:15",
-   26
+   30
   ],
   [
    "ubuntu:18.04",
@@ -120,11 +120,11 @@
  "cvet": [
   [
    "CVE_2024_6387",
-   2363
+   2366
   ],
   [
    "CVE_1999_0517",
-   155
+   162
   ],
   [
    "CVE_2022_27255",
@@ -135,196 +135,201 @@
    14
   ],
   [
-   "CVE_2016_20017",
+   "CVE_2023_46604",
    10
   ],
   [
-   "CVE_2021_35395",
-   10
+   "CVE_2016_20017",
+   9
   ]
  ],
  "tunnukset": [
   [
    "anonymous",
-   205702
+   206095
   ],
   [
    "root",
-   48266
+   48150
   ],
   [
    "ubuntu",
-   11993
+   11961
   ],
   [
    "79",
-   9521
+   9503
   ],
   [
    "admin",
-   5035
+   5022
   ],
   [
    "hello",
-   3168
+   3330
   ],
   [
    "129",
-   3161
+   3159
   ],
   [
    "user",
-   2513
+   2538
   ]
  ],
  "varkaat": [
   {
-   "aika": "2026-12-02 15:25",
-   "ip": "83.175.108.9",
-   "verkko": "AS31510 Innsbrucker Kommunalbetriebe AG",
-   "maa": "AT",
-   "kutsut": [
-    "GetAccountSendingEnabled",
-    "GetCallerIdentity",
-    "GetSendQuota",
-    "ListIdentities"
-   ]
-  },
-  {
-   "aika": "2026-12-02 14:38",
-   "ip": "102.220.163.214",
-   "verkko": "AS197769 VPS Dedicated LLC",
-   "maa": "DE",
-   "kutsut": [
-    "GetAccount",
-    "GetCallerIdentity",
-    "GetSMSAttributes",
-    "GetServiceQuota"
-   ]
-  },
-  {
-   "aika": "2026-12-02 13:21",
-   "ip": "139.84.197.65",
-   "verkko": "AS20473 The Constant Company, LLC",
-   "maa": "AU",
-   "kutsut": [
-    "GetCallerIdentity"
-   ]
-  },
-  {
-   "aika": "2026-12-02 13:20",
-   "ip": "85.208.50.16",
-   "verkko": "AS216253 Interhive OU",
-   "maa": "DE",
-   "kutsut": [
-    "ListFoundationModels"
-   ]
-  },
-  {
-   "aika": "2026-12-02 13:20",
-   "ip": "142.173.171.82",
-   "verkko": "AS6079 RCN",
+   "aika": "2026-12-02 16:39",
+   "ip": "107.182.130.122",
+   "verkko": "AS14315 1GSERVERS, LLC",
    "maa": "US",
    "kutsut": [
-    "GetCallerIdentity"
-   ]
-  },
-  {
-   "aika": "2026-12-02 12:04",
-   "ip": "134.19.179.211",
-   "verkko": "AS49453 Global Layer B.V.",
-   "maa": "NL",
-   "kutsut": [
-    "DescribeAutoScalingGroups",
-    "DescribeInstances",
     "GetCallerIdentity",
-    "GetInstances",
-    "ListClusters"
+    "ListAccountAliases"
    ]
   },
   {
-   "aika": "2026-12-02 12:01",
-   "ip": "134.19.179.211",
-   "verkko": "AS49453 Global Layer B.V.",
-   "maa": "NL",
+   "aika": "2026-12-02 16:39",
+   "ip": "107.182.130.122",
+   "verkko": "AS14315 1GSERVERS, LLC",
+   "maa": "US",
    "kutsut": [
-    "GetCallerIdentity"
+    "GetCallerIdentity",
+    "ListAccountAliases"
    ]
   },
   {
-   "aika": "2026-12-02 11:07",
-   "ip": "109.52.5.123",
-   "verkko": "AS16232 Telecom Italia S.p.A.",
-   "maa": "IT",
+   "aika": "2026-12-02 16:39",
+   "ip": "107.182.130.122",
+   "verkko": "AS14315 1GSERVERS, LLC",
+   "maa": "US",
    "kutsut": [
-    "CreateStack"
+    "GetCallerIdentity",
+    "ListAccountAliases"
    ]
   },
   {
-   "aika": "2026-12-02 11:07",
-   "ip": "94.167.40.18",
-   "verkko": "AS1267 WIND TRE S.P.A.",
-   "maa": "IT",
+   "aika": "2026-12-02 16:39",
+   "ip": "107.182.130.122",
+   "verkko": "AS14315 1GSERVERS, LLC",
+   "maa": "US",
    "kutsut": [
-    "DescribeParameters"
+    "GetCallerIdentity",
+    "ListAccountAliases"
    ]
   },
   {
-   "aika": "2026-12-02 11:07",
-   "ip": "80.121.5.133",
-   "verkko": "AS8447 A1 Telekom Austria AG",
-   "maa": "AT",
+   "aika": "2026-12-02 16:39",
+   "ip": "107.182.130.122",
+   "verkko": "AS14315 1GSERVERS, LLC",
+   "maa": "US",
    "kutsut": [
-    "GetCallerIdentity"
+    "GetCallerIdentity",
+    "ListAccountAliases"
    ]
   },
   {
-   "aika": "2026-12-02 11:07",
-   "ip": "218.148.72.31",
-   "verkko": "AS4766 Korea Telecom",
-   "maa": "KR",
+   "aika": "2026-12-02 16:39",
+   "ip": "107.182.130.122",
+   "verkko": "AS14315 1GSERVERS, LLC",
+   "maa": "US",
    "kutsut": [
-    "GetCallerIdentity"
+    "GetCallerIdentity",
+    "ListAccountAliases"
    ]
   },
   {
-   "aika": "2026-12-02 11:07",
-   "ip": "85.103.93.23",
-   "verkko": "AS9121 Turk Telekomunikasyon Anonim Sirketi",
-   "maa": "TR",
+   "aika": "2026-12-02 16:39",
+   "ip": "107.182.130.122",
+   "verkko": "AS14315 1GSERVERS, LLC",
+   "maa": "US",
    "kutsut": [
-    "GetCallerIdentity"
+    "GetCallerIdentity",
+    "ListAccountAliases"
    ]
   },
   {
-   "aika": "2026-12-02 11:06",
-   "ip": "99.253.242.200",
-   "verkko": "AS812 Rogers Communications Canada Inc.",
-   "maa": "CA",
+   "aika": "2026-12-02 16:39",
+   "ip": "107.182.130.122",
+   "verkko": "AS14315 1GSERVERS, LLC",
+   "maa": "US",
    "kutsut": [
-    "GetCallerIdentity"
+    "GetCallerIdentity",
+    "ListAccountAliases"
    ]
   },
   {
-   "aika": "2026-12-02 11:06",
-   "ip": "176.195.71.103",
-   "verkko": "AS12714 PJSC MegaFon",
-   "maa": "RU",
+   "aika": "2026-12-02 16:39",
+   "ip": "107.182.130.122",
+   "verkko": "AS14315 1GSERVERS, LLC",
+   "maa": "US",
    "kutsut": [
-    "CreateRole"
+    "GetCallerIdentity",
+    "ListAccountAliases"
    ]
   },
   {
-   "aika": "2026-12-02 11:06",
-   "ip": "169.224.82.161",
-   "verkko": "AS199739 Earthlink Telecommunications Equipment Trading & Services DMCC",
-   "maa": "IQ",
+   "aika": "2026-12-02 16:39",
+   "ip": "107.182.130.122",
+   "verkko": "AS14315 1GSERVERS, LLC",
+   "maa": "US",
    "kutsut": [
-    "ListRoles"
+    "GetCallerIdentity",
+    "ListAccountAliases"
+   ]
+  },
+  {
+   "aika": "2026-12-02 16:39",
+   "ip": "107.182.130.122",
+   "verkko": "AS14315 1GSERVERS, LLC",
+   "maa": "US",
+   "kutsut": [
+    "GetCallerIdentity",
+    "ListAccountAliases"
+   ]
+  },
+  {
+   "aika": "2026-12-02 16:39",
+   "ip": "107.182.130.122",
+   "verkko": "AS14315 1GSERVERS, LLC",
+   "maa": "US",
+   "kutsut": [
+    "GetCallerIdentity",
+    "ListAccountAliases"
+   ]
+  },
+  {
+   "aika": "2026-12-02 16:39",
+   "ip": "107.182.130.122",
+   "verkko": "AS14315 1GSERVERS, LLC",
+   "maa": "US",
+   "kutsut": [
+    "GetCallerIdentity",
+    "ListAccountAliases"
+   ]
+  },
+  {
+   "aika": "2026-12-02 16:39",
+   "ip": "107.182.130.122",
+   "verkko": "AS14315 1GSERVERS, LLC",
+   "maa": "US",
+   "kutsut": [
+    "GetCallerIdentity",
+    "ListAccountAliases"
+   ]
+  },
+  {
+   "aika": "2026-12-02 16:39",
+   "ip": "107.182.130.122",
+   "verkko": "AS14315 1GSERVERS, LLC",
+   "maa": "US",
+   "kutsut": [
+    "GetCallerIdentity",
+    "ListAccountAliases"
    ]
   }
  ],
- "varkaita_yht": 3163,
+ "varkaita_yht": 3165,
  "historia": [
   {
    "pv": "2026-11-20",
