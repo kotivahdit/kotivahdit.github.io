@@ -1,80 +1,80 @@
 {
- "paivitetty": "2026-12-02 03:03 UTC",
- "hyokkayksia_24h": 972797,
- "hyokkaajia_24h": 7784,
- "tervakuoppa_h_7pv": 35328.0,
- "jumissa_nyt": 400,
+ "paivitetty": "2026-12-02 04:01 UTC",
+ "hyokkayksia_24h": 894372,
+ "hyokkaajia_24h": 7410,
+ "tervakuoppa_h_7pv": 35515.8,
+ "jumissa_nyt": 403,
  "uutuus_pct": 7.9,
  "abuseipdb_paiva": 2700,
- "tekoaly_komentoja_24h": 2282,
- "docker_7pv": 4592,
- "syotteja_7pv": 1482,
+ "tekoaly_komentoja_24h": 3262,
+ "docker_7pv": 4602,
+ "syotteja_7pv": 1492,
  "maat": [
   [
    "Ukraine",
-   769731
+   706869
   ],
   [
    "Bulgaria",
-   406196
+   392929
   ],
   [
    "Iran",
-   191807
+   191840
   ],
   [
    "United States",
-   148657
+   147132
   ],
   [
    "?",
-   119002
+   119045
   ],
   [
    "Romania",
-   89712
+   89109
   ],
   [
    "Brazil",
-   20564
+   20710
   ],
   [
    "Germany",
-   17883
+   17567
   ],
   [
    "Vietnam",
-   12933
+   13056
   ],
   [
    "Indonesia",
-   11543
+   11495
   ]
  ],
  "hyokkaystyypit": [
   [
    "secret-file leak (.env/.git)",
-   3553
+   3599
   ],
   [
    "hikvision",
-   241
+   237
   ],
   [
    "cgi",
-   205
+   202
   ],
   [
    "Exchange / PHP probes",
-   177
+   180
   ],
   [
    "Java services (actuator/solr)",
-   143
+   139
   ],
   [
    "command injection",
-   132
+   131
   ],
   [
    "wordpress",
@@ -120,18 +120,14 @@
  "cvet": [
   [
    "CVE_2024_6387",
-   1037
+   953
   ],
   [
    "CVE_1999_0517",
-   47
+   46
   ],
   [
    "CVE_2020_11547",
-   3
-  ],
-  [
-   "CVE_2024_14007",
    3
   ],
   [
@@ -141,40 +137,44 @@
   [
    "CVE_2017_18368",
    2
+  ],
+  [
+   "CVE_2016_20017",
+   1
   ]
  ],
  "tunnukset": [
   [
    "anonymous",
-   198077
+   198075
   ],
   [
    "root",
-   52456
+   52294
   ],
   [
    "ubuntu",
-   12512
+   12487
   ],
   [
    "79",
-   9674
+   9664
   ],
   [
    "admin",
-   5244
+   5230
   ],
   [
    "129",
-   3227
+   3221
   ],
   [
    "user",
-   2680
+   2669
   ],
   [
    "Test",
-   2082
+   2060
   ]
  ],
  "varkaat": [
