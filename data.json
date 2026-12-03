@@ -1,60 +1,60 @@
 {
- "paivitetty": "2026-12-03 17:04 UTC",
- "hyokkayksia_24h": 399147,
- "hyokkaajia_24h": 11652,
- "tervakuoppa_h_7pv": 47735.1,
- "jumissa_nyt": 404,
+ "paivitetty": "2026-12-03 18:00 UTC",
+ "hyokkayksia_24h": 403262,
+ "hyokkaajia_24h": 11822,
+ "tervakuoppa_h_7pv": 47608.9,
+ "jumissa_nyt": 405,
  "uutuus_pct": 8.2,
  "abuseipdb_paiva": 2131,
- "tekoaly_komentoja_24h": 5779,
- "docker_7pv": 5422,
- "syotteja_7pv": 1721,
+ "tekoaly_komentoja_24h": 5768,
+ "docker_7pv": 5336,
+ "syotteja_7pv": 1724,
  "maat": [
   [
    "Bulgaria",
-   349885
+   348899
   ],
   [
    "United States",
-   240176
+   240907
   ],
   [
    "Iran",
-   183145
+   182667
   ],
   [
    "?",
-   122137
+   122614
   ],
   [
    "Romania",
-   95374
+   93217
   ],
   [
    "Vietnam",
-   72088
+   73191
   ],
   [
    "Brazil",
-   23845
+   23661
   ],
   [
    "Germany",
-   14978
+   14969
   ],
   [
    "Spain",
-   14431
+   14508
   ],
   [
    "United Kingdom",
-   10986
+   11000
   ]
  ],
  "hyokkaystyypit": [
   [
    "secret-file leak (.env/.git)",
-   5386
+   5402
   ],
   [
    "path traversal",
@@ -62,7 +62,7 @@
   ],
   [
    "cgi",
-   191
+   185
   ],
   [
    "Exchange / PHP probes",
@@ -74,11 +74,11 @@
   ],
   [
    "hikvision",
-   107
+   104
   ],
   [
    "command injection",
-   82
+   83
   ],
   [
    "boa",
@@ -109,26 +109,26 @@
  ],
  "haitalliset_tagit": [
   [
-   "Mirai TCP Scanner",
-   10
+   "Mirai",
+   4
   ],
   [
-   "Mirai",
-   10
+   "Mirai TCP Scanner",
+   4
   ]
  ],
  "cvet": [
   [
    "CVE_2024_6387",
-   2347
+   2342
   ],
   [
    "CVE_1999_0517",
-   144
+   146
   ],
   [
    "CVE_2025_55182",
-   32
+   36
   ],
   [
    "CVE_2018_2893",
@@ -146,38 +146,65 @@
  "tunnukset": [
   [
    "anonymous",
-   213463
+   213754
   ],
   [
    "root",
-   47052
+   46850
   ],
   [
    "ubuntu",
-   11636
+   11543
   ],
   [
    "79",
-   9169
+   9158
   ],
   [
    "0",
-   6140
+   6156
   ],
   [
    "admin",
-   5498
+   5480
   ],
   [
    "hello",
-   3669
+   3668
   ],
   [
    "129",
-   3099
+   3094
   ]
  ],
  "varkaat": [
+  {
+   "aika": "2026-12-03 17:45",
+   "ip": "185.177.72.67",
+   "verkko": "AS211590 Bucklog SARL",
+   "maa": "FR",
+   "kutsut": [
+    "GetCallerIdentity"
+   ]
+  },
+  {
+   "aika": "2026-12-03 17:45",
+   "ip": "185.177.72.3",
+   "verkko": "AS211590 Bucklog SARL",
+   "maa": "FR",
+   "kutsut": [
+    "GetCallerIdentity"
+   ]
+  },
+  {
+   "aika": "2026-12-03 17:25",
+   "ip": "185.177.72.3",
+   "verkko": "AS211590 Bucklog SARL",
+   "maa": "FR",
+   "kutsut": [
+    "GetCallerIdentity"
+   ]
+  },
   {
    "aika": "2026-12-03 16:22",
    "ip": "185.177.72.3",
@@ -284,33 +311,6 @@
    "maa": "BD",
    "kutsut": [
     "CreateRole"
-   ]
-  },
-  {
-   "aika": "2026-12-03 14:19",
-   "ip": "109.66.50.154",
-   "verkko": "AS5650 Verizon Business",
-   "maa": "US",
-   "kutsut": [
-    "ListRoles"
-   ]
-  },
-  {
-   "aika": "2026-12-03 14:19",
-   "ip": "103.152.105.115",
-   "verkko": "AS140849 Pan M Tech Limited",
-   "maa": "BD",
-   "kutsut": [
-    "ListPolicies"
-   ]
-  },
-  {
-   "aika": "2026-12-03 14:19",
-   "ip": "78.175.51.140",
-   "verkko": "AS9121 Turk Telekomunikasyon Anonim Sirketi",
-   "maa": "TR",
-   "kutsut": [
-    "ListUsers"
    ]
   }
  ],
