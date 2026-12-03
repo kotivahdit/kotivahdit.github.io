@@ -1,60 +1,60 @@
 {
- "paivitetty": "2026-12-03 05:02 UTC",
- "hyokkayksia_24h": 560499,
- "hyokkaajia_24h": 11134,
- "tervakuoppa_h_7pv": 44138.9,
- "jumissa_nyt": 388,
+ "paivitetty": "2026-12-03 06:04 UTC",
+ "hyokkayksia_24h": 485402,
+ "hyokkaajia_24h": 11135,
+ "tervakuoppa_h_7pv": 44394.2,
+ "jumissa_nyt": 394,
  "uutuus_pct": 8.2,
  "abuseipdb_paiva": 2131,
- "tekoaly_komentoja_24h": 5830,
- "docker_7pv": 4952,
- "syotteja_7pv": 1680,
+ "tekoaly_komentoja_24h": 5328,
+ "docker_7pv": 5029,
+ "syotteja_7pv": 1686,
  "maat": [
   [
    "Bulgaria",
-   364063
+   369447
   ],
   [
    "United States",
-   238718
+   235537
   ],
   [
    "Iran",
-   187211
-  ],
-  [
-   "Ukraine",
-   164370
+   186985
   ],
   [
    "?",
-   123284
+   123407
   ],
   [
    "Romania",
-   101081
+   100949
+  ],
+  [
+   "Ukraine",
+   88001
   ],
   [
    "Vietnam",
-   52556
+   53966
   ],
   [
    "Brazil",
-   25116
+   25122
   ],
   [
    "Germany",
-   14422
+   14474
   ],
   [
    "Spain",
-   13340
+   13419
   ]
  ],
  "hyokkaystyypit": [
   [
    "secret-file leak (.env/.git)",
-   4917
+   4947
   ],
   [
    "path traversal",
@@ -62,19 +62,19 @@
   ],
   [
    "cgi",
-   182
+   180
   ],
   [
    "Exchange / PHP probes",
-   171
+   172
   ],
   [
    "hikvision",
-   155
+   152
   ],
   [
    "Java services (actuator/solr)",
-   125
+   124
   ],
   [
    "command injection",
@@ -82,13 +82,13 @@
   ],
   [
    "boa",
-   61
+   62
   ]
  ],
  "docker_imaget": [
   [
    "alpine:latest",
-   81
+   87
   ],
   [
    "alpine",
@@ -100,7 +100,7 @@
   ],
   [
    "ubuntu:18.04",
-   22
+   24
   ],
   [
    "busybox:latest",
@@ -110,21 +110,21 @@
  "haitalliset_tagit": [
   [
    "Mirai",
-   2
+   7
   ],
   [
    "Mirai TCP Scanner",
-   2
+   7
   ]
  ],
  "cvet": [
   [
    "CVE_2024_6387",
-   2358
+   2361
   ],
   [
    "CVE_1999_0517",
-   152
+   154
   ],
   [
    "CVE_2022_27255",
@@ -146,27 +146,27 @@
  "tunnukset": [
   [
    "anonymous",
-   209897
+   210291
   ],
   [
    "root",
-   48013
+   47965
   ],
   [
    "ubuntu",
-   12130
+   12143
   ],
   [
    "79",
-   9354
+   9347
   ],
   [
    "admin",
-   5065
+   5069
   ],
   [
    "0",
-   4573
+   4586
   ],
   [
    "hello",
@@ -174,10 +174,20 @@
   ],
   [
    "129",
-   3126
+   3122
   ]
  ],
  "varkaat": [
+  {
+   "aika": "2026-12-03 05:33",
+   "ip": "78.153.140.80",
+   "verkko": "AS202306 HOSTGLOBAL.PLUS LTD",
+   "maa": "GB",
+   "kutsut": [
+    "CreateUser",
+    "ListVerifiedEmailAddresses"
+   ]
+  },
   {
    "aika": "2026-12-03 04:03",
    "ip": "78.153.140.80",
@@ -316,15 +326,6 @@
    "ip": "102.220.163.214",
    "verkko": "AS197769 VPS Dedicated LLC",
    "maa": "DE",
-   "kutsut": [
-    "GetCallerIdentity"
-   ]
-  },
-  {
-   "aika": "2026-12-02 17:17",
-   "ip": "185.177.72.3",
-   "verkko": "AS211590 Bucklog SARL",
-   "maa": "FR",
    "kutsut": [
     "GetCallerIdentity"
    ]
