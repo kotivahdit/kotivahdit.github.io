@@ -1,38 +1,38 @@
 {
- "paivitetty": "2026-12-03 09:01 UTC",
- "hyokkayksia_24h": 374974,
- "hyokkaajia_24h": 11368,
- "tervakuoppa_h_7pv": 45363.2,
- "jumissa_nyt": 402,
+ "paivitetty": "2026-12-03 10:05 UTC",
+ "hyokkayksia_24h": 382220,
+ "hyokkaajia_24h": 11334,
+ "tervakuoppa_h_7pv": 45667.3,
+ "jumissa_nyt": 401,
  "uutuus_pct": 8.2,
  "abuseipdb_paiva": 2131,
- "tekoaly_komentoja_24h": 5463,
+ "tekoaly_komentoja_24h": 5354,
  "docker_7pv": 5237,
- "syotteja_7pv": 1676,
+ "syotteja_7pv": 1679,
  "maat": [
   [
    "Bulgaria",
-   364230
+   365293
   ],
   [
    "United States",
-   222320
+   224395
   ],
   [
    "Iran",
-   186229
+   185998
   ],
   [
    "?",
-   124014
+   124118
   ],
   [
    "Romania",
-   100286
+   99302
   ],
   [
    "Vietnam",
-   58894
+   60456
   ],
   [
    "Brazil",
@@ -40,21 +40,21 @@
   ],
   [
    "Germany",
-   14625
+   14666
   ],
   [
    "Spain",
-   13700
+   13784
   ],
   [
    "United Kingdom",
-   10995
+   11000
   ]
  ],
  "hyokkaystyypit": [
   [
    "secret-file leak (.env/.git)",
-   5062
+   5091
   ],
   [
    "path traversal",
@@ -62,19 +62,19 @@
   ],
   [
    "cgi",
-   171
+   174
   ],
   [
    "Exchange / PHP probes",
-   158
+   159
   ],
   [
    "hikvision",
-   137
+   131
   ],
   [
    "Java services (actuator/solr)",
-   117
+   121
   ],
   [
    "command injection",
@@ -109,22 +109,22 @@
  ],
  "haitalliset_tagit": [
   [
-   "Mirai",
-   7
+   "Mirai TCP Scanner",
+   4
   ],
   [
-   "Mirai TCP Scanner",
-   7
+   "Mirai",
+   4
   ]
  ],
  "cvet": [
   [
    "CVE_2024_6387",
-   2356
+   2355
   ],
   [
    "CVE_1999_0517",
-   155
+   149
   ],
   [
    "CVE_2022_27255",
@@ -132,7 +132,7 @@
   ],
   [
    "CVE_2025_55182",
-   12
+   16
   ],
   [
    "CVE_2018_2893",
@@ -146,27 +146,27 @@
  "tunnukset": [
   [
    "anonymous",
-   211303
+   211635
   ],
   [
    "root",
-   47853
+   48291
   ],
   [
    "ubuntu",
-   12256
+   12287
   ],
   [
    "79",
-   9314
+   9292
   ],
   [
    "admin",
-   5076
+   5124
   ],
   [
    "0",
-   4649
+   4671
   ],
   [
    "hello",
@@ -174,165 +174,147 @@
   ],
   [
    "129",
-   3128
+   3127
   ]
  ],
  "varkaat": [
   {
-   "aika": "2026-12-03 07:03",
-   "ip": "78.153.140.80",
-   "verkko": "AS202306 HOSTGLOBAL.PLUS LTD",
-   "maa": "GB",
+   "aika": "2026-12-03 09:23",
+   "ip": "138.197.157.237",
+   "verkko": "AS14061 DigitalOcean, LLC",
+   "maa": "CA",
    "kutsut": [
-    "CreateUser",
-    "ListVerifiedEmailAddresses"
+    "CreateBucket"
    ]
   },
   {
-   "aika": "2026-12-03 05:33",
-   "ip": "78.153.140.80",
-   "verkko": "AS202306 HOSTGLOBAL.PLUS LTD",
-   "maa": "GB",
+   "aika": "2026-12-03 09:23",
+   "ip": "138.197.157.237",
+   "verkko": "AS14061 DigitalOcean, LLC",
+   "maa": "CA",
    "kutsut": [
-    "CreateUser",
-    "ListVerifiedEmailAddresses"
+    "CreateBucket"
    ]
   },
   {
-   "aika": "2026-12-03 04:03",
-   "ip": "78.153.140.80",
-   "verkko": "AS202306 HOSTGLOBAL.PLUS LTD",
-   "maa": "GB",
+   "aika": "2026-12-03 09:23",
+   "ip": "138.197.157.237",
+   "verkko": "AS14061 DigitalOcean, LLC",
+   "maa": "CA",
    "kutsut": [
-    "CreateUser",
-    "ListVerifiedEmailAddresses"
+    "CreateBucket"
    ]
   },
   {
-   "aika": "2026-12-03 03:32",
-   "ip": "78.153.140.80",
-   "verkko": "AS202306 HOSTGLOBAL.PLUS LTD",
-   "maa": "GB",
+   "aika": "2026-12-03 09:23",
+   "ip": "138.197.157.237",
+   "verkko": "AS14061 DigitalOcean, LLC",
+   "maa": "CA",
    "kutsut": [
-    "CreateUser",
-    "ListVerifiedEmailAddresses"
+    "CreateBucket"
    ]
   },
   {
-   "aika": "2026-12-03 02:29",
-   "ip": "185.177.72.53",
-   "verkko": "AS211590 Bucklog SARL",
-   "maa": "FR",
+   "aika": "2026-12-03 09:23",
+   "ip": "138.197.157.237",
+   "verkko": "AS14061 DigitalOcean, LLC",
+   "maa": "CA",
    "kutsut": [
-    "GetCallerIdentity"
+    "CreateBucket"
    ]
   },
   {
-   "aika": "2026-12-03 02:04",
-   "ip": "78.153.140.80",
-   "verkko": "AS202306 HOSTGLOBAL.PLUS LTD",
-   "maa": "GB",
+   "aika": "2026-12-03 09:21",
+   "ip": "138.197.157.237",
+   "verkko": "AS14061 DigitalOcean, LLC",
+   "maa": "CA",
    "kutsut": [
-    "CreateUser",
-    "ListVerifiedEmailAddresses"
+    "CreateBucket"
    ]
   },
   {
-   "aika": "2026-12-03 01:33",
-   "ip": "78.153.140.80",
-   "verkko": "AS202306 HOSTGLOBAL.PLUS LTD",
-   "maa": "GB",
+   "aika": "2026-12-03 09:23",
+   "ip": "138.197.157.237",
+   "verkko": "AS14061 DigitalOcean, LLC",
+   "maa": "CA",
    "kutsut": [
-    "CreateUser",
-    "ListVerifiedEmailAddresses"
+    "CreateBucket"
    ]
   },
   {
-   "aika": "2026-12-03 01:03",
-   "ip": "78.153.140.80",
-   "verkko": "AS202306 HOSTGLOBAL.PLUS LTD",
-   "maa": "GB",
+   "aika": "2026-12-03 09:23",
+   "ip": "138.197.157.237",
+   "verkko": "AS14061 DigitalOcean, LLC",
+   "maa": "CA",
    "kutsut": [
-    "CreateUser",
-    "ListVerifiedEmailAddresses"
+    "CreateBucket"
    ]
   },
   {
-   "aika": "2026-12-03 00:33",
-   "ip": "78.153.140.80",
-   "verkko": "AS202306 HOSTGLOBAL.PLUS LTD",
-   "maa": "GB",
+   "aika": "2026-12-03 09:23",
+   "ip": "138.197.157.237",
+   "verkko": "AS14061 DigitalOcean, LLC",
+   "maa": "CA",
    "kutsut": [
-    "CreateUser",
-    "ListVerifiedEmailAddresses"
+    "CreateBucket"
    ]
   },
   {
-   "aika": "2026-12-02 22:13",
-   "ip": "82.22.119.208",
-   "verkko": "AS57043 HOSTKEY B.V.",
-   "maa": "IT",
+   "aika": "2026-12-03 09:23",
+   "ip": "138.197.157.237",
+   "verkko": "AS14061 DigitalOcean, LLC",
+   "maa": "CA",
    "kutsut": [
-    "AttachUserPolicy",
-    "CreateAccessKey",
-    "GetParametersByPath",
-    "GetSendQuota",
-    "ListBuckets"
+    "CreateBucket"
    ]
   },
   {
-   "aika": "2026-12-02 19:29",
-   "ip": "104.194.11.197",
-   "verkko": "AS23470 ReliableSite.Net LLC",
-   "maa": "US",
+   "aika": "2026-12-03 09:22",
+   "ip": "138.197.157.237",
+   "verkko": "AS14061 DigitalOcean, LLC",
+   "maa": "CA",
    "kutsut": [
-    "GetCallerIdentity",
-    "InvokeModel",
-    "ListFoundationModels",
-    "SimulatePrincipalPolicy"
+    "CreateBucket"
    ]
   },
   {
-   "aika": "2026-12-02 18:28",
-   "ip": "185.177.72.53",
-   "verkko": "AS211590 Bucklog SARL",
-   "maa": "FR",
+   "aika": "2026-12-03 09:23",
+   "ip": "138.197.157.237",
+   "verkko": "AS14061 DigitalOcean, LLC",
+   "maa": "CA",
    "kutsut": [
-    "GetCallerIdentity"
+    "CreateBucket"
    ]
   },
   {
-   "aika": "2026-12-02 17:57",
-   "ip": "185.177.72.67",
-   "verkko": "AS211590 Bucklog SARL",
-   "maa": "FR",
+   "aika": "2026-12-03 09:23",
+   "ip": "138.197.157.237",
+   "verkko": "AS14061 DigitalOcean, LLC",
+   "maa": "CA",
    "kutsut": [
-    "GetCallerIdentity"
+    "CreateBucket"
    ]
   },
   {
-   "aika": "2026-12-02 17:36",
-   "ip": "102.220.163.214",
-   "verkko": "AS197769 VPS Dedicated LLC",
-   "maa": "DE",
+   "aika": "2026-12-03 09:23",
+   "ip": "138.197.157.237",
+   "verkko": "AS14061 DigitalOcean, LLC",
+   "maa": "CA",
    "kutsut": [
-    "GetAccount",
-    "GetCallerIdentity",
-    "GetSMSAttributes",
-    "GetServiceQuota"
+    "CreateBucket"
    ]
   },
   {
-   "aika": "2026-12-02 17:27",
-   "ip": "185.177.72.3",
-   "verkko": "AS211590 Bucklog SARL",
-   "maa": "FR",
+   "aika": "2026-12-03 09:23",
+   "ip": "138.197.157.237",
+   "verkko": "AS14061 DigitalOcean, LLC",
+   "maa": "CA",
    "kutsut": [
-    "GetCallerIdentity"
+    "CreateBucket"
    ]
   }
  ],
- "varkaita_yht": 3166,
+ "varkaita_yht": 3167,
  "historia": [
   {
    "pv": "2026-11-20",
