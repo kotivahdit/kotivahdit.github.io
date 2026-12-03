@@ -1,60 +1,60 @@
 {
- "paivitetty": "2026-12-03 20:00 UTC",
- "hyokkayksia_24h": 402182,
- "hyokkaajia_24h": 11758,
- "tervakuoppa_h_7pv": 48013.5,
- "jumissa_nyt": 408,
+ "paivitetty": "2026-12-03 21:00 UTC",
+ "hyokkayksia_24h": 400469,
+ "hyokkaajia_24h": 11725,
+ "tervakuoppa_h_7pv": 48269.3,
+ "jumissa_nyt": 404,
  "uutuus_pct": 8.2,
  "abuseipdb_paiva": 2131,
- "tekoaly_komentoja_24h": 5712,
- "docker_7pv": 5324,
- "syotteja_7pv": 1711,
+ "tekoaly_komentoja_24h": 5687,
+ "docker_7pv": 5370,
+ "syotteja_7pv": 1717,
  "maat": [
   [
    "Bulgaria",
-   350307
+   350011
   ],
   [
    "United States",
-   245973
+   248977
   ],
   [
    "Iran",
-   181803
+   181409
   ],
   [
    "?",
-   122323
+   121470
   ],
   [
    "Romania",
-   91724
+   91464
   ],
   [
    "Vietnam",
-   75494
+   76801
   ],
   [
    "Brazil",
-   23333
+   23175
   ],
   [
    "Germany",
-   15045
+   15061
   ],
   [
    "Spain",
-   14651
+   14717
   ],
   [
-   "Panama",
-   10904
+   "United Kingdom",
+   10988
   ]
  ],
  "hyokkaystyypit": [
   [
    "secret-file leak (.env/.git)",
-   5396
+   5431
   ],
   [
    "path traversal",
@@ -70,11 +70,11 @@
   ],
   [
    "Java services (actuator/solr)",
-   116
+   120
   ],
   [
    "hikvision",
-   97
+   93
   ],
   [
    "command injection",
@@ -88,7 +88,7 @@
  "docker_imaget": [
   [
    "postgres:15",
-   107
+   105
   ],
   [
    "alpine:latest",
@@ -110,21 +110,21 @@
  "haitalliset_tagit": [
   [
    "Mirai TCP Scanner",
-   2
+   7
   ],
   [
    "Mirai",
-   2
+   7
   ]
  ],
  "cvet": [
   [
    "CVE_2024_6387",
-   2349
+   2350
   ],
   [
    "CVE_1999_0517",
-   150
+   155
   ],
   [
    "CVE_2025_55182",
@@ -146,35 +146,35 @@
  "tunnukset": [
   [
    "anonymous",
-   214642
+   215225
   ],
   [
    "root",
-   47265
+   47535
   ],
   [
    "ubuntu",
-   11439
+   11396
   ],
   [
    "79",
-   9153
+   9148
   ],
   [
    "0",
-   6188
+   6205
   ],
   [
    "admin",
-   5507
+   5512
   ],
   [
    "hello",
-   3664
+   3663
   ],
   [
    "129",
-   3081
+   3084
   ]
  ],
  "varkaat": [
