@@ -1,98 +1,98 @@
 {
- "paivitetty": "2026-12-03 16:04 UTC",
- "hyokkayksia_24h": 395908,
- "hyokkaajia_24h": 11527,
- "tervakuoppa_h_7pv": 47448.1,
+ "paivitetty": "2026-12-03 17:04 UTC",
+ "hyokkayksia_24h": 399147,
+ "hyokkaajia_24h": 11652,
+ "tervakuoppa_h_7pv": 47735.1,
  "jumissa_nyt": 404,
  "uutuus_pct": 8.2,
  "abuseipdb_paiva": 2131,
- "tekoaly_komentoja_24h": 5670,
- "docker_7pv": 5329,
- "syotteja_7pv": 1722,
+ "tekoaly_komentoja_24h": 5779,
+ "docker_7pv": 5422,
+ "syotteja_7pv": 1721,
  "maat": [
   [
    "Bulgaria",
-   355020
+   349885
   ],
   [
    "United States",
-   239831
+   240176
   ],
   [
    "Iran",
-   183917
+   183145
   ],
   [
    "?",
-   122513
+   122137
   ],
   [
    "Romania",
-   97829
+   95374
   ],
   [
    "Vietnam",
-   69872
+   72088
   ],
   [
    "Brazil",
-   24139
+   23845
   ],
   [
    "Germany",
-   14933
+   14978
   ],
   [
    "Spain",
-   14300
+   14431
   ],
   [
    "United Kingdom",
-   10926
+   10986
   ]
  ],
  "hyokkaystyypit": [
   [
    "secret-file leak (.env/.git)",
-   5469
+   5386
   ],
   [
    "path traversal",
-   696
+   704
   ],
   [
    "cgi",
-   185
+   191
   ],
   [
    "Exchange / PHP probes",
-   170
+   168
   ],
   [
    "Java services (actuator/solr)",
-   120
+   116
   ],
   [
    "hikvision",
-   113
+   107
   ],
   [
    "command injection",
-   78
+   82
   ],
   [
    "boa",
-   60
+   61
   ]
  ],
  "docker_imaget": [
   [
-   "alpine:latest",
-   103
+   "postgres:15",
+   107
   ],
   [
-   "postgres:15",
-   97
+   "alpine:latest",
+   105
   ],
   [
    "alpine",
@@ -109,75 +109,84 @@
  ],
  "haitalliset_tagit": [
   [
-   "Mirai",
-   11
+   "Mirai TCP Scanner",
+   10
   ],
   [
-   "Mirai TCP Scanner",
-   11
+   "Mirai",
+   10
   ]
  ],
  "cvet": [
   [
    "CVE_2024_6387",
-   2354
+   2347
   ],
   [
    "CVE_1999_0517",
-   146
+   144
   ],
   [
    "CVE_2025_55182",
-   31
+   32
   ],
   [
    "CVE_2018_2893",
    8
   ],
   [
-   "CVE_2002_0953",
-   4
+   "CVE_2023_46604",
+   8
   ],
   [
-   "CVE_2021_42013",
+   "CVE_2002_0953",
    4
   ]
  ],
  "tunnukset": [
   [
    "anonymous",
-   213210
+   213463
   ],
   [
    "root",
-   47887
+   47052
   ],
   [
    "ubuntu",
-   11822
+   11636
   ],
   [
    "79",
-   9200
+   9169
   ],
   [
    "0",
-   6109
+   6140
   ],
   [
    "admin",
-   5554
+   5498
   ],
   [
    "hello",
-   3673
+   3669
   ],
   [
    "129",
-   3108
+   3099
   ]
  ],
  "varkaat": [
+  {
+   "aika": "2026-12-03 16:22",
+   "ip": "185.177.72.3",
+   "verkko": "AS211590 Bucklog SARL",
+   "maa": "FR",
+   "kutsut": [
+    "GetCallerIdentity"
+   ]
+  },
   {
    "aika": "2026-12-03 14:22",
    "ip": "90.247.220.160",
@@ -302,15 +311,6 @@
    "maa": "TR",
    "kutsut": [
     "ListUsers"
-   ]
-  },
-  {
-   "aika": "2026-12-03 14:19",
-   "ip": "88.186.153.217",
-   "verkko": "AS12322 Free SAS",
-   "maa": "FR",
-   "kutsut": [
-    "ListRoles"
    ]
   }
  ],
