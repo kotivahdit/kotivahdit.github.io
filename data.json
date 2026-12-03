@@ -1,68 +1,68 @@
 {
- "paivitetty": "2026-12-03 22:01 UTC",
- "hyokkayksia_24h": 400123,
- "hyokkaajia_24h": 11692,
- "tervakuoppa_h_7pv": 48501.0,
- "jumissa_nyt": 408,
+ "paivitetty": "2026-12-03 23:00 UTC",
+ "hyokkayksia_24h": 463618,
+ "hyokkaajia_24h": 11724,
+ "tervakuoppa_h_7pv": 48834.0,
+ "jumissa_nyt": 464,
  "uutuus_pct": 8.2,
  "abuseipdb_paiva": 2131,
- "tekoaly_komentoja_24h": 5632,
- "docker_7pv": 5356,
- "syotteja_7pv": 1733,
+ "tekoaly_komentoja_24h": 5559,
+ "docker_7pv": 5338,
+ "syotteja_7pv": 1738,
  "maat": [
   [
    "Bulgaria",
-   354502
+   358959
   ],
   [
    "United States",
-   251308
+   317848
   ],
   [
    "Iran",
-   180889
+   180281
   ],
   [
    "?",
-   119985
+   118841
   ],
   [
    "Romania",
-   91415
+   91558
   ],
   [
    "Vietnam",
-   78009
+   79646
   ],
   [
    "Brazil",
-   22987
+   22757
   ],
   [
    "Germany",
-   15115
+   15054
   ],
   [
    "Spain",
-   14728
+   14742
   ],
   [
-   "United Kingdom",
-   11016
+   "Panama",
+   10938
   ]
  ],
  "hyokkaystyypit": [
   [
    "secret-file leak (.env/.git)",
-   6659
+   6939
   ],
   [
    "path traversal",
-   708
+   711
   ],
   [
    "cgi",
-   189
+   191
   ],
   [
    "Exchange / PHP probes",
@@ -74,11 +74,11 @@
   ],
   [
    "hikvision",
-   90
+   85
   ],
   [
    "command injection",
-   76
+   75
   ],
   [
    "boa",
@@ -96,7 +96,7 @@
   ],
   [
    "alpine",
-   44
+   41
   ],
   [
    "ubuntu:18.04",
@@ -110,21 +110,21 @@
  "haitalliset_tagit": [
   [
    "Mirai",
-   4
+   2
   ],
   [
    "Mirai TCP Scanner",
-   4
+   2
   ]
  ],
  "cvet": [
   [
    "CVE_2024_6387",
-   2354
+   2359
   ],
   [
    "CVE_1999_0517",
-   166
+   174
   ],
   [
    "CVE_2025_55182",
@@ -146,35 +146,35 @@
  "tunnukset": [
   [
    "anonymous",
-   215664
+   216315
   ],
   [
    "root",
-   47814
+   48507
   ],
   [
    "ubuntu",
-   11323
+   11260
   ],
   [
    "79",
-   9129
+   9102
   ],
   [
    "0",
-   6223
+   6241
   ],
   [
    "admin",
-   5534
+   5573
   ],
   [
    "hello",
-   3659
+   3660
   ],
   [
    "129",
-   3073
+   3063
   ]
  ],
  "varkaat": [
