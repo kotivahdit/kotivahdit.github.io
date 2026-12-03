@@ -1,60 +1,60 @@
 {
- "paivitetty": "2026-12-03 18:00 UTC",
- "hyokkayksia_24h": 403262,
- "hyokkaajia_24h": 11822,
- "tervakuoppa_h_7pv": 47608.9,
- "jumissa_nyt": 405,
+ "paivitetty": "2026-12-03 19:02 UTC",
+ "hyokkayksia_24h": 401071,
+ "hyokkaajia_24h": 11764,
+ "tervakuoppa_h_7pv": 47830.4,
+ "jumissa_nyt": 406,
  "uutuus_pct": 8.2,
  "abuseipdb_paiva": 2131,
- "tekoaly_komentoja_24h": 5768,
- "docker_7pv": 5336,
- "syotteja_7pv": 1724,
+ "tekoaly_komentoja_24h": 5737,
+ "docker_7pv": 5324,
+ "syotteja_7pv": 1707,
  "maat": [
   [
    "Bulgaria",
-   348899
+   349551
   ],
   [
    "United States",
-   240907
+   242681
   ],
   [
    "Iran",
-   182667
+   182249
   ],
   [
    "?",
-   122614
+   122473
   ],
   [
    "Romania",
-   93217
+   91944
   ],
   [
    "Vietnam",
-   73191
+   74341
   ],
   [
    "Brazil",
-   23661
+   23504
   ],
   [
    "Germany",
-   14969
+   14983
   ],
   [
    "Spain",
-   14508
+   14580
   ],
   [
    "United Kingdom",
-   11000
+   10967
   ]
  ],
  "hyokkaystyypit": [
   [
    "secret-file leak (.env/.git)",
-   5402
+   5381
   ],
   [
    "path traversal",
@@ -66,7 +66,7 @@
   ],
   [
    "Exchange / PHP probes",
-   168
+   156
   ],
   [
    "Java services (actuator/solr)",
@@ -74,11 +74,11 @@
   ],
   [
    "hikvision",
-   104
+   103
   ],
   [
    "command injection",
-   83
+   82
   ],
   [
    "boa",
@@ -110,25 +110,25 @@
  "haitalliset_tagit": [
   [
    "Mirai",
-   4
+   3
   ],
   [
    "Mirai TCP Scanner",
-   4
+   3
   ]
  ],
  "cvet": [
   [
    "CVE_2024_6387",
-   2342
+   2351
   ],
   [
    "CVE_1999_0517",
-   146
+   149
   ],
   [
    "CVE_2025_55182",
-   36
+   37
   ],
   [
    "CVE_2018_2893",
@@ -136,7 +136,7 @@
   ],
   [
    "CVE_2023_46604",
-   8
+   6
   ],
   [
    "CVE_2002_0953",
@@ -146,38 +146,65 @@
  "tunnukset": [
   [
    "anonymous",
-   213754
+   214167
   ],
   [
    "root",
-   46850
+   46962
   ],
   [
    "ubuntu",
-   11543
+   11494
   ],
   [
    "79",
-   9158
+   9148
   ],
   [
    "0",
-   6156
+   6173
   ],
   [
    "admin",
-   5480
+   5492
   ],
   [
    "hello",
-   3668
+   3665
   ],
   [
    "129",
-   3094
+   3086
   ]
  ],
  "varkaat": [
+  {
+   "aika": "2026-12-03 18:32",
+   "ip": "185.177.72.67",
+   "verkko": "AS211590 Bucklog SARL",
+   "maa": "FR",
+   "kutsut": [
+    "GetCallerIdentity"
+   ]
+  },
+  {
+   "aika": "2026-12-03 17:59",
+   "ip": "185.177.72.53",
+   "verkko": "AS211590 Bucklog SARL",
+   "maa": "FR",
+   "kutsut": [
+    "GetCallerIdentity"
+   ]
+  },
+  {
+   "aika": "2026-12-03 17:49",
+   "ip": "185.177.72.3",
+   "verkko": "AS211590 Bucklog SARL",
+   "maa": "FR",
+   "kutsut": [
+    "GetCallerIdentity"
+   ]
+  },
   {
    "aika": "2026-12-03 17:45",
    "ip": "185.177.72.67",
@@ -284,33 +311,6 @@
    "maa": "KE",
    "kutsut": [
     "DescribeParameters"
-   ]
-  },
-  {
-   "aika": "2026-12-03 14:20",
-   "ip": "68.46.181.27",
-   "verkko": "AS7922 Comcast Cable Communications, LLC",
-   "maa": "US",
-   "kutsut": [
-    "ListRoles"
-   ]
-  },
-  {
-   "aika": "2026-12-03 14:19",
-   "ip": "73.51.103.242",
-   "verkko": "AS7922 Comcast Cable Communications, LLC",
-   "maa": "US",
-   "kutsut": [
-    "ListPolicies"
-   ]
-  },
-  {
-   "aika": "2026-12-03 14:19",
-   "ip": "103.181.72.132",
-   "verkko": "AS149497 Sonargaon Supernet",
-   "maa": "BD",
-   "kutsut": [
-    "CreateRole"
    ]
   }
  ],
