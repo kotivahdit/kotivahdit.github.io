@@ -1,60 +1,60 @@
 {
- "paivitetty": "2026-12-03 08:00 UTC",
- "hyokkayksia_24h": 383192,
- "hyokkaajia_24h": 11404,
- "tervakuoppa_h_7pv": 44822.0,
- "jumissa_nyt": 407,
+ "paivitetty": "2026-12-03 09:01 UTC",
+ "hyokkayksia_24h": 374974,
+ "hyokkaajia_24h": 11368,
+ "tervakuoppa_h_7pv": 45363.2,
+ "jumissa_nyt": 402,
  "uutuus_pct": 8.2,
  "abuseipdb_paiva": 2131,
- "tekoaly_komentoja_24h": 5865,
- "docker_7pv": 5120,
- "syotteja_7pv": 1664,
+ "tekoaly_komentoja_24h": 5463,
+ "docker_7pv": 5237,
+ "syotteja_7pv": 1676,
  "maat": [
   [
    "Bulgaria",
-   363088
+   364230
   ],
   [
    "United States",
-   229036
+   222320
   ],
   [
    "Iran",
-   186609
+   186229
   ],
   [
    "?",
-   123669
+   124014
   ],
   [
    "Romania",
-   100617
+   100286
   ],
   [
    "Vietnam",
-   56451
+   58894
   ],
   [
    "Brazil",
-   25134
+   25142
   ],
   [
    "Germany",
-   14541
+   14625
   ],
   [
    "Spain",
-   13555
+   13700
   ],
   [
    "United Kingdom",
-   11170
+   10995
   ]
  ],
  "hyokkaystyypit": [
   [
    "secret-file leak (.env/.git)",
-   4993
+   5062
   ],
   [
    "path traversal",
@@ -62,37 +62,37 @@
   ],
   [
    "cgi",
-   165
+   171
   ],
   [
    "Exchange / PHP probes",
-   160
+   158
   ],
   [
    "hikvision",
-   145
+   137
   ],
   [
    "Java services (actuator/solr)",
-   115
+   117
   ],
   [
    "command injection",
-   74
+   78
   ],
   [
    "boa",
-   62
+   61
   ]
  ],
  "docker_imaget": [
   [
-   "alpine:latest",
-   87
+   "postgres:15",
+   97
   ],
   [
-   "postgres:15",
-   55
+   "alpine:latest",
+   87
   ],
   [
    "alpine",
@@ -100,7 +100,7 @@
   ],
   [
    "ubuntu:18.04",
-   24
+   22
   ],
   [
    "busybox:latest",
@@ -110,17 +110,17 @@
  "haitalliset_tagit": [
   [
    "Mirai",
-   3
+   7
   ],
   [
    "Mirai TCP Scanner",
-   3
+   7
   ]
  ],
  "cvet": [
   [
    "CVE_2024_6387",
-   2359
+   2356
   ],
   [
    "CVE_1999_0517",
@@ -131,11 +131,11 @@
    58
   ],
   [
-   "CVE_2018_2893",
-   8
+   "CVE_2025_55182",
+   12
   ],
   [
-   "CVE_2025_55182",
+   "CVE_2018_2893",
    8
   ],
   [
@@ -146,35 +146,35 @@
  "tunnukset": [
   [
    "anonymous",
-   210662
+   211303
   ],
   [
    "root",
-   47670
+   47853
   ],
   [
    "ubuntu",
-   12183
+   12256
   ],
   [
    "79",
-   9330
+   9314
   ],
   [
    "admin",
-   5045
+   5076
   ],
   [
    "0",
-   4617
+   4649
   ],
   [
    "hello",
-   3687
+   3685
   ],
   [
    "129",
-   3125
+   3128
   ]
  ],
  "varkaat": [
