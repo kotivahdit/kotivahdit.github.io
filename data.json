@@ -1,60 +1,60 @@
 {
- "paivitetty": "2026-12-04 08:02 UTC",
- "hyokkayksia_24h": 480486,
- "hyokkaajia_24h": 11054,
- "tervakuoppa_h_7pv": 52335.9,
- "jumissa_nyt": 406,
+ "paivitetty": "2026-12-04 09:03 UTC",
+ "hyokkayksia_24h": 475041,
+ "hyokkaajia_24h": 10987,
+ "tervakuoppa_h_7pv": 52264.7,
+ "jumissa_nyt": 405,
  "uutuus_pct": 7.2,
  "abuseipdb_paiva": 2700,
- "tekoaly_komentoja_24h": 5758,
- "docker_7pv": 5366,
- "syotteja_7pv": 1770,
+ "tekoaly_komentoja_24h": 5688,
+ "docker_7pv": 5391,
+ "syotteja_7pv": 1778,
  "maat": [
   [
    "United States",
-   377764
+   378271
   ],
   [
    "Bulgaria",
-   337023
+   330994
   ],
   [
    "Iran",
-   163033
+   161601
   ],
   [
    "?",
-   133563
+   131918
   ],
   [
    "Vietnam",
-   94676
+   95964
   ],
   [
    "Romania",
-   88359
+   90657
   ],
   [
    "Brazil",
-   20605
+   20437
   ],
   [
    "Germany",
-   18243
+   18377
   ],
   [
    "Spain",
-   14847
+   14856
   ],
   [
    "Panama",
-   11060
+   11068
   ]
  ],
  "hyokkaystyypit": [
   [
    "secret-file leak (.env/.git)",
-   9142
+   9162
   ],
   [
    "path traversal",
@@ -62,7 +62,7 @@
   ],
   [
    "cgi",
-   202
+   199
   ],
   [
    "Java services (actuator/solr)",
@@ -100,7 +100,7 @@
   ],
   [
    "ubuntu:18.04",
-   18
+   19
   ],
   [
    "busybox:latest",
@@ -110,25 +110,25 @@
  "haitalliset_tagit": [
   [
    "Mirai",
-   7
+   8
   ],
   [
    "Mirai TCP Scanner",
-   7
+   8
   ]
  ],
  "cvet": [
   [
    "CVE_2024_6387",
-   2351
+   2353
   ],
   [
    "CVE_1999_0517",
-   179
+   187
   ],
   [
    "CVE_2025_55182",
-   29
+   25
   ],
   [
    "CVE_2023_46604",
@@ -146,27 +146,27 @@
  "tunnukset": [
   [
    "anonymous",
-   216142
+   215989
   ],
   [
    "root",
-   47433
+   47207
   ],
   [
    "ubuntu",
-   10184
+   10086
   ],
   [
    "79",
-   8911
+   8894
   ],
   [
    "0",
-   6441
+   6457
   ],
   [
    "admin",
-   5541
+   5520
   ],
   [
    "hello",
@@ -174,7 +174,7 @@
   ],
   [
    "user",
-   3044
+   3036
   ]
  ],
  "varkaat": [
