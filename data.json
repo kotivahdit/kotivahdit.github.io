@@ -1,60 +1,60 @@
 {
- "paivitetty": "2026-12-04 06:01 UTC",
- "hyokkayksia_24h": 493889,
- "hyokkaajia_24h": 11291,
- "tervakuoppa_h_7pv": 51386.7,
- "jumissa_nyt": 405,
+ "paivitetty": "2026-12-04 07:03 UTC",
+ "hyokkayksia_24h": 491521,
+ "hyokkaajia_24h": 11148,
+ "tervakuoppa_h_7pv": 51614.7,
+ "jumissa_nyt": 401,
  "uutuus_pct": 7.2,
  "abuseipdb_paiva": 2700,
- "tekoaly_komentoja_24h": 5907,
+ "tekoaly_komentoja_24h": 5832,
  "docker_7pv": 5311,
- "syotteja_7pv": 1765,
+ "syotteja_7pv": 1773,
  "maat": [
   [
    "United States",
-   373778
+   375409
   ],
   [
    "Bulgaria",
-   350131
+   348267
   ],
   [
    "Iran",
-   167324
+   165789
   ],
   [
    "?",
-   137906
-  ],
-  [
-   "Romania",
-   92759
+   137171
   ],
   [
    "Vietnam",
-   90866
+   92237
+  ],
+  [
+   "Romania",
+   91744
   ],
   [
    "Brazil",
-   21146
+   20951
   ],
   [
    "Spain",
-   14823
+   14832
   ],
   [
    "Germany",
-   14806
+   14756
   ],
   [
    "Panama",
-   11026
+   11036
   ]
  ],
  "hyokkaystyypit": [
   [
    "secret-file leak (.env/.git)",
-   9059
+   9107
   ],
   [
    "path traversal",
@@ -65,12 +65,12 @@
    203
   ],
   [
-   "Exchange / PHP probes",
+   "Java services (actuator/solr)",
    156
   ],
   [
-   "Java services (actuator/solr)",
-   156
+   "Exchange / PHP probes",
+   155
   ],
   [
    "command injection",
@@ -82,7 +82,7 @@
   ],
   [
    "boa",
-   62
+   61
   ]
  ],
  "docker_imaget": [
@@ -110,25 +110,25 @@
  "haitalliset_tagit": [
   [
    "Mirai",
-   6
+   2
   ],
   [
    "Mirai TCP Scanner",
-   6
+   2
   ]
  ],
  "cvet": [
   [
    "CVE_2024_6387",
-   2351
+   2353
   ],
   [
    "CVE_1999_0517",
-   177
+   179
   ],
   [
    "CVE_2025_55182",
-   37
+   33
   ],
   [
    "CVE_2023_46604",
@@ -146,27 +146,27 @@
  "tunnukset": [
   [
    "anonymous",
-   216260
+   216263
   ],
   [
    "root",
-   47625
+   47630
   ],
   [
    "ubuntu",
-   10439
+   10353
   ],
   [
    "79",
-   8963
+   8946
   ],
   [
    "0",
-   6390
+   6410
   ],
   [
    "admin",
-   5544
+   5559
   ],
   [
    "hello",
@@ -174,7 +174,7 @@
   ],
   [
    "user",
-   3042
+   3051
   ]
  ],
  "varkaat": [
