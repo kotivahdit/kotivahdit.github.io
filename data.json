@@ -1,60 +1,60 @@
 {
- "paivitetty": "2026-12-04 03:03 UTC",
- "hyokkayksia_24h": 516075,
- "hyokkaajia_24h": 11497,
- "tervakuoppa_h_7pv": 50283.5,
- "jumissa_nyt": 404,
+ "paivitetty": "2026-12-04 04:02 UTC",
+ "hyokkayksia_24h": 516847,
+ "hyokkaajia_24h": 11394,
+ "tervakuoppa_h_7pv": 50475.3,
+ "jumissa_nyt": 401,
  "uutuus_pct": 7.2,
  "abuseipdb_paiva": 2700,
- "tekoaly_komentoja_24h": 6110,
- "docker_7pv": 5406,
- "syotteja_7pv": 1769,
+ "tekoaly_komentoja_24h": 6068,
+ "docker_7pv": 5408,
+ "syotteja_7pv": 1758,
  "maat": [
   [
    "United States",
-   371705
+   372431
   ],
   [
    "Bulgaria",
-   364508
+   365652
   ],
   [
    "Iran",
-   172448
+   170978
   ],
   [
    "?",
-   140058
+   139437
   ],
   [
    "Romania",
-   93748
+   93816
   ],
   [
    "Vietnam",
-   86842
+   87825
   ],
   [
    "Brazil",
-   21735
+   21591
   ],
   [
    "Germany",
-   14985
+   14961
   ],
   [
    "Spain",
-   14791
+   14797
   ],
   [
    "Panama",
-   10990
+   11002
   ]
  ],
  "hyokkaystyypit": [
   [
    "secret-file leak (.env/.git)",
-   8999
+   8995
   ],
   [
    "path traversal",
@@ -62,11 +62,11 @@
   ],
   [
    "cgi",
-   197
+   201
   ],
   [
    "Exchange / PHP probes",
-   165
+   161
   ],
   [
    "Java services (actuator/solr)",
@@ -109,22 +109,22 @@
  ],
  "haitalliset_tagit": [
   [
-   "Mirai TCP Scanner",
-   6
+   "Mirai",
+   2
   ],
   [
-   "Mirai",
-   6
+   "Mirai TCP Scanner",
+   2
   ]
  ],
  "cvet": [
   [
    "CVE_2024_6387",
-   2362
+   2357
   ],
   [
    "CVE_1999_0517",
-   177
+   174
   ],
   [
    "CVE_2025_55182",
@@ -146,38 +146,58 @@
  "tunnukset": [
   [
    "anonymous",
-   216479
+   216310
   ],
   [
    "root",
-   48253
+   48111
   ],
   [
    "ubuntu",
-   10756
+   10683
   ],
   [
    "79",
-   9017
+   9004
   ],
   [
    "0",
-   6335
+   6350
   ],
   [
    "admin",
-   5602
+   5585
   ],
   [
    "hello",
-   3657
+   3656
   ],
   [
    "user",
-   3066
+   3060
   ]
  ],
  "varkaat": [
+  {
+   "aika": "2026-12-04 03:33",
+   "ip": "78.153.140.80",
+   "verkko": "AS202306 HOSTGLOBAL.PLUS LTD",
+   "maa": "GB",
+   "kutsut": [
+    "CreateUser",
+    "ListVerifiedEmailAddresses"
+   ]
+  },
+  {
+   "aika": "2026-12-04 03:03",
+   "ip": "78.153.140.80",
+   "verkko": "AS202306 HOSTGLOBAL.PLUS LTD",
+   "maa": "GB",
+   "kutsut": [
+    "CreateUser",
+    "ListVerifiedEmailAddresses"
+   ]
+  },
   {
    "aika": "2026-12-04 02:31",
    "ip": "185.177.72.3",
@@ -298,24 +318,6 @@
    "maa": "FR",
    "kutsut": [
     "GetCallerIdentity"
-   ]
-  },
-  {
-   "aika": "2026-12-03 16:22",
-   "ip": "185.177.72.3",
-   "verkko": "AS211590 Bucklog SARL",
-   "maa": "FR",
-   "kutsut": [
-    "GetCallerIdentity"
-   ]
-  },
-  {
-   "aika": "2026-12-03 14:22",
-   "ip": "90.247.220.160",
-   "verkko": "AS5378 Vodafone Limited",
-   "maa": "GB",
-   "kutsut": [
-    "ListSecrets"
    ]
   }
  ],
