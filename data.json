@@ -1,60 +1,60 @@
 {
- "paivitetty": "2026-12-04 12:02 UTC",
- "hyokkayksia_24h": 459167,
- "hyokkaajia_24h": 10609,
- "tervakuoppa_h_7pv": 53221.0,
- "jumissa_nyt": 404,
+ "paivitetty": "2026-12-04 13:03 UTC",
+ "hyokkayksia_24h": 450973,
+ "hyokkaajia_24h": 10419,
+ "tervakuoppa_h_7pv": 53485.4,
+ "jumissa_nyt": 400,
  "uutuus_pct": 7.2,
  "abuseipdb_paiva": 2700,
- "tekoaly_komentoja_24h": 5522,
- "docker_7pv": 5390,
- "syotteja_7pv": 1785,
+ "tekoaly_komentoja_24h": 5421,
+ "docker_7pv": 5394,
+ "syotteja_7pv": 1796,
  "maat": [
   [
    "United States",
-   378499
+   371152
   ],
   [
    "Bulgaria",
-   324539
+   321241
   ],
   [
    "Iran",
-   156152
+   153870
   ],
   [
    "?",
-   129211
+   127947
   ],
   [
    "Vietnam",
-   100532
+   102725
   ],
   [
    "Romania",
-   99674
+   99622
   ],
   [
    "Brazil",
-   19802
+   19504
   ],
   [
    "Germany",
-   18348
+   18445
   ],
   [
    "Spain",
-   14891
+   14905
   ],
   [
    "Panama",
-   11100
+   11112
   ]
  ],
  "hyokkaystyypit": [
   [
    "secret-file leak (.env/.git)",
-   9226
+   9273
   ],
   [
    "path traversal",
@@ -62,15 +62,15 @@
   ],
   [
    "cgi",
-   202
+   205
   ],
   [
    "Java services (actuator/solr)",
-   157
+   158
   ],
   [
    "Exchange / PHP probes",
-   154
+   153
   ],
   [
    "command injection",
@@ -109,26 +109,26 @@
  ],
  "haitalliset_tagit": [
   [
-   "Mirai",
-   4
+   "Mirai TCP Scanner",
+   3
   ],
   [
-   "Mirai TCP Scanner",
-   4
+   "Mirai",
+   3
   ]
  ],
  "cvet": [
   [
    "CVE_2024_6387",
-   2368
+   2363
   ],
   [
    "CVE_1999_0517",
-   209
+   202
   ],
   [
    "CVE_2025_55182",
-   17
+   14
   ],
   [
    "CVE_2023_46604",
@@ -146,35 +146,35 @@
  "tunnukset": [
   [
    "anonymous",
-   215146
+   214832
   ],
   [
    "root",
-   46128
+   45307
   ],
   [
    "ubuntu",
-   9713
+   9522
   ],
   [
    "79",
-   8847
+   8822
   ],
   [
    "0",
-   6503
+   6524
   ],
   [
    "admin",
-   5501
+   5447
   ],
   [
    "hello",
-   3643
+   3641
   ],
   [
-   "user",
-   2981
+   "129",
+   2973
   ]
  ],
  "varkaat": [
