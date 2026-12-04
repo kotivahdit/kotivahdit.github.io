@@ -1,60 +1,60 @@
 {
- "paivitetty": "2026-12-04 13:03 UTC",
- "hyokkayksia_24h": 450973,
- "hyokkaajia_24h": 10419,
- "tervakuoppa_h_7pv": 53485.4,
- "jumissa_nyt": 400,
+ "paivitetty": "2026-12-04 14:01 UTC",
+ "hyokkayksia_24h": 443456,
+ "hyokkaajia_24h": 10292,
+ "tervakuoppa_h_7pv": 53479.6,
+ "jumissa_nyt": 405,
  "uutuus_pct": 7.2,
  "abuseipdb_paiva": 2700,
- "tekoaly_komentoja_24h": 5421,
- "docker_7pv": 5394,
- "syotteja_7pv": 1796,
+ "tekoaly_komentoja_24h": 5355,
+ "docker_7pv": 5395,
+ "syotteja_7pv": 1800,
  "maat": [
   [
    "United States",
-   371152
+   363865
   ],
   [
    "Bulgaria",
-   321241
+   320651
   ],
   [
    "Iran",
-   153870
+   152518
   ],
   [
    "?",
-   127947
+   127314
   ],
   [
    "Vietnam",
-   102725
+   103784
   ],
   [
    "Romania",
-   99622
+   99272
   ],
   [
    "Brazil",
-   19504
+   19343
   ],
   [
    "Germany",
-   18445
+   18511
   ],
   [
    "Spain",
-   14905
+   14912
   ],
   [
    "Panama",
-   11112
+   11120
   ]
  ],
  "hyokkaystyypit": [
   [
    "secret-file leak (.env/.git)",
-   9273
+   9295
   ],
   [
    "path traversal",
@@ -74,7 +74,7 @@
   ],
   [
    "command injection",
-   75
+   74
   ],
   [
    "wordpress",
@@ -82,7 +82,7 @@
   ],
   [
    "boa",
-   61
+   60
   ]
  ],
  "docker_imaget": [
@@ -100,7 +100,7 @@
   ],
   [
    "ubuntu:18.04",
-   19
+   20
   ],
   [
    "busybox:latest",
@@ -109,22 +109,22 @@
  ],
  "haitalliset_tagit": [
   [
-   "Mirai TCP Scanner",
-   3
+   "Mirai",
+   10
   ],
   [
-   "Mirai",
-   3
+   "Mirai TCP Scanner",
+   10
   ]
  ],
  "cvet": [
   [
    "CVE_2024_6387",
-   2363
+   2365
   ],
   [
    "CVE_1999_0517",
-   202
+   182
   ],
   [
    "CVE_2025_55182",
@@ -146,35 +146,35 @@
  "tunnukset": [
   [
    "anonymous",
-   214832
+   214582
   ],
   [
    "root",
-   45307
+   45132
   ],
   [
    "ubuntu",
-   9522
+   9441
   ],
   [
    "79",
-   8822
+   8814
   ],
   [
    "0",
-   6524
+   6538
   ],
   [
    "admin",
-   5447
+   5419
   ],
   [
    "hello",
-   3641
+   3640
   ],
   [
    "129",
-   2973
+   2970
   ]
  ],
  "varkaat": [
