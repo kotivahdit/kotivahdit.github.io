@@ -1,60 +1,60 @@
 {
- "paivitetty": "2026-12-04 09:03 UTC",
- "hyokkayksia_24h": 475041,
- "hyokkaajia_24h": 10987,
- "tervakuoppa_h_7pv": 52264.7,
- "jumissa_nyt": 405,
+ "paivitetty": "2026-12-04 10:00 UTC",
+ "hyokkayksia_24h": 469229,
+ "hyokkaajia_24h": 10870,
+ "tervakuoppa_h_7pv": 52485.3,
+ "jumissa_nyt": 402,
  "uutuus_pct": 7.2,
  "abuseipdb_paiva": 2700,
- "tekoaly_komentoja_24h": 5688,
+ "tekoaly_komentoja_24h": 5617,
  "docker_7pv": 5391,
- "syotteja_7pv": 1778,
+ "syotteja_7pv": 1784,
  "maat": [
   [
    "United States",
-   378271
+   378862
   ],
   [
    "Bulgaria",
-   330994
+   330731
   ],
   [
    "Iran",
-   161601
+   160329
   ],
   [
    "?",
-   131918
+   130845
   ],
   [
    "Vietnam",
-   95964
+   97100
   ],
   [
    "Romania",
-   90657
+   97017
   ],
   [
    "Brazil",
-   20437
+   20277
   ],
   [
    "Germany",
-   18377
+   18375
   ],
   [
    "Spain",
-   14856
+   14867
   ],
   [
    "Panama",
-   11068
+   11078
   ]
  ],
  "hyokkaystyypit": [
   [
    "secret-file leak (.env/.git)",
-   9162
+   9198
   ],
   [
    "path traversal",
@@ -74,7 +74,7 @@
   ],
   [
    "command injection",
-   74
+   75
   ],
   [
    "wordpress",
@@ -82,7 +82,7 @@
   ],
   [
    "boa",
-   61
+   62
   ]
  ],
  "docker_imaget": [
@@ -110,17 +110,17 @@
  "haitalliset_tagit": [
   [
    "Mirai",
-   8
+   11
   ],
   [
    "Mirai TCP Scanner",
-   8
+   11
   ]
  ],
  "cvet": [
   [
    "CVE_2024_6387",
-   2353
+   2354
   ],
   [
    "CVE_1999_0517",
@@ -128,11 +128,11 @@
   ],
   [
    "CVE_2025_55182",
-   25
+   21
   ],
   [
    "CVE_2023_46604",
-   6
+   8
   ],
   [
    "CVE_2002_0953",
@@ -146,35 +146,35 @@
  "tunnukset": [
   [
    "anonymous",
-   215989
+   215824
   ],
   [
    "root",
-   47207
+   47099
   ],
   [
    "ubuntu",
-   10086
+   9990
   ],
   [
    "79",
-   8894
+   8883
   ],
   [
    "0",
-   6457
+   6472
   ],
   [
    "admin",
-   5520
+   5513
   ],
   [
    "hello",
-   3653
+   3650
   ],
   [
    "user",
-   3036
+   3025
   ]
  ],
  "varkaat": [
