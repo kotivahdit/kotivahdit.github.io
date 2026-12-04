@@ -1,60 +1,60 @@
 {
- "paivitetty": "2026-12-04 01:03 UTC",
- "hyokkayksia_24h": 506119,
- "hyokkaajia_24h": 11577,
- "tervakuoppa_h_7pv": 49745.3,
- "jumissa_nyt": 399,
+ "paivitetty": "2026-12-04 02:01 UTC",
+ "hyokkayksia_24h": 523410,
+ "hyokkaajia_24h": 11597,
+ "tervakuoppa_h_7pv": 49892.0,
+ "jumissa_nyt": 402,
  "uutuus_pct": 7.2,
  "abuseipdb_paiva": 2700,
- "tekoaly_komentoja_24h": 1510,
- "docker_7pv": 5337,
- "syotteja_7pv": 1758,
+ "tekoaly_komentoja_24h": 6200,
+ "docker_7pv": 5404,
+ "syotteja_7pv": 1754,
  "maat": [
   [
-   "Bulgaria",
-   361285
+   "United States",
+   372156
   ],
   [
-   "United States",
-   354620
+   "Bulgaria",
+   363106
   ],
   [
    "Iran",
-   177448
+   175763
   ],
   [
    "?",
-   141652
+   141127
   ],
   [
    "Romania",
-   93686
+   93815
   ],
   [
    "Vietnam",
-   83813
+   84833
   ],
   [
    "Brazil",
-   22157
+   22008
   ],
   [
    "Germany",
-   15113
+   15085
   ],
   [
    "Spain",
-   14768
+   14776
   ],
   [
    "Panama",
-   10972
+   10978
   ]
  ],
  "hyokkaystyypit": [
   [
    "secret-file leak (.env/.git)",
-   8939
+   8959
   ],
   [
    "path traversal",
@@ -110,74 +110,114 @@
  "haitalliset_tagit": [
   [
    "Mirai",
-   6
+   5
   ],
   [
    "Mirai TCP Scanner",
-   6
+   5
   ]
  ],
  "cvet": [
   [
    "CVE_2024_6387",
-   2360
+   2356
   ],
   [
    "CVE_1999_0517",
-   172
+   175
   ],
   [
    "CVE_2025_55182",
    37
   ],
   [
-   "CVE_2018_2893",
-   8
-  ],
-  [
    "CVE_2002_0953",
    6
   ],
   [
-   "CVE_2023_46604",
+   "CVE_2024_4577",
    6
+  ],
+  [
+   "CVE_2021_42013",
+   5
   ]
  ],
  "tunnukset": [
   [
    "anonymous",
-   217312
+   217033
   ],
   [
    "root",
-   48763
+   48590
   ],
   [
    "ubuntu",
-   10989
+   10911
   ],
   [
    "79",
-   9076
+   9068
   ],
   [
    "0",
-   6298
+   6311
   ],
   [
    "admin",
-   5601
+   5598
   ],
   [
    "hello",
-   3658
+   3657
   ],
   [
    "user",
-   3086
+   3083
   ]
  ],
  "varkaat": [
+  {
+   "aika": "2026-12-04 01:32",
+   "ip": "78.153.140.80",
+   "verkko": "AS202306 HOSTGLOBAL.PLUS LTD",
+   "maa": "GB",
+   "kutsut": [
+    "CreateUser",
+    "ListVerifiedEmailAddresses"
+   ]
+  },
+  {
+   "aika": "2026-12-04 01:03",
+   "ip": "78.153.140.80",
+   "verkko": "AS202306 HOSTGLOBAL.PLUS LTD",
+   "maa": "GB",
+   "kutsut": [
+    "CreateUser",
+    "ListVerifiedEmailAddresses"
+   ]
+  },
+  {
+   "aika": "2026-12-04 01:03",
+   "ip": "78.153.140.80",
+   "verkko": "AS202306 HOSTGLOBAL.PLUS LTD",
+   "maa": "GB",
+   "kutsut": [
+    "CreateUser",
+    "ListVerifiedEmailAddresses"
+   ]
+  },
+  {
+   "aika": "2026-12-04 01:03",
+   "ip": "78.153.140.80",
+   "verkko": "AS202306 HOSTGLOBAL.PLUS LTD",
+   "maa": "GB",
+   "kutsut": [
+    "CreateUser",
+    "ListVerifiedEmailAddresses"
+   ]
+  },
   {
    "aika": "2026-12-04 00:33",
    "ip": "78.153.140.80",
@@ -276,42 +316,6 @@
    "maa": "ES",
    "kutsut": [
     "CreateStack"
-   ]
-  },
-  {
-   "aika": "2026-12-03 14:21",
-   "ip": "169.224.5.79",
-   "verkko": "AS199739 Earthlink Telecommunications Equipment Trading & Services DMCC",
-   "maa": "IQ",
-   "kutsut": [
-    "GetCallerIdentity"
-   ]
-  },
-  {
-   "aika": "2026-12-03 14:21",
-   "ip": "95.17.238.59",
-   "verkko": "AS12479 Orange Espagne SA",
-   "maa": "ES",
-   "kutsut": [
-    "DescribeParameters"
-   ]
-  },
-  {
-   "aika": "2026-12-03 14:21",
-   "ip": "190.61.81.229",
-   "verkko": "AS52468 UFINET PANAMA S.A.",
-   "maa": "NI",
-   "kutsut": [
-    "GetCallerIdentity"
-   ]
-  },
-  {
-   "aika": "2026-12-03 14:21",
-   "ip": "185.160.224.188",
-   "verkko": "AS43824 Masco Group LLC",
-   "maa": "LB",
-   "kutsut": [
-    "GetCallerIdentity"
    ]
   }
  ],
